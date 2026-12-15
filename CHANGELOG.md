@@ -55,3 +55,20 @@ Owner decisions after the independent audit. Not published.
 - Companion page: dropped the claim that 9 outlets have one single-outlet controlling owner. No new count was substituted. Chart captions that would republish that claim were changed. Plurality copy, hero caveats, Gulf page notes, and the ~$25.5B tildes were not changed. The $12.00 per-share price was not added as a citation.
 - Deleted Ground News data files. They are not a ratings source. Historical mentions that Ground News was removed stay.
 
+
+## 2026-12-14 — PR #1 merged and reconciled (Roland-approved)
+
+- Grok Build audit PR #1 merged on GitHub (merge commit c19fb6e); local repo
+  reconciled to the merged state. Counts verified locally: 241 links
+  (CONTROLS 56, FUNDS 74, HOLDS_SHARES 58, GOVERNS 31, LICENSES 16,
+  EMPLOYS 6); confidence 101 primary-verified / 105 secondary /
+  17 reported-unconfirmed / 18 stale-flagged; links.json and links.csv
+  identical on all fields.
+- Nine-owner claim dropped; companion section renamed "Outside the big
+  three"; no replacement count invented. Hero claim (8 of 25 under 3
+  controlling owners) and ~$25.5B Gulf hook unchanged.
+- Static National Calling chart regenerated from the corrected script
+  (middle column now "OUTSIDE THE BIG THREE — 9 outlets, not nine sole
+  owners").
+- Both live pages updated to 241-link totals and new tier counts.
+  Nothing published; repo stays private.
