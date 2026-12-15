@@ -135,12 +135,12 @@
     "from_entity": "Brian L. Roberts",
     "to_entity": "Versant Media Group, Inc.",
     "relationship": "CONTROLS",
-    "stake_or_amount": "All 377,775 Class B, 15 votes/share, non-dilutable 33 1/3% combined voting; 0.26% economic via Class B (derived)",
-    "as_of_date": "2026-02-20",
-    "source_name": "Versant Form 10-K FY2025 (SEC)",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000010/vsnt-20251231.htm",
+    "stake_or_amount": "377,745 Class B beneficially owned (of 377,775 outstanding), 15 votes/share, non-dilutable 33 1/3% combined voting; 0.26% economic via Class B (derived)",
+    "as_of_date": "2026-04-14 (record date; DEF 14A filed 2026-04-23)",
+    "source_name": "Versant DEF 14A proxy statement 2026 (SEC EDGAR, filed Apr 23, 2026)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000019/0002067876-26-000019-index-headers.html",
     "confidence": "primary-verified",
-    "notes": "Separate approval rights over material transactions. Personal Class A holding unquantified/unverified."
+    "notes": "Separate approval rights over material transactions. Class B held through an LLC Roberts manages; 377,775 Class B outstanding at 2026-02-20 (FY2025 10-K) — 30-share gap vs beneficially owned unexplained in proxy, immaterial to control. Personal Class A holding <1% (2026 proxy)."
   },
   {
     "from_entity": "Ellison family (Lawrence J. Ellison and David Ellison)",

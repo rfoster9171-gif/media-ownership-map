@@ -481,3 +481,17 @@ cutoff; private chains carry more secondary/company-reported badges.
   16 reported-unconfirmed / 11 stale-flagged). Fresh exports were
   byte-identical to the exports already in pages/ — no drift found.
 - No data/claim/count change. Nothing public; repo private.
+
+## 2026-12-15 — Versant/Roberts corrections
+
+- Roberts → Versant CONTROLS link updated to the 2026 proxy: 377,745
+  Class B beneficially owned (of 377,775 outstanding), Versant DEF 14A
+  filed Apr 23, 2026, record date Apr 14, 2026; Class A holding <1%
+  (was "unquantified/unverified"). MS NOW control_mechanism updated to
+  match. Database JSON+CSV and both pages; exports refreshed.
+- Hero Roberts row both pages now reads "NBC News · Telemundo
+  (Comcast) · MS NOW (Versant)" — the three outlets sit in two
+  companies; hero claim unchanged (8 of 25, Murdoch 3 / Roberts 3 /
+  Ellison 2).
+- Counts unchanged: 305 links, 157 primary-verified / 121 secondary /
+  16 reported-unconfirmed / 11 stale-flagged. Mobile overflow 0.
