@@ -2,6 +2,8 @@
 
 Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2a–2d), grouped by outlet/creator. Audience-evidence sources (Pew, Reuters Institute, YouGov, Comscore, Nielsen, Edison, Similarweb) are named with metric and period in outlets.json/creators.json and documented in hidden_files/research-1a–1c. A URL's presence here does not upgrade its confidence level — see links.json `confidence` per claim.
 
+Dec 15, 2026: four URLs added for the weak-control-links pass (House Oversight Mar 20, 2026 Creator Collective letter and Chorus's own About page for Brian Tyler Cohen/Chorus; SEC Form D primary_doc.xml and Barrett Media Robinson-resignation report for Bentkey/Daily Wire). No URLs removed; the Living Library synthesis stays listed as the superseded source preserved in links.json notes.
+
 Dec 15, 2026: eleven URLs added for the stale creator-license refresh (PrizePicks/MoonPay for Theo Von/Shots; Cynopsis and Red Seat roster pages for Tucker Carlson and Megyn Kelly; Apple Podcasts listing for Benny Johnson/Cumulus; Audioboom RNS for Crooked Media; Barrett Media/Talkers for Ben Shapiro/Westwood One). No URLs removed; superseded sources preserved in links.json notes.
 
 Dec 15, 2026: Bentkey/Daily Wire duplicate merge (241 → 237 links) removed no URLs from this list — the merged records' sources (ModPol, WhoJustRaised, FormDs) are preserved in the surviving records' notes in links.json.
@@ -227,7 +229,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://stockanalysis.com/stocks/lbtya/transcripts/353694-bank-of-america-c-suite-tmt-conference/
 - https://tradevae.com/news/earnings/TV/grupo-televisa-q1-2026-earnings-call-margins-surge-fiber-build-vix-momentum-offset-legacy-declines/
 
-## The Daily Wire (28 URLs)
+## The Daily Wire (30 URLs)
 
 - https://tracktranshate.org/profiles/realDailyWire/
 - https://www.sec.gov/Archives/edgar/data/2131361/000213136126000002/xslFormDX01/primary_doc.xml
@@ -257,6 +259,8 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://podcasts.apple.com/us/podcast/friendly-fire-so-republicans-lost-now-what/id1047335260?i=1000799759463
 - https://apps.apple.com/us/app/daily-wire/id1477317200?platform=mac
 - https://recurdash.com/subscription-pricing/daily-wire-plus
+- https://www.sec.gov/Archives/edgar/data/2131361/000213136126000002/primary_doc.xml
+- https://barrettmedia.com/2026/05/20/daily-wire-caleb-robinson-mike-richards/
 
 ## The Hill (8 URLs)
 
@@ -356,7 +360,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://gizmodo.com/right-wing-influencers-like-tim-pool-allegedly-paid-by-kremlin-influence-campaign-2000495148
 - https://podcasts.apple.com/us/podcast/the-benny-show/id1584730781
 
-## Brian Tyler Cohen (9 URLs)
+## Brian Tyler Cohen (11 URLs)
 
 - https://www.podengine.ai/podcasts/no-lie-with-brian-tyler-cohen
 - https://podnews.net/press-release/crooked-new-political
@@ -367,6 +371,8 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://tippinsights.com/left-wing-dark-money-outfit-accused-of-trying-to-buy-social-media-influencers/
 - https://the-livinglibrary.com/atlas/chorus-creator-collective/
 - https://drkristinlyerly.substack.com/p/chorus-creators-took-back-the-internet
+- https://oversight.house.gov/wp-content/uploads/2026/03/Creator-Collective-Inquiry.pdf
+- https://www.wearechorus.com/about
 
 ## Pod Save America (26 URLs)
 

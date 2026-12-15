@@ -1312,11 +1312,11 @@
     "as_of_date": "2026-11-12",
     "confidence": "reported-unconfirmed",
     "from_entity": "Ben Shapiro, Jeremy Boreing and Caleb Robinson (co-founders, collectively)",
-    "notes": "Whether founders still hold majority after 2025-2026 Form D sales unverified; majority statement may predate them. Do not assign founder %.",
+    "notes": "The Daily Wire About page, as quoted in sources read in 2025-2026, states: 'The Daily Wire, LLC is wholly owned by Bentkey Ventures, LLC (formerly Forward Publishing, LLC) which remains majority owned by the original co-founders.' Statement undated, does not name the co-founders in that sentence ('original co-founders' may mean Shapiro/Boreing or all three), no percentages. Florida annual report filed 2026-04-08 lists Caleb Robinson, Ben Shapiro and Jeremy Boreing as Bentkey managers (primary). Bentkey reported $30M sold to one unnamed investor (first sale 2025-07-31; Form D filed 2026-04-23, accession 0002131361-26-000001) and $15M sold of a $25M offering to one unnamed investor (first sale 2026-10-29; Form D filed 2026-11-12, accession 0002131361-26-000002: https://www.sec.gov/Archives/edgar/data/2131361/000213136126000002/primary_doc.xml). Nov 2026 Form D lists Mike Richards as CEO and Robinson, Benjamin Aaron Shapiro, Matthew Rinaldi, Nicholas J. Barnett, Stephen Kadenacy and David Ward as directors; Boreing not listed — founders are 2 of 6 directors, no founder board majority shown. Boreing stepped down as co-CEO Mar 2025, later described a negotiated separation; whether he retained equity unverified. Robinson said May 2026 he remained on the board and 'still owns a lot of the company.' No source read establishes Shapiro/Boreing/Robinson collectively retained majority equity or voting control after the 2025-2026 placements; stays reported-unconfirmed (checked Dec 15, 2026). Do not assign founder %.",
     "relationship": "CONTROLS",
-    "source_name": "Company statement quoted in secondary source",
+    "source_name": "Company statement quoted in secondary source; SEC Form D 2026-11-12 (directors); Florida annual report 2026-04-08 (managers)",
     "source_url": "https://tracktranshate.org/profiles/realDailyWire/",
-    "stake_or_amount": "Stated majority owners collectively; exact percentages never disclosed",
+    "stake_or_amount": "Majority ownership by original co-founders stated by company; exact percentages and voting rights not disclosed; post-2025/2026 placement majority unverified",
     "to_entity": "Bentkey Ventures, LLC"
   },
   {
@@ -2454,13 +2454,13 @@
   },
   {
     "as_of_date": "2026-12",
-    "confidence": "reported-unconfirmed",
+    "confidence": "secondary",
     "from_entity": "Brian Tyler Cohen",
-    "notes": "Governance role in separate incubator; spin-off/incorporation detail secondary, verify.",
+    "notes": "Co-founded late 2024 (launched Dec 2024) with Stuart Perelmuter per Daily Signal 2025-08-31; Chorus's own site (read Dec 15, 2026: https://www.wearechorus.com/about , https://www.wearechorus.com/brian-tyler-cohen , https://www.wearechorus.com/team) names Cohen founder and President and sole listed Leadership. Fiscally sponsored by Sixteen Thirty Fund from Apr 2025; Chorus registered as trade name of Creator Collective 2025-12-17, inactive as a Sixteen Thirty Fund project 2026-01-01. House Oversight (2026-03-20, partisan committee characterization, records-based filing facts) said D.C. records show Graham Wilson as legal founder with directors Greg Speed, Kim Rogers, Eric Ming, and that it had seen no evidence creators held legal role/control — affirmative evidence against Cohen holding legal-director control. No Form 990 naming Cohen as officer located. Reported Dec 2026 shutdown unverified; site live Dec 15, 2026. Upgraded reported-unconfirmed → secondary Dec 15, 2026; primary-verified would require relabeling to founder/president program leadership, not control.",
     "relationship": "CONTROLS",
-    "source_name": "The Living Library atlas (secondary synthesis)",
-    "source_url": "https://the-livinglibrary.com/atlas/chorus-creator-collective/",
-    "stake_or_amount": "Co-founded late 2024 with Stuart Perelmuter; described as Chorus president in 2026 reporting; exact legal control post-spin-off unverified",
+    "source_name": "Chorus own site (founder/President); House Oversight letter 2026-03-20 citing D.C. registration records",
+    "source_url": "https://oversight.house.gov/wp-content/uploads/2026/03/Creator-Collective-Inquiry.pdf",
+    "stake_or_amount": "Founder / President (program leadership); no equity stake — nonprofit. Legal control of Creator Collective (Chorus trade name) held by founder Graham Wilson and directors Greg Speed, Kim Rogers, Eric Ming per D.C. records cited by House Oversight 2026-03-20; Cohen not listed as a director",
     "to_entity": "Chorus Creator Incubator"
   },
   {

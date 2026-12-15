@@ -31,14 +31,17 @@ structures."
 
 - `files/database/` — the documented database (source of truth):
   - `outlets.json/.csv` (25), `creators.json/.csv` (10),
-    `links.json/.csv` (237 links), `sources.md` (290 grouped source URLs),
+    `links.json/.csv` (237 links), `sources.md` (294 grouped source URLs),
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
   - Link types: CONTROLS 55, FUNDS 71, HOLDS_SHARES 58, GOVERNS 31,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 106 primary-verified / 106 secondary /
-    17 reported-unconfirmed / 8 stale-flagged. Reported-unconfirmed and
+  - Confidence tiers: 106 primary-verified / 107 secondary /
+    16 reported-unconfirmed / 8 stale-flagged. Reported-unconfirmed and
     stale links stay badged, never published as verified.
   - These layout counts are current as of the Dec 15, 2026
+    weak-control-links pass (237 links, 106/107/16/8; Cohen/Chorus to
+    secondary with legal-control caveat, Bentkey founders stay
+    reported-unconfirmed), following the same day's
     stale creator-license refresh (237 links, 106/106/17/8; five of six
     stale licenses to secondary, Theo Von/Shots stays stale-flagged),
     following the same day's Bentkey/Daily Wire duplicate merge

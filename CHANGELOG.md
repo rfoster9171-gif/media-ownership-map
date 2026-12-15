@@ -167,3 +167,25 @@ Owner decisions after the independent audit. Not published.
   exports in pages/ refreshed. Chart image carries none of the
   affected figures — not regenerated. Hero claim and ~$25.5B Gulf
   hook unchanged. Nothing published.
+
+## 2026-12-15 — Weak control links pass
+
+- The Dec 14 audit's 2 weak CONTROLS links checked against primary
+  sources. Brian Tyler Cohen → Chorus Creator Incubator upgraded
+  reported-unconfirmed → secondary: Chorus's own site names Cohen
+  founder/President and sole listed Leadership, but House Oversight
+  Mar 20, 2026 (citing D.C. records) names Graham Wilson legal founder
+  of Creator Collective with directors Speed/Rogers/Ming; Cohen not a
+  director. Record states program leadership vs legal control.
+- Shapiro/Boreing/Robinson collectively → Bentkey Ventures stays
+  reported-unconfirmed: undated company majority statement quoted
+  secondhand; Florida Apr 8, 2026 report lists all three as managers;
+  Nov 12, 2026 Form D lists Richards CEO, Robinson/Shapiro among 6
+  directors, Boreing absent; collective majority after 2025 $30M /
+  2026 $15M placements unverified.
+- Counts: 237 links unchanged; confidence 106/106/17/8 →
+  106 primary-verified / 107 secondary / 16 reported-unconfirmed /
+  8 stale-flagged. links.json/links.csv identical. sources.md
+  290 → 294 grouped URLs. Both live pages updated to match; page
+  exports in pages/ refreshed. Hero claim and ~$25.5B Gulf hook
+  unchanged. Nothing published.
