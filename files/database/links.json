@@ -1301,7 +1301,7 @@
     "as_of_date": "2026-11-12",
     "confidence": "secondary",
     "from_entity": "Bentkey Ventures, LLC",
-    "notes": "Formerly Forward Publishing, LLC. Naming conflict 'DailyWire Ventures, LLC' in some secondary sources; SEC issuer name is Bentkey Ventures, LLC: https://www.sec.gov/Archives/edgar/data/2131361/000213136126000002/xslFormDX01/primary_doc.xml",
+    "notes": "Formerly Forward Publishing, LLC. Naming conflict 'DailyWire Ventures, LLC' in some secondary sources; SEC issuer name is Bentkey Ventures, LLC: https://www.sec.gov/Archives/edgar/data/2131361/000213136126000002/xslFormDX01/primary_doc.xml Duplicate CONTROLS record merged Dec 15, 2026 (Grok audit flag): same wholly-owned fact also stated via ModPol quoting company statement, https://modpol.org/media/daily-wire/ (Bentkey formerly Forward Publishing, LLC).",
     "relationship": "CONTROLS",
     "source_name": "Company statement quoted in secondary source; SEC Form D issuer name Bentkey Ventures, LLC",
     "source_url": "https://tracktranshate.org/profiles/realDailyWire/",
@@ -1323,7 +1323,7 @@
     "as_of_date": "2015",
     "confidence": "secondary",
     "from_entity": "Farris Wilks",
-    "notes": "Founding backer.",
+    "notes": "Founding backer. Duplicate FUNDS record merged Dec 15, 2026: same $4.7M 2015 founding investment also recorded via ModPol quoting company account, https://modpol.org/media/daily-wire/ (current percentage undisclosed/unverified; Dan Wilks joint credit disputed — NewsGuard correction, do not credit Dan and Farris jointly).",
     "relationship": "FUNDS",
     "source_name": "Axios Dec 2024 via WWSG; company account",
     "source_url": "https://wwsg.com/speaker-news/sara-fischer-the-daily-wire-eyes-growth-investment-in-2025/",
@@ -1356,7 +1356,7 @@
     "as_of_date": "2025-07-31",
     "confidence": "secondary",
     "from_entity": "Unnamed investor (Bentkey Ventures Form D, 2025)",
-    "notes": "Form D does not name investors. Material capital by amount; identity unknown.",
+    "notes": "Form D does not name investors. Material capital by amount; identity unknown. Duplicate FUNDS record merged Dec 15, 2026: same 2025 Form D placement ($30M, 1 unnamed investor, first sale 2025-07-31, filed 2026-04-23) also recorded via WhoJustRaised aggregator, https://www.whojustraised.com/company/bentkey-ventures-llc-2131361/ — do not attribute to Highmount Capital or any named party.",
     "relationship": "HOLDS_SHARES",
     "source_name": "FormDs summary of SEC Form D filed Apr 23, 2026 (first sale Jul 31, 2025)",
     "source_url": "https://www.formds.com/issuers/bentkey-ventures-llc",
@@ -1367,7 +1367,7 @@
     "as_of_date": "2026-10-29",
     "confidence": "primary-verified",
     "from_entity": "Unnamed investor (Bentkey Ventures Form D, 2026)",
-    "notes": "Whether this is part of reported Highmount round unverified.",
+    "notes": "Whether this is part of reported Highmount round unverified. Duplicate FUNDS record merged Dec 15, 2026: same 2026 Form D placement also recorded via FormDs aggregator, https://www.formds.com/issuers/bentkey-ventures-llc (secondary). May or may not be same investor as 2025 placement — unverified, placements not merged with each other.",
     "relationship": "HOLDS_SHARES",
     "source_name": "SEC Form D filed Nov 12, 2026 (first sale Oct 29, 2026)",
     "source_url": "https://www.sec.gov/Archives/edgar/data/2131361/000213136126000002/xslFormDX01/primary_doc.xml",
@@ -2574,17 +2574,6 @@
     "to_entity": "Bentkey Ventures, LLC / The Daily Wire, LLC"
   },
   {
-    "as_of_date": "2026-12",
-    "confidence": "secondary",
-    "from_entity": "Bentkey Ventures, LLC",
-    "notes": "",
-    "relationship": "CONTROLS",
-    "source_name": "ModPol quoting company statement",
-    "source_url": "https://modpol.org/media/daily-wire/",
-    "stake_or_amount": "Wholly owns The Daily Wire, LLC per company statement; Bentkey formerly Forward Publishing, LLC",
-    "to_entity": "The Daily Wire, LLC"
-  },
-  {
     "as_of_date": "2020-06",
     "confidence": "secondary",
     "from_entity": "The Daily Wire, LLC",
@@ -2604,39 +2593,6 @@
     "source_name": "FormDs aggregator rendering of SEC filing",
     "source_url": "https://www.formds.com/issuers/bentkey-ventures-llc",
     "stake_or_amount": "Listed as Director (Benjamin Aaron Shapiro) among related persons on Nov 2026 SEC Form D",
-    "to_entity": "Bentkey Ventures, LLC"
-  },
-  {
-    "as_of_date": "2015",
-    "confidence": "secondary",
-    "from_entity": "Farris Wilks",
-    "notes": "DISPUTED joint credit: Dan Wilks has no ownership stake per NewsGuard correction quoted in research; do not credit Dan and Farris jointly.",
-    "relationship": "FUNDS",
-    "source_name": "ModPol quoting company account",
-    "source_url": "https://modpol.org/media/daily-wire/",
-    "stake_or_amount": "$4.7M initial founding investment 2015 per company account; current percentage undisclosed/unverified",
-    "to_entity": "The Daily Wire"
-  },
-  {
-    "as_of_date": "2025-07-31",
-    "confidence": "secondary",
-    "from_entity": "Unnamed investor (2025 Form D placement)",
-    "notes": "Form D does not name investors. Do not attribute to Highmount Capital or any named party.",
-    "relationship": "FUNDS",
-    "source_name": "WhoJustRaised aggregator of SEC Form D",
-    "source_url": "https://www.whojustraised.com/company/bentkey-ventures-llc-2131361/",
-    "stake_or_amount": "$30,000,000 offered and sold to 1 unnamed investor, first sale 2025-07-31, filed 2026-04-23",
-    "to_entity": "Bentkey Ventures, LLC"
-  },
-  {
-    "as_of_date": "2026-10-29",
-    "confidence": "secondary",
-    "from_entity": "Unnamed investor (2026 Form D placement)",
-    "notes": "May or may not be same investor as 2025 placement or related to reported June 2026 round — unverified, do not merge.",
-    "relationship": "FUNDS",
-    "source_name": "FormDs aggregator rendering of SEC filing",
-    "source_url": "https://www.formds.com/issuers/bentkey-ventures-llc",
-    "stake_or_amount": "$15,000,000 sold of $25,000,000 offering to 1 unnamed investor, first sale 2026-10-29, filed 2026-11-12",
     "to_entity": "Bentkey Ventures, LLC"
   },
   {

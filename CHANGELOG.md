@@ -98,3 +98,24 @@ Owner decisions after the independent audit. Not published.
 - Both live pages updated to match; page exports in pages/ refreshed.
   Chart image carries none of the affected figures — not regenerated.
   Hero claim and ~$25.5B Gulf hook unchanged. Nothing published.
+
+## 2026-12-15 — Bentkey/Daily Wire duplicate merge
+
+- Four duplicate pairs flagged in Grok's audit verified in links.json
+  (same parties, amount/event) and merged, secondary sources preserved
+  in the surviving records' notes: Bentkey Ventures → The Daily Wire
+  CONTROLS (2 secondary records of the wholly-owned fact); Farris Wilks
+  $4.7M 2015 FUNDS (recorded to both Bentkey and The Daily Wire); 2025
+  Form D $30M and 2026 Form D $15M unnamed-investor placements, each
+  recorded as both HOLDS_SHARES and FUNDS (kept HOLDS_SHARES; 2026
+  record stays primary-verified on the SEC Form D). The two placements
+  not merged with each other (same investor unverified); Wilks'
+  HOLDS_SHARES named-owner record is distinct and stays.
+- Counts: 241 → 237 links (CONTROLS 56 → 55, FUNDS 74 → 71,
+  HOLDS_SHARES 58, GOVERNS 31, LICENSES 16, EMPLOYS 6); confidence
+  106/105/17/13 → 106 primary-verified / 101 secondary /
+  17 reported-unconfirmed / 13 stale-flagged. sources.md unchanged at
+  279 grouped URLs (no URL removed). links.json/links.csv identical.
+- Both live pages updated to match; page exports in pages/ refreshed.
+  Chart image carries no link counts — not regenerated. Hero claim and
+  ~$25.5B Gulf hook unchanged. Nothing published.

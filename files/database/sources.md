@@ -2,6 +2,8 @@
 
 Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2a–2d), grouped by outlet/creator. Audience-evidence sources (Pew, Reuters Institute, YouGov, Comscore, Nielsen, Edison, Similarweb) are named with metric and period in outlets.json/creators.json and documented in hidden_files/research-1a–1c. A URL's presence here does not upgrade its confidence level — see links.json `confidence` per claim.
 
+Dec 15, 2026: Bentkey/Daily Wire duplicate merge (241 → 237 links) removed no URLs from this list — the merged records' sources (ModPol, WhoJustRaised, FormDs) are preserved in the surviving records' notes in links.json.
+
 Dec 15, 2026: nine Schedule 13G/13G/A primary documents added for the stale-shareholding refresh (BlackRock Comcast/NYT/USA TODAY Co., Vanguard Capital Management NYT, T. Rowe Price NYT, Vanguard Group USA TODAY Co./Nexstar disaggregation, Miller USA TODAY Co., SOF Ltd News Corp).
 
 Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confirmed at an official URL, this list now uses the official URL. The hidden research files still show the earlier address. Bentkey advocacy pages and stackyear.com holder pages were left (no official filing was found that states the same claim). The Apollo/USA TODAY link points at the SEC Schedule 13G/A primary document (accession 0001104659-26-127307), where 13,945,182 shares = 9.4% was read.
