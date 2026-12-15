@@ -2,6 +2,8 @@
 
 Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2a–2d), grouped by outlet/creator. Audience-evidence sources (Pew, Reuters Institute, YouGov, Comscore, Nielsen, Edison, Similarweb) are named with metric and period in outlets.json/creators.json and documented in hidden_files/research-1a–1c. A URL's presence here does not upgrade its confidence level — see links.json `confidence` per claim.
 
+Dec 15, 2026: eleven URLs added for the stale creator-license refresh (PrizePicks/MoonPay for Theo Von/Shots; Cynopsis and Red Seat roster pages for Tucker Carlson and Megyn Kelly; Apple Podcasts listing for Benny Johnson/Cumulus; Audioboom RNS for Crooked Media; Barrett Media/Talkers for Ben Shapiro/Westwood One). No URLs removed; superseded sources preserved in links.json notes.
+
 Dec 15, 2026: Bentkey/Daily Wire duplicate merge (241 → 237 links) removed no URLs from this list — the merged records' sources (ModPol, WhoJustRaised, FormDs) are preserved in the surviving records' notes in links.json.
 
 Dec 15, 2026: nine Schedule 13G/13G/A primary documents added for the stale-shareholding refresh (BlackRock Comcast/NYT/USA TODAY Co., Vanguard Capital Management NYT, T. Rowe Price NYT, Vanguard Group USA TODAY Co./Nexstar disaggregation, Miller USA TODAY Co., SOF Ltd News Corp).
@@ -296,7 +298,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://barrettmedia.com/2026/04/09/meidastouch-network-completes-round-of-funding-led-by-soros-management-fund/
 - https://radioink.com/2026/08/19/audacy-meidastouch-network-strike-exclusive-podcast-deal/
 
-## Theo Von (8 URLs)
+## Theo Von (10 URLs)
 
 - https://digiday.com/media/spotifys-video-podcast-program-draws-praise-from-creators-and-skepticism-from-networks/
 - https://www.trademarkelite.com/trademark/trademark-detail/99580164/THIS-PAST-WEEKEND
@@ -306,6 +308,8 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.inc.com/jasmine-browley/the-podcast-ad-read-is-losing-ground-to-a-more-lucrative-business-model/91434009
 - https://decrypt.co/303620/moonpay-sponsors-theo-von-full-send-podcasts?amp=1
 - https://podcasts.apple.com/us/podcast/this-past-weekend-w-theo-von/id1190981360
+- https://www.prizepicks.com/press-news/prizepicks-and-shots-announce-expanded-partnership
+- https://www.moonpay.com/newsroom/shots-podcast-network
 
 ## Shawn Ryan (6 URLs)
 
@@ -316,7 +320,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.podcastnewsdaily.com/news/podcast-news-bites-qcode-bell-media-edison-podscape-audio-publishers-association/article_b06479b6-0e9c-4d54-8d46-3b68cbc8567b.html
 - https://digiday.com/media/spotifys-video-podcast-program-draws-praise-from-creators-and-skepticism-from-networks/
 
-## Tucker Carlson (9 URLs)
+## Tucker Carlson (11 URLs)
 
 - https://www.thewrap.com/tucker-carlson-media-company-15-million-1789-capital/
 - https://barrettmedia.com/2025/06/13/tucker-carlson-buys-out-previous-investors-of-digital-startup/
@@ -327,16 +331,20 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.htx.com/feed/community/2607454/
 - https://legalclarity.org/who-owns-alp-pouches-turning-point-brands-tcn/
 - https://pouchdaily.com/article/tucker-carlson-alp-nicotine-pouches-turning-point-brands
+- https://www.cynopsis.com/cynopsis-11-20-2026-the-federal-film-and-tv-tax-credit-is-gaining-momentum/
+- https://www.redseatventures.com/creator-partner-request
 
-## Megyn Kelly (5 URLs)
+## Megyn Kelly (7 URLs)
 
 - https://www.devilmaycaremedia.com/
 - https://www.thewrap.com/fox-acquires-red-seat-ventures/
 - https://www.thewrap.com/megyn-kelly-hires-hope-hicks-media-company-coo/
 - https://barrettmedia.com/2025/07/28/megyn-kelly-names-hope-hicks-as-new-coo-of-devil-may-care-media/
 - https://investor.siriusxm.com/news-events/press-releases/detail/2216/megyn-kelly-to-headline-her-own-siriusxm-channel-as-part-of
+- https://www.cynopsis.com/cynopsis-11-20-2026-the-federal-film-and-tv-tax-credit-is-gaining-momentum/
+- https://www.redseatventures.com/creators37772e4a/megynkelly
 
-## Benny Johnson (8 URLs)
+## Benny Johnson (9 URLs)
 
 - https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?inquirytype=EntityName&directionType=PreviousList&searchNameOrder=BENNYMEDIA%20L210005090310&aggregateId=flal-l21000509031-a7e4f1e3-9cc0-41aa-9567-96fa0e0135e8&searchTerm=BENNY%20LEBEDECKER%20LLC&listNameOrder=BENNYLIZZY%20L180002863530
 - https://ia601009.us.archive.org/0/items/gov.uscourts.flmd.445834/gov.uscourts.flmd.445834.1.0.pdf
@@ -346,6 +354,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://the-livinglibrary.com/article/the-money-behind-benny-johnsons-microphone/
 - https://en.wikipedia.org/wiki/Tenet_Media
 - https://gizmodo.com/right-wing-influencers-like-tim-pool-allegedly-paid-by-kremlin-influence-campaign-2000495148
+- https://podcasts.apple.com/us/podcast/the-benny-show/id1584730781
 
 ## Brian Tyler Cohen (9 URLs)
 
@@ -359,7 +368,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://the-livinglibrary.com/atlas/chorus-creator-collective/
 - https://drkristinlyerly.substack.com/p/chorus-creators-took-back-the-internet
 
-## Pod Save America (25 URLs)
+## Pod Save America (26 URLs)
 
 - https://furm.com/trademarks/crooked-media-reads-97379932
 - https://mentionfox.com/new-brands/good-timeline-studios-50225411
@@ -386,8 +395,12 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://crooked.supercast.com/subscriber_v2/episodes?channel=3456
 - https://www.facebook.com/crookedmedia/posts/pfbid0FgrD3mt9PD31XvZTGfQ1SmA2cihX6Mqzs1MAY6gnagmbBMU7bGyZhfQkGBqjausPl
 - https://www.monetizingmedia.com/p/monetizing-media-apr-24
+- https://www.lse.co.uk/rns/crooked-media-exclusive-commercial-partnership-szhwrjkr8y5u5u6.html
 
-## Ben Shapiro (2 URLs)
+## Ben Shapiro (5 URLs)
 
 - https://tracktranshate.org/profiles/realDailyWire/
 - https://www.formds.com/issuers/bentkey-ventures-llc
+- https://barrettmedia.com/2026/05/14/is-the-daily-wire-missing-news-talk-radio-now/
+- https://barrettmedia.com/2024/11/21/the-daily-wire-westwood-one-wont-renew-deal-to-distribute-shows-from-ben-shapiro-michael-knowles-matt-walsh/
+- https://talkers.com/2024/11/25/talkers-news-notes-250/

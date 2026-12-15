@@ -142,3 +142,28 @@ Owner decisions after the independent audit. Not published.
   links.json/links.csv identical. Both live pages' money-hook sourcing
   updated; page exports in pages/ refreshed. Hero claim unchanged.
   Nothing published.
+
+## 2026-12-15 — Stale creator licenses refresh
+
+- All 6 stale LICENSES links checked against current sources. Five moved
+  stale-flagged → secondary: Tucker Carlson Network → Red Seat Ventures
+  (active 2026-11-20, Cynopsis + Red Seat roster); Megyn Kelly → Red Seat
+  (active Nov-Dec 2026 coexisting with Devil May Care in-house sales team,
+  division/exclusivity undisclosed); Benny Show → Cumulus/Westwood One
+  (still listed on Cumulus Podcast Network Dec 2026, exclusivity
+  unverified vs Nov 2026 direct-sales pitch); Crooked Media → SiriusXM
+  (historical/superseded by Audioboom exclusive effective 2026-02-03,
+  exact SiriusXM termination undisclosed, residual distribution
+  unverified); Ben Shapiro → Westwood One (historical/ended 2024-12-31,
+  no successor terrestrial deal found through May 2026 trade coverage).
+- One stays stale-flagged: This Past Weekend → Shots Podcast Network —
+  latest evidence PrizePicks Jan 2026 sponsorship inclusion; Podium
+  (Night) handling brand partnerships late 2026; SHOTS/Podium division
+  and SHOTS currency unverified.
+- Counts: 237 links unchanged; confidence 106/101/17/13 →
+  106 primary-verified / 106 secondary / 17 reported-unconfirmed /
+  8 stale-flagged. links.json/links.csv identical. sources.md
+  279 → 290 grouped URLs. Both live pages updated to match; page
+  exports in pages/ refreshed. Chart image carries none of the
+  affected figures — not regenerated. Hero claim and ~$25.5B Gulf
+  hook unchanged. Nothing published.

@@ -2145,14 +2145,14 @@
     "to_entity": "Podium (formerly The Roost)"
   },
   {
-    "as_of_date": "2025-01",
+    "as_of_date": "2026-01-29",
     "confidence": "stale-flagged",
     "from_entity": "This Past Weekend",
-    "notes": "Do not assert Shots or Podium as sole ad seller in Dec 2026.",
+    "notes": "MoonPay listed This Past Weekend among Shots Podcast Network's eight shows on 2025-01-30 (https://www.moonpay.com/newsroom/shots-podcast-network). PrizePicks' 2026-01-29 SHOTS extension, running through 2028, separately included sponsorship and integrations on This Past Weekend, although the show was not listed in SHOTS' named slate. Podium (Night, formerly The Roost) listed the show on its official roster checked 2026-12-15, and Inc. reported 2026-11-11 that Podium handled brand-partnership work for Theo Von. No source read establishes termination, exclusivity, or the SHOTS/Podium division of ad-sales rights. Do not assert Shots or Podium as sole ad seller in Dec 2026. Refreshed 2026-12-15; stays stale-flagged — latest SHOTS evidence is Jan 2026 sponsorship inclusion, not a current general mandate.",
     "relationship": "LICENSES",
-    "source_name": "Decrypt",
-    "source_url": "https://decrypt.co/303620/moonpay-sponsors-theo-von-full-send-podcasts?amp=1",
-    "stake_or_amount": "Documented Jan 2025 in MoonPay multi-year partnership slate including This Past Weekend, host-read ads; current status/division vs Podium in Dec 2026 unresolved",
+    "source_name": "PrizePicks press release (SHOTS partnership extension)",
+    "source_url": "https://www.prizepicks.com/press-news/prizepicks-and-shots-announce-expanded-partnership",
+    "stake_or_amount": "No stake disclosed; sponsorship/ad-sales arrangement only — SHOTS currency unverified after 2026-01-29",
     "to_entity": "Shots Podcast Network"
   },
   {
@@ -2255,14 +2255,14 @@
     "to_entity": "Last Country, Inc. / Tucker Carlson Network"
   },
   {
-    "as_of_date": "2025-02-10",
-    "confidence": "stale-flagged",
+    "as_of_date": "2026-11-20",
+    "confidence": "secondary",
     "from_entity": "Tucker Carlson Network",
-    "notes": "Service provider only, not Fox ownership of TCN; clients not paid by Fox / do not report to Fox executives per reporting.",
+    "notes": "Red Seat Ventures' official creator roster (https://www.redseatventures.com/creator-partner-request), checked 2026-12-15, lists Tucker Carlson; Cynopsis reported 2026-11-20 that Red Seat represents Tucker Carlson. No renewal date, duration, revenue share, or other revised terms disclosed in sources read; current sources name Tucker Carlson rather than separately confirming scope for Tucker Carlson Network as an entity. Service provider only, not Fox ownership of TCN. Refreshed 2026-12-15 from stale-flagged (was: TheWrap 2025-02-10 Fox acquisition report, https://www.thewrap.com/fox-acquires-red-seat-ventures/).",
     "relationship": "LICENSES",
-    "source_name": "TheWrap",
-    "source_url": "https://www.thewrap.com/fox-acquires-red-seat-ventures/",
-    "stake_or_amount": "Ad sales / digital-media services; terms undisclosed; whether Carlson remained a client through Dec 2026 unverified",
+    "source_name": "Cynopsis (2026-11-20), corroborated by Red Seat Ventures official creator roster checked 2026-12-15",
+    "source_url": "https://www.cynopsis.com/cynopsis-11-20-2026-the-federal-film-and-tv-tax-credit-is-gaining-momentum/",
+    "stake_or_amount": "Terms undisclosed; ad sales/digital-media services — active as of 2026-11-20",
     "to_entity": "Red Seat Ventures"
   },
   {
@@ -2343,14 +2343,14 @@
     "to_entity": "SiriusXM"
   },
   {
-    "as_of_date": "2025-02-10",
-    "confidence": "stale-flagged",
+    "as_of_date": "2026-11-20",
+    "confidence": "secondary",
     "from_entity": "The Megyn Kelly Show / Devil May Care Media",
-    "notes": "Both Red Seat and in-house team claims coexist in sources — flag for verification.",
+    "notes": "Cynopsis (2026-11-20) lists Megyn Kelly among creators represented by Red Seat Ventures; Red Seat's live creator page (https://www.redseatventures.com/creators37772e4a/megynkelly) offers 60-second baked-in host reads across YouTube, X, podcast and SiriusXM. Devil May Care Media also advertises its own dedicated sales team for The Megyn Kelly Show and MK Media (https://www.devilmaycaremedia.com/); division and exclusivity of sales rights between Red Seat and the in-house team are undisclosed/unverified. SiriusXM multi-year deal announced 2025-10-09 covers its channel and exclusive premiere window; that announcement does not state SiriusXM/SXM Media ad-sales rights. Refreshed 2026-12-15 from stale-flagged (was: TheWrap/Kelly statement 2025-02-10, https://www.thewrap.com/fox-acquires-red-seat-ventures/).",
     "relationship": "LICENSES",
-    "source_name": "TheWrap (Kelly statement)",
-    "source_url": "https://www.thewrap.com/fox-acquires-red-seat-ventures/",
-    "stake_or_amount": "Ad sales per Kelly; terms undisclosed; whether in-house sales team superseded Red Seat by Dec 2026 unverified",
+    "source_name": "Cynopsis (2026-11-20), corroborated by Red Seat Ventures official creator page checked 2026-12-15",
+    "source_url": "https://www.cynopsis.com/cynopsis-11-20-2026-the-federal-film-and-tv-tax-credit-is-gaining-momentum/",
+    "stake_or_amount": "Ad sales/representation; terms undisclosed — active as of Nov-Dec 2026, coexisting with Devil May Care Media in-house sales team; division/exclusivity undisclosed",
     "to_entity": "Red Seat Ventures"
   },
   {
@@ -2376,14 +2376,14 @@
     "to_entity": "Benny Media LLC"
   },
   {
-    "as_of_date": "2024-10-02",
-    "confidence": "stale-flagged",
+    "as_of_date": "2026-12-15",
+    "confidence": "secondary",
     "from_entity": "The Benny Show / Benny Media LLC",
-    "notes": "Deal primary-verified at announcement; current status flagged due to Nov 2026 direct-sales pitch suggesting direct sales alongside or after Cumulus — relationship unverified. Not ownership.",
+    "notes": "Cumulus/Westwood One announced 2024-10-02 that Cumulus Podcast Network would exclusively distribute, market and monetize The Benny Show (https://www.cumulusmedia.com/2024/10/02/the-benny-show-joins-the-cumulus-podcast-network/; price/term undisclosed), and Apple Podcasts still listed the show under Cumulus Podcast Network when updated 2026-12-15. However Benny Johnson's direct-advertising site (https://direct.bennyjohnson.com/login, audience statistics dated 2026-11-16) pitches host-read sponsorships through Benny's own team with 'no network, agency or ad server' and 'no network markup.' Current exclusivity, division between Cumulus and direct sales, and contract term/expiry are undisclosed/unverified; no renewal/departure announcement found 2025-2026. Not ownership. Refreshed 2026-12-15 from stale-flagged.",
     "relationship": "LICENSES",
-    "source_name": "Cumulus Media announcement",
-    "source_url": "https://www.cumulusmedia.com/2024/10/02/the-benny-show-joins-the-cumulus-podcast-network/",
-    "stake_or_amount": "Exclusive distribution, marketing and monetisation announced 2024-10-02; price/term undisclosed; Dec 2026 current status secondary-reported only",
+    "source_name": "Apple Podcasts listing (Cumulus Podcast Network attribution, updated 2026-12-15); Benny Johnson direct-advertising site (stats dated 2026-11-16)",
+    "source_url": "https://podcasts.apple.com/us/podcast/the-benny-show/id1584730781",
+    "stake_or_amount": "Distribution/network listing active as of Dec 2026; price/term undisclosed; current exclusivity unverified — Benny's own team pitches direct host-read sales (Nov 2026)",
     "to_entity": "Cumulus Media / Westwood One"
   },
   {
@@ -2530,14 +2530,14 @@
     "to_entity": "Audioboom"
   },
   {
-    "as_of_date": "2022-03-23",
-    "confidence": "stale-flagged",
+    "as_of_date": "2026-02-03",
+    "confidence": "secondary",
     "from_entity": "Crooked Media, Inc.",
-    "notes": "Do not present SiriusXM as current exclusive ad-sales partner in Dec 2026 without qualification.",
+    "notes": "Exact SiriusXM expiry/termination date undisclosed; no termination announcement found as of Dec 2026. Original deal: SiriusXM PR Newswire 2022-03-23 (https://www.prnewswire.com/news-releases/siriusxm-strikes-multi-year-deal-with-crooked-media-301509011.html). Reported (Bloomberg via TheWrap, 2024) as $150M over three years — unconfirmed in primary sources. Forbes (2026-07-30) says Crooked 'decamped' to Audioboom in Feb 2026. Undated SiriusXM corporate marketing page still lists Crooked Media — possible stale copy or residual non-exclusive distribution; residual relationship unverified. Do not present as active exclusive deal. Refreshed 2026-12-15 from stale-flagged.",
     "relationship": "LICENSES",
-    "source_name": "SiriusXM press release via PR Newswire",
-    "source_url": "https://www.prnewswire.com/news-releases/siriusxm-strikes-multi-year-deal-with-crooked-media-301509011.html",
-    "stake_or_amount": "Exclusive global advertising sales agent announced 2022-03-23 starting May 2022, through 2024 election cycle and beyond; Crooked retained editorial control; current status superseded for ad sales/hosting by Audioboom, exact termination/continuation undisclosed",
+    "source_name": "Audioboom Group plc RNS announcement via London Stock Exchange (2026-02-03)",
+    "source_url": "https://www.lse.co.uk/rns/crooked-media-exclusive-commercial-partnership-szhwrjkr8y5u5u6.html",
+    "stake_or_amount": "Historical/superseded: SXM Media exclusive global podcast ad sales from May 2022 (announced 2022-03-23, through 2024 election cycle and beyond); superseded for hosting, global distribution and network ad sales by Audioboom exclusive commercial partnership effective 2026-02-03 through the 2028 presidential election (Crooked in-house team retains host-read sales except Pod Save the UK)",
     "to_entity": "SiriusXM / SXM Media"
   },
   {
@@ -2597,13 +2597,13 @@
   },
   {
     "as_of_date": "2024-12-31",
-    "confidence": "stale-flagged",
+    "confidence": "secondary",
     "from_entity": "The Ben Shapiro Show / The Daily Wire",
-    "notes": "Historical only, not a Dec 2026 link. No Salem syndication found.",
+    "notes": "Westwood One notified affiliates Nov 2024 it was ceasing distribution (Talkers 2024-11-25, https://talkers.com/2024/11/25/talkers-news-notes-250/; Barrett Media 2024-11-21, https://barrettmedia.com/2024/11/21/the-daily-wire-westwood-one-wont-renew-deal-to-distribute-shows-from-ben-shapiro-michael-knowles-matt-walsh/). No successor terrestrial syndication deal (Salem, Premiere, self-syndication or other) found as of Dec 2026; Barrett Media (2025-11-20 and 2026-05-14) still describes Shapiro/Walsh/Knowles as off terrestrial/national radio. No Salem syndication found. Historical only — do not present as active. Refreshed 2026-12-15 from stale-flagged.",
     "relationship": "LICENSES",
-    "source_name": "Barrett Media",
-    "source_url": "https://barrettmedia.com/2024/11/21/the-daily-wire-westwood-one-wont-renew-deal-to-distribute-shows-from-ben-shapiro-michael-knowles-matt-walsh/",
-    "stake_or_amount": "Radio syndication Apr 2018 to final episode 2024-12-31; Westwood One notified affiliates Nov 2024 it was ceasing distribution; no successor terrestrial deal found",
+    "source_name": "Barrett Media (2026-05-14; original non-renewal report 2024-11-21)",
+    "source_url": "https://barrettmedia.com/2026/05/14/is-the-daily-wire-missing-news-talk-radio-now/",
+    "stake_or_amount": "Historical/ended: Westwood One national radio syndication Apr 2018 to 2024-12-31 (final episode 2024-12-31; also covered Michael Knowles and Matt Walsh one-hour shows); deal not renewed; no successor terrestrial deal found as of Dec 2026",
     "to_entity": "Westwood One (Cumulus Media)"
   }
 ]
