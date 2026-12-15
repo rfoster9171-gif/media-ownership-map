@@ -2,7 +2,7 @@
   {
     "id": "nexstar",
     "name": "Nexstar Media Group",
-    "section": "local-chains-sample",
+    "section": "local-chains",
     "rank_basis": "U.S. TV households reached",
     "stations": "265 full-power TV stations owned/operated/programmed/serviced (37 third-party-owned under local service agreements)",
     "markets": 132,
@@ -13,12 +13,12 @@
     "named_human": "Perry A. Sook, founder, chairman and CEO (6.1% holder)",
     "money": "Total debt $11,409M carrying at 2026-09-30, total net leverage 4.04x; TEGNA acquired 2026-03-19, held separate under injunction, trial 2027-07-06",
     "cross_reference": "The Hill is in the top 25 under Nexstar; NewsNation 100% owned; The CW 82.0% at 2026-09-30 — cross-referenced, not duplicated",
-    "notes": "Sample chain for Local chains section, added Dec 15, 2026. Hero claim (top 25) unaffected."
+    "notes": "Local chains section (Tier 1), added Dec 15, 2026. Hero claim (top 25) unaffected."
   },
   {
     "id": "sinclair",
     "name": "Sinclair, Inc.",
-    "section": "local-chains-sample",
+    "section": "local-chains",
     "rank_basis": "U.S. TV households reached",
     "stations": "178 television stations owned/operated/serviced",
     "markets": 79,
@@ -28,7 +28,71 @@
     "controller": "Smith brothers, 79.8% voting power at 2026-11-10 (dual-class)",
     "named_human": "David D. Smith, executive chairman; Christopher S. Ripley, president and CEO",
     "money": "Total debt $4,035M at 2026-09-30, total leverage 5.1x; Diamond Sports equity terminated 2025-01-02",
-    "cross_reference": "Holds 9.9% of Scripps non-voting Class A at 2026-01-16 (stale-flagged); $7.00/share bid rejected 2025-12-16",
-    "notes": "Sample chain for Local chains section, added Dec 15, 2026. Hero claim (top 25) unaffected."
+    "cross_reference": "Holds 9.9% of Scripps limited-voting Class A (elects 3 of 12 directors; share count at 2025-09-30, filed 2026-01-16, stale-flagged); $7.00/share bid rejected 2025-12-16",
+    "notes": "Local chains section (Tier 1), added Dec 15, 2026. Hero claim (top 25) unaffected."
+  },
+  {
+    "id": "gray-media",
+    "name": "Gray Media, Inc.",
+    "section": "local-chains",
+    "rank_basis": "% of U.S. TV households reached, undiscounted (FCC-discounted in drawer)",
+    "stations": null,
+    "markets": 117,
+    "reach_undiscounted": "~37% of U.S. TV households (2026-09-30, pre-UHF-discount)",
+    "reach_fcc_discounted": "~25% after UHF discount (FY2025 10-K, 114 markets — not updated at 117)",
+    "scale_as_of": "2026-09-30",
+    "controller": "Howell-Robinson family, in excess of 48.5% combined voting power (2026-03-06; Class A 10 votes/share)",
+    "named_human": "Hilton H. Howell Jr., executive chairman and CEO; Pat LaPlatney, president and co-CEO",
+    "money": "Debt principal $5,822M, net leverage 5.70x at 2026-09-30; $600M Series A preferred, 8% cash/8.5% PIK, holder not named in current filings",
+    "cross_reference": "Bought Allen Media stations in 10 markets for $171M (2026); station swap with Scripps closed 2026-05-15",
+    "notes": "Tier 1 local chain, added Dec 15, 2026. Gray publishes markets (117), no official station count — stations left null rather than estimated. FCC-discounted reach is the FY2025 10-K figure at 114 markets, not updated at 117. Series A preferred holder not named in current filings. Hero claim (top 25) unaffected."
+  },
+  {
+    "id": "ew-scripps",
+    "name": "The E.W. Scripps Company",
+    "section": "local-chains",
+    "rank_basis": "% of U.S. TV households reached (basis labeled per figure — the two reach figures are not a matched pair)",
+    "stations": "about 60 local stations",
+    "markets": 40,
+    "reach_undiscounted": "~25% of TV households, Local Media only, basis unlabeled in 10-K (do not call undiscounted)",
+    "reach_fcc_discounted": "~38% FCC-discounted whole-company incl. ION — not a matched pair with the Local Media figure",
+    "scale_as_of": "2026-12-08 stations/markets; reach FY2025 10-K",
+    "controller": "Scripps Family Agreement signatories: 93.3% of Common Voting class (elects 9 of 12 directors), 14.8% of Class A",
+    "named_human": "Adam P. Symson, president/CEO; Kim Williams, independent board chair",
+    "money": "Debt $2.5B at 2026-09-30 plus $150M paydown 2026-11-30; Berkshire/Columbia $600M preferred 9% compounding, $166M unpaid dividends, warrant 23.1M Class A at $13",
+    "cross_reference": "Sinclair holds 9.9% of limited-voting Class A (elects 3 of 12 directors; stale-flagged, share count 2025-09-30/filed 2026-01-16), $7 bid rejected 2025-12-16; Gray swap 2026-05-15",
+    "notes": "Tier 1 local chain, added Dec 15, 2026. Class A is limited-voting (elects 3 of 12 directors), not non-voting — corrected Dec 15, 2026 in every copy. Reach figures are not a matched pair (Local Media unlabeled basis vs whole-company FCC-discounted incl. ION). Hero claim (top 25) unaffected."
+  },
+  {
+    "id": "hearst",
+    "name": "Hearst (Hearst Television + Hearst Newspapers)",
+    "section": "local-chains",
+    "rank_basis": "% of U.S. TV households reached (actual coverage; FCC coverage labeled separately)",
+    "stations": 35,
+    "markets": 27,
+    "reach_undiscounted": "19.3% actual coverage (BIA via TVNewsCheck Aug 2025, 2024 basis)",
+    "reach_fcc_discounted": "13.6% FCC coverage (same ranking)",
+    "scale_as_of": "stations/markets Dec 2026 company site; reach Aug 2025; newspapers 30 dailies + 50 weeklies company-reported",
+    "controller": "Hearst Family Trust, sole common shareholder, 13 trustees elect 26-member board",
+    "named_human": "William R. Hearst III, chairman; Steven R. Swartz, president/CEO; Michael J. Hayes, Hearst Television president",
+    "money": "No net debt (2025 annual letter); 2025 revenue $13.5B; Business Media (incl. Fitch) 60% of profit — Fitch alone biggest source, share undisclosed; ESPN 18%; A+E 100% since 2026-09-30 (~$1.3B closing)",
+    "cross_reference": "ESPN 18% (Disney 72%, NFL 10%); A+E wholly owned; Fitch profit engine",
+    "notes": "Tier 1 local chain, added Dec 15, 2026. Private company: figures are company-reported/unaudited where noted; Fitch's individual profit share is undisclosed. Hero claim (top 25) unaffected."
+  },
+  {
+    "id": "alden-medianews-group",
+    "name": "Alden Global Capital / MediaNews Group",
+    "section": "local-chains",
+    "rank_basis": "Newspaper scale beside broadcast reach — not comparable to TV-household %; second-largest US newspaper owner by Medill 2024 title count (170 vs Gannett 310), company calls itself largest private operator",
+    "stations": "77 daily + 150+ weekly (company-claimed, undated) — counts conflict (Medill 170 total 2024; 235+ publications Dec 2026 boilerplate); weekly definition irreconcilable, flag it",
+    "markets": "national; Chicago Tribune, Denver Post, NY Daily News, Mercury News, Orange County Register, Sun Sentinel, Boston Herald among majors",
+    "reach_undiscounted": null,
+    "reach_fcc_discounted": null,
+    "scale_as_of": "2026-12-13",
+    "controller": "Alden Global Capital funds hold majority voting interest in MNG Enterprises (exact % undisclosed)",
+    "named_human": "Heath Freeman, Alden president/control person; R. Joseph Fuchs, MNG chairman; Guy Gilmore, MNG COO; Randall D. Smith founding member (role primary only to 2021, stale-flagged)",
+    "money": "Tribune Publishing taken private 2021-05-24 at $17.25/share; $278M acquisition debt: $218M Cerberus first lien (matured 2026-05-24, refinancing unverified) + $60M related-party loan from MNG at 13% (6% cash/7% PIK); current debt undisclosed",
+    "cross_reference": "Baltimore Sun sold to David D. Smith personally (not Sinclair) Jan 2024; Detroit News sold to USA TODAY Co. Jan 2026; DallasNews bids failed vs Hearst 2025; Toledo Blade agreed Dec 2026, pending",
+    "notes": "Tier 1 local chain, added Dec 15, 2026, listed last: newspaper scale is not comparable to TV-household reach. Title counts conflict and the weekly definition is irreconcilable — flagged, not resolved. Exact Alden voting % and current debt undisclosed; Cerberus refinancing unverified. Hero claim (top 25) unaffected."
   }
 ]

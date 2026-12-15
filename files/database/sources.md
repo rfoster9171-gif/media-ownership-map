@@ -422,9 +422,9 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://barrettmedia.com/2024/11/21/the-daily-wire-westwood-one-wont-renew-deal-to-distribute-shows-from-ben-shapiro-michael-knowles-matt-walsh/
 - https://talkers.com/2024/11/25/talkers-news-notes-250/
 
-## Local chains sample — Nexstar + Sinclair (6 URLs)
+## Local chains — Nexstar + Sinclair (6 URLs)
 
-Added Dec 15, 2026 for the Local chains sample section (Nexstar + Sinclair records; TEGNA held-separate, Smith brothers voting control).
+Added Dec 15, 2026 for the Local chains section (Nexstar + Sinclair records; TEGNA held-separate, Smith brothers voting control).
 
 - https://www.sec.gov/Archives/edgar/data/1142417/000119312526449939/nxst-20260930.htm
 - https://www.sec.gov/Archives/edgar/data/1142417/000119312526129955/nxst-ex10_1.htm
@@ -432,3 +432,41 @@ Added Dec 15, 2026 for the Local chains sample section (Nexstar + Sinclair recor
 - https://www.sec.gov/ix?doc=/Archives/edgar/data/1971213/000197121326000017/sbgi-20260422.htm
 - https://www.sec.gov/Archives/edgar/data/1971213/000201238326001760/xslSCHEDULE_13G_X02/primary_doc.xml
 - https://www.sec.gov/Archives/edgar/data/832428/000197121326000004/xslSCHEDULE_13D_X01/primary_doc.xml
+
+## Local chains — Gray Media (4 URLs)
+
+Added Dec 15, 2026 (Tier 1 completion; Howell-Robinson voting control, Series A preferred holder unnamed in current filings).
+
+- https://www.sec.gov/ix?doc=/Archives/edgar/data/43196/000143774926009956/gtn20260321_def14a.htm
+- https://www.sec.gov/Archives/edgar/data/43196/000143774926035462/gtn20260930_10q.htm
+- https://www.sec.gov/Archives/edgar/data/43196/000143774926032446/gtn20261009_8k.htm
+- https://www.sec.gov/Archives/edgar/data/43196/000113577826000014/primary_doc.xml
+
+## Local chains — E.W. Scripps (3 URLs)
+
+Added Dec 15, 2026 (Tier 1 completion; Family Agreement control, Berkshire/Columbia preferred; Class A limited-voting, elects 3 of 12).
+
+- https://www.sec.gov/Archives/edgar/data/832428/000119312526116733/ssp-20260319.htm
+- https://scripps.com/press-releases/scripps-reports-q3-2026-financial-results/
+- https://www.sec.gov/Archives/edgar/data/832428/000083242826000010/ssp-20251231.htm
+
+## Local chains — Hearst (6 URLs)
+
+Added Dec 15, 2026 (Tier 1 completion; private company, Hearst releases unaudited; ESPN/A+E/Fitch stakes).
+
+- https://www.editorandpublisher.com/stories/paul-g-taylor-elected-a-trustee-of-the-hearst-family-trust,256725
+- https://www.editorandpublisher.com/stories/new-directors-elected-at-hearst,260855
+- https://www.hearst.com/-/2025-annual-letter-from-steve-swartz
+- https://s206.q4cdn.com/979796730/files/doc_financials/2026/q3/q3-fy26-earnings.pdf
+- https://app.edgar.tools/filing/1744489/0001744489-26-000066/dis-20261003.htm
+- https://www.fitch.group/history
+
+## Local chains — Alden / MediaNews Group (5 URLs)
+
+Added Dec 15, 2026 (Tier 1 completion; newspaper scale not comparable to TV-household reach; title counts conflict, flagged).
+
+- https://www.sec.gov/Archives/edgar/data/58361/000119312522120480/d290304dsc13da.htm
+- https://www.sec.gov/Archives/edgar/data/1413898/000090514825003333/xslSCHEDULE_13D_X01/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/1593195/000114036121013417/nt10023211x1_defm14a.htm
+- https://www.sec.gov/Archives/edgar/data/1413898/000090514825002790/enhancedproposalletter.htm
+- https://www.sec.gov/Archives/edgar/data/1593195/000119312521173983/d187846dsc13da.htm

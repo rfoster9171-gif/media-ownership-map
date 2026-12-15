@@ -299,8 +299,9 @@ Owner decisions after the independent audit. Not published.
   Ripley CEO; 178 stations/79 markets Nov 2026, reach ~38%
   undiscounted / ~23% FCC at 2025-12-31 (dates kept separate); debt
   $4,035M, 5.1x; GAMCO 10.9% of Class A (1.8% voting), BlackRock 5.9%
-  of Class A; Sinclair → Scripps 9.9% non-voting Class A stale-flagged
-  (last verified 2026-01-16).
+  of Class A; Sinclair → Scripps 9.9% Class A stale-flagged
+  (share count 2025-09-30, filed 2026-01-16; voting description
+  corrected later Dec 15, 2026 — limited-voting, elects 3 of 12).
 - Counts: 248 → 256 links; CONTROLS 54 → 56, FUNDS 71 → 72,
   HOLDS_SHARES 58 → 61, GOVERNS 43 → 45 (LICENSES 16, EMPLOYS 6
   unchanged); confidence 113/111/16/8 → 120 primary-verified /
@@ -309,3 +310,63 @@ Owner decisions after the independent audit. Not published.
   grouped URLs; new local-chains.json/.csv (2 sample chains).
   Embedded page data replaced with the 256-record database; page
   exports refreshed. Nothing published; repo stays private.
+
+## 2026-12-15 — Local chains Tier 1 complete: Gray, Scripps, Hearst, Alden
+
+- Remaining Tier 1 chains integrated from verified research; sample/
+  in-progress labeling removed from both pages and the database.
+  Rank order: Nexstar, Sinclair, Gray, Scripps, Hearst, Alden
+  (households reached; Alden last, newspaper metric labeled not
+  comparable to TV-household %). Hero claim and top-25 bands untouched.
+  Scope line added: Tier 2 Cox/Graham/Allen held for a second pass;
+  smaller groups (Morgan Murphy, Lilly) excluded by scale cutoff;
+  private chains (Hearst/Alden) carry more secondary/company-reported
+  badges, stated honestly in the methodology.
+- Gray Media: Howell-Robinson family >48.5% combined voting power at
+  2026-03-06 (Class A 10 votes/share; individual lines overlap, do not
+  sum); Hilton H. Howell Jr. executive chairman/CEO, Pat LaPlatney
+  president/co-CEO; 117 markets, ~37% of TV households pre-UHF-discount
+  at 2026-09-30, no official station count (FCC ~25% is FY2025 10-K at
+  114 markets, not updated); debt principal $5,822M, net leverage
+  5.70x; Wells Fargo admin agent Term Loan G $675M due 2030; $600M
+  Series A preferred 8%/8.5% PIK, holder unnamed (secondary);
+  Miller Value Partners 8.07% of common at 2026-05-13.
+- E.W. Scripps: Family Agreement signatories 93.3% of Common Voting
+  (elects 9 of 12) and 14.8% of Class A; Adam P. Symson CEO, Kim
+  Williams independent chair; about 60 stations/40 markets; reach
+  ~25% Local Media only (basis unlabeled in 10-K) vs ~38%
+  FCC-discounted whole-company incl. ION — not a matched pair; debt
+  $2.5B at 2026-09-30 plus $150M paydown 2026-11-30;
+  Berkshire/Columbia $600M preferred 9% compounding, $166M unpaid
+  dividends, warrant 23.1M Class A at $13; JPMorgan admin agent;
+  Schwab IM 6.1% and GAMCO 5.7% of Class A. Sinclair → Scripps 9.9%
+  corrected in every copy: Class A is limited-voting (elects 3 of
+  12), not non-voting; stays stale-flagged, share count 2025-09-30
+  filed 2026-01-16, no newer Sinclair 13D/A found.
+- Hearst: Family Trust sole common shareholder, 13 trustees elect
+  26-member board (Hearst release, private/unaudited); William R.
+  Hearst III chairman, Steven R. Swartz president/CEO, Michael J.
+  Hayes Hearst Television president; 35 stations/27 markets, 19.3%
+  actual / 13.6% FCC coverage (BIA via TVNewsCheck Aug 2025);
+  newspapers 30 dailies + 50 weeklies company-reported; no net debt,
+  2025 revenue $13.5B; ESPN 18%, A+E 100% since 2026-09-30 (~$1.3B
+  closing, announced ~$1.2B), Fitch Group 100% since 2018 and biggest
+  profit source (share undisclosed).
+- Alden/MediaNews: Alden funds majority voting interest in MNG
+  Enterprises (exact % undisclosed); Heath Freeman Alden president,
+  R. Joseph Fuchs MNG chairman, Guy Gilmore MNG COO, Randall D. Smith
+  role stale-flagged (primary only to 2021); 77 daily + 150+ weekly
+  company-claimed undated — counts conflict (Medill 170 total 2024;
+  235+ publications Dec 2026 boilerplate), weekly definition
+  irreconcilable, flagged; Tribune Publishing taken private
+  2021-05-24 at $17.25/share; $218M Cerberus first lien matured
+  2026-05-24 (refinancing unverified) + $60M MNG related-party loan
+  at 13%; MNG holds 9.9% of DallasNews.
+- Counts: 256 → 285 links; CONTROLS 56 → 61, FUNDS 72 → 78,
+  HOLDS_SHARES 61 → 68, GOVERNS 45 → 56 (LICENSES 16, EMPLOYS 6
+  unchanged); confidence 120/111/16/9 → 147 primary-verified /
+  112 secondary / 16 reported-unconfirmed / 10 stale-flagged.
+  links.csv regenerated identical to links.json; sources.md 311 → 329
+  grouped URLs; local-chains.json/.csv 2 → 6 records. Embedded page
+  data replaced with the 285-record database; page exports refreshed.
+  Nothing published; repo stays private.
