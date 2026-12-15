@@ -432,3 +432,22 @@ cutoff; private chains carry more secondary/company-reported badges.
 ## 2026-12-15 — Grok round-2 assignment
 
 - HANDOFF.md: round-2 audit assignment added (local chains, named humans, counts 305 links 160/118/16/11, conventions). No data change.
+
+## 2026-12-15 — Grok round-2 audit merged, six fixes applied
+
+- PR #2 merged on GitHub (AUDIT-ROUND2.md); owner approved all six fixes
+  including claim/count changes.
+- Fix 1: outlets.json/.csv USA Today note — Two Seas Capital 9.7% largest
+  disclosed holder; Apollo-managed funds 9.4% holder + senior lender;
+  Vanguard 0% reporting person (was "Apollo top shareholder").
+- Fix 2: The Hill Vanguard sentence unified to companion wording in
+  database + dense page.
+- Fix 3: Sinclair tile date split shown (178/79 Nov 4, 2026; ~38% reach
+  Dec 31, 2025) on both pages.
+- Fix 4: dense-map FCC-discount figures moved from tile face to drawer.
+- Fix 5: Nexstar BlackRock 10.5% dated Mar 31, 2025 13G everywhere.
+- Fix 6: three Hearst links (Family Trust, W.R. Hearst III, M.J. Hayes)
+  downgraded primary-verified → secondary (Editor & Publisher syndication).
+- Counts: 305 links unchanged; confidence 160/118/16/11 →
+  157 primary-verified / 121 secondary / 16 reported-unconfirmed /
+  11 stale-flagged, reconciled in database, both pages, README, HANDOFF.

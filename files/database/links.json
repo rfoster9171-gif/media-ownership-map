@@ -2966,8 +2966,8 @@
     "as_of_date": "Dec 2026 snapshot (Hearst release)",
     "source_name": "Hearst release via Editor & Publisher",
     "source_url": "https://www.editorandpublisher.com/stories/paul-g-taylor-elected-a-trustee-of-the-hearst-family-trust,256725",
-    "confidence": "primary-verified",
-    "notes": "Tier 1 local chain, added Dec 15, 2026. Private company — Hearst's own release, unaudited. Scale: Hearst Television 35 stations in 27 markets (Dec 2026 company site), 19.3% actual coverage / 13.6% FCC coverage (BIA via TVNewsCheck Aug 2025, 2024 basis); Hearst Newspapers 30 dailies + 50 weeklies company-reported."
+    "confidence": "secondary",
+    "notes": "Tier 1 local chain, added Dec 15, 2026. Private company — Hearst's own release, unaudited. Scale: Hearst Television 35 stations in 27 markets (Dec 2026 company site), 19.3% actual coverage / 13.6% FCC coverage (BIA via TVNewsCheck Aug 2025, 2024 basis); Hearst Newspapers 30 dailies + 50 weeklies company-reported. Downgraded primary-verified → secondary Dec 15, 2026 (Grok round-2 audit): source is a Hearst release read via Editor & Publisher syndication, same method tiered secondary for Guardian/NPR titles."
   },
   {
     "from_entity": "William R. Hearst III",
@@ -2977,8 +2977,8 @@
     "as_of_date": "Dec 2026 snapshot (Hearst release)",
     "source_name": "Hearst release via Editor & Publisher",
     "source_url": "https://www.editorandpublisher.com/stories/new-directors-elected-at-hearst,260855",
-    "confidence": "primary-verified",
-    "notes": "Tier 1 local chain, added Dec 15, 2026. Private company — Hearst's own release, unaudited."
+    "confidence": "secondary",
+    "notes": "Tier 1 local chain, added Dec 15, 2026. Private company — Hearst's own release, unaudited. Downgraded primary-verified → secondary Dec 15, 2026 (Grok round-2 audit): source is a Hearst release read via Editor & Publisher syndication, same method tiered secondary for Guardian/NPR titles."
   },
   {
     "from_entity": "Steven R. Swartz",
@@ -2999,8 +2999,8 @@
     "as_of_date": "Dec 2026 snapshot (Hearst release)",
     "source_name": "Hearst release via Editor & Publisher",
     "source_url": "https://www.editorandpublisher.com/stories/new-directors-elected-at-hearst,260855",
-    "confidence": "primary-verified",
-    "notes": "Tier 1 local chain, added Dec 15, 2026. Private company — Hearst's own release, unaudited."
+    "confidence": "secondary",
+    "notes": "Tier 1 local chain, added Dec 15, 2026. Private company — Hearst's own release, unaudited. Downgraded primary-verified → secondary Dec 15, 2026 (Grok round-2 audit): source is a Hearst release read via Editor & Publisher syndication, same method tiered secondary for Guardian/NPR titles."
   },
   {
     "from_entity": "Hearst",

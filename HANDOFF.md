@@ -35,7 +35,7 @@ structures."
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
   - Link types: CONTROLS 69, FUNDS 82, HOLDS_SHARES 70, GOVERNS 62,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 160 primary-verified / 118 secondary /
+  - Confidence tiers: 157 primary-verified / 121 secondary /
     16 reported-unconfirmed / 11 stale-flagged. Reported-unconfirmed and
     stale links stay badged, never published as verified.
   - These layout counts are current as of the Dec 15, 2026 Local chains
@@ -213,3 +213,11 @@ Audit, in order:
 
 Same coordination rules below: branch only, PR back, owner approves
 claim changes, nothing public.
+
+Round 2 outcome (Dec 15, 2026): PR #2 merged (AUDIT-ROUND2.md); all six
+fixes applied with owner approval — USA Today note corrected (Two Seas
+9.7% largest disclosed holder), The Hill Vanguard sentence unified,
+Sinclair tile date split shown, dense-map FCC figures drawer-only,
+Nexstar BlackRock 10.5% dated Mar 31, 2025 13G, three Hearst links
+downgraded to secondary. Current split: 305 links, 157 primary-verified /
+121 secondary / 16 reported-unconfirmed / 11 stale-flagged.

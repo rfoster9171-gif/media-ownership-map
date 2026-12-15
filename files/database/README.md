@@ -12,7 +12,7 @@ Snapshot: December 2026. Scope approved by Roland Dec 14, 2026: Top 25 U.S. outl
 | local-chains.json / local-chains.csv | 9 | Local chains Tier 1 + Tier 2 complete (Nexstar, Sinclair, Gray, Scripps, Hearst, Cox, Graham, Allen, Alden/MediaNews), Dec 15, 2026; separate lens ranked by TV households reached (Alden last, newspaper metric labeled), not part of top-25 bands |
 | sources.md | 343 grouped URLs | Every outlet/creator has ≥1 source URL |
 
-Link confidence: primary-verified 160, secondary 118, reported-unconfirmed 16, stale-flagged 11 (sum 305). CSV row counts match JSON (validated programmatically; audience_evidence is flattened to text in CSV, structured in JSON).
+Link confidence: primary-verified 157, secondary 121, reported-unconfirmed 16, stale-flagged 11 (sum 305). CSV row counts match JSON (validated programmatically; audience_evidence is flattened to text in CSV, structured in JSON).
 
 ## Schema
 
