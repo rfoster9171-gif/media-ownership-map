@@ -183,3 +183,33 @@ not changes to published claims.
   ratings presentation) before it merges.
 - Nothing goes public — no sharing, posting, or public link — without
   the owner's explicit word. This repo stays private.
+
+## Round 2 assignment (Dec 15, 2026)
+
+State at handoff: 305 links, confidence 160 primary-verified /
+118 secondary / 16 reported-unconfirmed / 11 stale-flagged; 25 outlets +
+10 creators + 9 local chains. Round 1 (PR #1) merged Dec 14, 2026.
+Since then: stale shareholdings/licenses refreshed, Bentkey duplicates
+merged, $12.00 Gulf price primary-cited, Cohen/Chorus relabeled,
+"How we know" methodology added, named humans surfaced for all 35
+outlets/creators, Local chains section built (Tier 1 + Tier 2),
+verbiage/number conventions standardized.
+
+Audit, in order:
+1. Local chains records (Nexstar/TEGNA, Sinclair, Gray, Scripps, Hearst,
+   Cox, Graham, Allen, Alden): control/voting %, reach basis labels
+   (actual vs FCC discount), debt figures, named humans — trace to
+   sources; flag any unlabeled denominator or stale station count.
+2. Named-human additions (Guardian, Reuters, NPR, AP, BBC, Univision
+   leadership): titles current, tiers honest (secondary where syndicated).
+3. Counts reconcile everywhere: 305 links, 160/118/16/11, type splits;
+   hero claim (8 of 25, 3 controlling owners) and ~$25.5B Gulf hook
+   unchanged and primary-backed; page/database drift check on both
+   exports in pages/.
+4. Convention consistency: tile/drawer wording and number formats follow
+   the Dec 15 standard ("<stations> stations, <markets> markets, <X>% of
+   TV households"; FCC figure drawer-only, labeled).
+5. Publication embarrassments: overclaims, stale figures, dead URLs.
+
+Same coordination rules below: branch only, PR back, owner approves
+claim changes, nothing public.

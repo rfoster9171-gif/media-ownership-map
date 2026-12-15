@@ -428,3 +428,7 @@ cutoff; private chains carry more secondary/company-reported badges.
 - Counts unchanged: 305 links; confidence 160 primary-verified /
   118 secondary / 16 reported-unconfirmed / 11 stale-flagged. Page
   exports refreshed; mobile overflow 0. Nothing published; repo private.
+
+## 2026-12-15 — Grok round-2 assignment
+
+- HANDOFF.md: round-2 audit assignment added (local chains, named humans, counts 305 links 160/118/16/11, conventions). No data change.
