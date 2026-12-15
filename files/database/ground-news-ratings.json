@@ -1,0 +1,470 @@
+{
+  "source": "Ground News",
+  "accessed": "2026-12-14",
+  "methodology": "Bias = average of AllSides, Ad Fontes Media, and Media Bias/Fact Check ratings; factuality = average of Ad Fontes Media and Media Bias/Fact Check ratings; publication-level, not article-level. Per https://ground.news/rating-system",
+  "methodology_url": "https://ground.news/rating-system",
+  "outlets": [
+    {
+      "outlet_id": "fox-news",
+      "outlet_name": "Fox News",
+      "ground_news_profile_name": "Fox News",
+      "ground_news_url": "https://ground.news/interest/fox-news_a44aba",
+      "bias": "Right",
+      "bias_by_rater": null,
+      "factuality": "Mixed",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile page states: 'We rank Fox News as Mixed factuality.'"
+    },
+    {
+      "outlet_id": "abc-news",
+      "outlet_name": "ABC News",
+      "ground_news_profile_name": "Abc News",
+      "ground_news_url": "https://ground.news/interest/abc-news_409efb",
+      "bias": "Lean Left",
+      "bias_by_rater": null,
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile name is rendered 'Abc News' by Ground News. Factuality from search text for this profile: 'We've assigned a rating of Very High factuality to Abc News'; opened page text showed bias breakdown but not the factuality intro sentence."
+    },
+    {
+      "outlet_id": "nbc-news",
+      "outlet_name": "NBC News",
+      "ground_news_profile_name": "NBC News",
+      "ground_news_url": "https://ground.news/interest/nbc-news",
+      "bias": "Lean Left",
+      "bias_by_rater": null,
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Distinct from separate 'NBC' profile (ground.news/interest/nbc), which was not used."
+    },
+    {
+      "outlet_id": "cnn",
+      "outlet_name": "CNN",
+      "ground_news_profile_name": "CNN",
+      "ground_news_url": "https://ground.news/interest/cnn",
+      "bias": "Lean Left",
+      "bias_by_rater": null,
+      "factuality": "High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": ""
+    },
+    {
+      "outlet_id": "cbs-news",
+      "outlet_name": "CBS News",
+      "ground_news_profile_name": "CBS News",
+      "ground_news_url": "https://ground.news/interest/a1771bed-d732-4b94-980a-6896c8955b21",
+      "bias": "Center",
+      "bias_by_rater": null,
+      "factuality": "High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile URL uses a UUID slug rather than cbs-news."
+    },
+    {
+      "outlet_id": "ms-now",
+      "outlet_name": "MS NOW",
+      "ground_news_profile_name": "MS NOW",
+      "ground_news_url": "https://ground.news/interest/msnbc",
+      "bias": "Left",
+      "bias_by_rater": null,
+      "factuality": "Mixed",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Ground News has updated the profile name to MS NOW, but the URL slug remains msnbc (former name MSNBC) and the listed website is still msnbc.com. Page states: 'We rank MS NOW as Mixed factuality.'"
+    },
+    {
+      "outlet_id": "associated-press",
+      "outlet_name": "Associated Press",
+      "ground_news_profile_name": "Associated Press News",
+      "ground_news_url": "https://ground.news/interest/ccbfa5bc-c8f9-43f2-aab8-8a0f783100bd",
+      "bias": "Lean Left",
+      "bias_by_rater": null,
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profiled as 'Associated Press News' (website apnews.com), not 'Associated Press' or 'AP'. Distinct from Australian Associated Press profile, which was not used."
+    },
+    {
+      "outlet_id": "pbs",
+      "outlet_name": "PBS",
+      "ground_news_profile_name": "PBS NewsHour",
+      "ground_news_url": "https://ground.news/interest/pbs-newshour",
+      "bias": "Lean Left",
+      "bias_by_rater": null,
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "No plain 'PBS' Ground News profile found in searches (site:ground.news 'PBS Bias & Factuality Rating'; site:ground.news/interest PBS 'Average Bias Rating'; site:ground.news/interest/pbs 'PBS'). Closest/only national PBS profile is 'PBS NewsHour' (website pbs.org); ratings recorded are for PBS NewsHour specifically, not a general PBS profile — parent should decide whether to map to PBS or treat as null. Factuality from search text: 'We rank PBS NewsHour as Very High factuality'; opened page text showed bias breakdown but not the factuality intro sentence. Local profiles (Lakeland PBS, Arizona PBS) were not used."
+    },
+    {
+      "outlet_id": "bbc-news",
+      "outlet_name": "BBC News",
+      "ground_news_profile_name": "BBC News",
+      "ground_news_url": "https://ground.news/interest/bbc-news_bf95f4",
+      "bias": "Center",
+      "bias_by_rater": null,
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile is 'BBC News' (website bbc.co.uk). Factuality from search text for this profile: 'BBC News's aggregated factuality score is Very High'; opened page text showed bias breakdown but not the factuality intro sentence."
+    },
+    {
+      "outlet_id": "npr",
+      "outlet_name": "NPR",
+      "ground_news_profile_name": "Npr",
+      "ground_news_url": "https://ground.news/interest/npr",
+      "bias": "Lean Left",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": "Lean Left",
+        "Media Bias/Fact Check": "Lean Left"
+      },
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile page states: 'We've assigned a media bias rating of Lean Left to Npr' and 'We rank Npr as Very High factuality.' Profile name is rendered 'Npr' on Ground News."
+    },
+    {
+      "outlet_id": "new-york-times",
+      "outlet_name": "The New York Times",
+      "ground_news_profile_name": null,
+      "ground_news_url": "https://ground.news/interest/new-york-times",
+      "bias": null,
+      "bias_by_rater": null,
+      "factuality": null,
+      "accessed": "2026-12-14",
+      "profile_verified": false,
+      "notes": "No Ground News profile/rating text found. Searched: site:ground.news \"New York Times Bias & Factuality Rating\"; \"ground.news/interest\" \"New York Times\"; site:ground.news \"New York Times Opinion\" Bias Factuality; \"New York Times\" \"Average Bias Rating\" ground.news; \"The New York Times Bias & Factuality Rating\" Ground; \"New York Times's media bias is\" Ground News; \"assigned a media bias rating\" \"New York Times\" ground.news; site:ground.news/interest nytimes Bias; \"News from The New York Times\" ground.news Lean Left; \"Information about The New York Times\" \"Media Bias Ratings\". None returned a Ground News NYT profile page with a rating. Direct browser.open of https://ground.news/interest/new-york-times returned no readable text. No separate NYT news vs opinion Ground News profiles were found in these searches. Ratings not borrowed from AllSides/Ad Fontes/MBFC or other sites."
+    },
+    {
+      "outlet_id": "usa-today",
+      "outlet_name": "USA Today",
+      "ground_news_profile_name": "USA Today",
+      "ground_news_url": "https://ground.news/interest/usa-today",
+      "bias": "Lean Left",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": "Lean Left",
+        "Media Bias/Fact Check": "Lean Left"
+      },
+      "factuality": null,
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile page states average bias Lean Left; per-rater breakdown shown in Ground News search-result text for this profile (opened page extract omitted the per-rater line). Neither opened page nor search text stated a factuality rating (factuality section is paywalled: 'Reveal Factuality Ratings by upgrading to a Premium account'), so factuality left null rather than inferred."
+    },
+    {
+      "outlet_id": "wall-street-journal",
+      "outlet_name": "The Wall Street Journal",
+      "ground_news_profile_name": "Wall Street Journal",
+      "ground_news_url": "https://ground.news/interest/wall-street-journal",
+      "bias": "Center",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": "Center",
+        "Media Bias/Fact Check": "Lean Right"
+      },
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Used the main 'Wall Street Journal' profile. Profile states bias Center and 'Wall Street Journal's factuality rating is Very High.' Search site:ground.news \"Wall Street Journal Opinion\" Bias returned only this same main profile; no separate WSJ opinion profile was found in that search."
+    },
+    {
+      "outlet_id": "washington-post",
+      "outlet_name": "The Washington Post",
+      "ground_news_profile_name": "The Washington Post",
+      "ground_news_url": "https://ground.news/interest/the-washington-post",
+      "bias": "Lean Left",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Lean Left",
+        "AllSides": "Lean Left",
+        "Media Bias/Fact Check": "Lean Left"
+      },
+      "factuality": "High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile slug is the-washington-post (not washington-post). Page states bias Lean Left and 'we've assigned a High factuality rating.'"
+    },
+    {
+      "outlet_id": "new-york-post",
+      "outlet_name": "New York Post",
+      "ground_news_profile_name": "New York Post",
+      "ground_news_url": "https://ground.news/interest/new-york-post",
+      "bias": "Lean Right",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Lean Right",
+        "AllSides": "Right",
+        "Media Bias/Fact Check": "Lean Right"
+      },
+      "factuality": "Mixed",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Opened slug profile shows average Lean Right and per-rater breakdown; Ground News search-result text for New York Post (also appearing under a UUID interest URL with identical ratings) states 'We rank New York Post as Mixed factuality.'"
+    },
+    {
+      "outlet_id": "politico",
+      "outlet_name": "Politico",
+      "ground_news_profile_name": "Politico",
+      "ground_news_url": "https://ground.news/interest/politico",
+      "bias": "Lean Left",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Lean Left",
+        "AllSides": "Lean Left",
+        "Media Bias/Fact Check": "Lean Left"
+      },
+      "factuality": "High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile states bias Lean Left (all three raters leanLeft) and 'Politico's factuality rating is High.' Same profile also appears under a UUID interest URL in search results; slug URL opened and recorded."
+    },
+    {
+      "outlet_id": "newsmax",
+      "outlet_name": "Newsmax",
+      "ground_news_profile_name": "Newsmax",
+      "ground_news_url": "https://ground.news/interest/newsmax",
+      "bias": "Right",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Right",
+        "AllSides": "Lean Right",
+        "Media Bias/Fact Check": "Right"
+      },
+      "factuality": "Mixed",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Opened slug profile shows average Right and per-rater breakdown; Ground News search-result text for Newsmax (also appearing under a UUID interest URL with identical ratings) states 'We rank Newsmax as Mixed factuality.'"
+    },
+    {
+      "outlet_id": "reuters",
+      "outlet_name": "Reuters",
+      "ground_news_profile_name": "Reuters",
+      "ground_news_url": "https://ground.news/interest/reuters_fa2539",
+      "bias": "Center",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": "Center",
+        "Media Bias/Fact Check": "Center"
+      },
+      "factuality": "Very High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile opened; page states Center bias and Very High factuality. Per-rater breakdown (all Center) from Ground News search-result text for the same profile; the opened page text omitted the breakdown lines. A duplicate UUID profile URL for Reuters also appears in search results with the same ratings."
+    },
+    {
+      "outlet_id": "the-guardian",
+      "outlet_name": "The Guardian",
+      "ground_news_profile_name": "The Guardian",
+      "ground_news_url": "https://ground.news/interest/the-guardian",
+      "bias": "Lean Left",
+      "bias_by_rater": {
+        "Ad Fontes Media": null,
+        "AllSides": null,
+        "Media Bias/Fact Check": null
+      },
+      "factuality": null,
+      "accessed": "2026-12-14",
+      "profile_verified": false,
+      "notes": "UNVERIFIED PROFILE: search for site:ground.news \"The Guardian Bias & Factuality Rating\" returned no Guardian profile (only Guardian Liberty Voice, UCSD Guardian, The Guardian Nigeria, etc.), and opening https://ground.news/interest/the-guardian timed out and was not retried. Bias Lean Left is taken only from Ground News article-page source tags in search results (\"The Guardian / Lean Left\", London, United Kingdom), not from an opened profile; no per-rater breakdown or factuality statement was found, so factuality=null. This is The Guardian, not a separate Guardian US profile (no Guardian US profile found in search). Parent should re-verify the profile directly before publishing."
+    },
+    {
+      "outlet_id": "newsweek",
+      "outlet_name": "Newsweek",
+      "ground_news_profile_name": "Newsweek",
+      "ground_news_url": "https://ground.news/interest/newsweek",
+      "bias": "Center",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": "Center",
+        "Media Bias/Fact Check": "Lean Right"
+      },
+      "factuality": "High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile opened; average Center with breakdown shown on page. Factuality High from Ground News search-result text for this profile (\"we've assigned a High factuality rating\" to Newsweek); the opened page itself paywalls the factuality section. A duplicate UUID profile URL also appears with identical ratings."
+    },
+    {
+      "outlet_id": "telemundo",
+      "outlet_name": "Telemundo",
+      "ground_news_profile_name": "Telemundo",
+      "ground_news_url": "https://ground.news/interest/telemundo",
+      "bias": "Lean Left",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": "Lean Left",
+        "Media Bias/Fact Check": null
+      },
+      "factuality": null,
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile opened; average Lean Left, only AllSides and Ad Fontes shown (no Media Bias/Fact Check line). No factuality statement found on the opened page or in search text, so factuality=null (section is paywalled). Local Telemundo station profiles are separate and mostly unrated; not used."
+    },
+    {
+      "outlet_id": "univision",
+      "outlet_name": "Univision",
+      "ground_news_profile_name": "Univision",
+      "ground_news_url": "https://ground.news/interest/univision",
+      "bias": "Center",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": null,
+        "Media Bias/Fact Check": null
+      },
+      "factuality": null,
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile opened (search did not surface it; opened via the slug URL). Average Center based solely on Ad Fontes Media Center; no AllSides or Media Bias/Fact Check line shown. No factuality statement found, so factuality=null. CAUTION: profile lists website tudn.com, and a Ground News article-page source tag in search results labels Univision Lean Left, which conflicts with this profile's Center average — possible duplicate Univision interest; parent should verify which profile Ground News applies to Univision news coverage before publishing."
+    },
+    {
+      "outlet_id": "the-daily-wire",
+      "outlet_name": "The Daily Wire",
+      "ground_news_profile_name": "The Daily Wire",
+      "ground_news_url": "https://ground.news/interest/43bb32a1-d15d-42eb-87a5-536b96c9e2f9",
+      "bias": "Right",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Right",
+        "AllSides": "Right",
+        "Media Bias/Fact Check": "Right"
+      },
+      "factuality": "Mixed",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile name is exactly \"The Daily Wire\" (Nashville, dailywire.com); profile URL is a UUID slug, not the-daily-wire. Profile opened; average Right, all three raters Right. Factuality Mixed from Ground News search-result text for this profile (\"aggregated factuality score is Mixed\"); opened page paywalls the factuality section."
+    },
+    {
+      "outlet_id": "the-hill",
+      "outlet_name": "The Hill",
+      "ground_news_profile_name": "The Hill",
+      "ground_news_url": "https://ground.news/interest/the-hill",
+      "bias": "Center",
+      "bias_by_rater": {
+        "Ad Fontes Media": "Center",
+        "AllSides": "Center",
+        "Media Bias/Fact Check": "Center"
+      },
+      "factuality": "High",
+      "accessed": "2026-12-14",
+      "profile_verified": true,
+      "notes": "Profile opened; page states Center bias (all three raters Center) and \"We rank The Hill as High factuality.\" A duplicate UUID profile URL also appears in search results with identical ratings."
+    },
+    {
+      "outlet_id": "the-atlantic",
+      "outlet_name": "The Atlantic",
+      "ground_news_profile_name": "The Atlantic",
+      "ground_news_url": "https://ground.news/interest/the-atlantic",
+      "bias": "Lean Left",
+      "bias_by_rater": {
+        "Ad Fontes Media": null,
+        "AllSides": null,
+        "Media Bias/Fact Check": null
+      },
+      "factuality": null,
+      "accessed": "2026-12-14",
+      "profile_verified": false,
+      "notes": "UNVERIFIED PROFILE: search for site:ground.news \"The Atlantic Bias & Factuality Rating\" returned no Atlantic profile (only Atlas News / Atlantic Council), and opening https://ground.news/interest/the-atlantic timed out and was not retried. Bias Lean Left is taken only from a Ground News article-page source tag in search results (\"The Atlantic / Lean Left\", Washington, United States), not from an opened profile; no per-rater breakdown or factuality statement was found, so factuality=null. Atlantic Council (Lean Right/High) is a different outlet and was not used. Parent should re-verify the profile directly before publishing."
+    }
+  ],
+  "creators": [
+    {
+      "bias": null,
+      "creator_id": "joe-rogan",
+      "factuality": null,
+      "name": "Joe Rogan",
+      "notes": "No 'Joe Rogan Bias & Factuality Rating' source profile found. Ground News has a topic/interest page about him (https://ground.news/interest/joe-rogan, 'News about Joe Rogan' with coverage bias breakdown, not a rating of him as a publication) and labels 'The Joe Rogan Experience' Lean Right in Podcasts & Opinions mentions on story pages; no factuality rating profile found.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": "Left",
+      "creator_id": "meidastouch",
+      "factuality": "Mixed",
+      "name": "MeidasTouch",
+      "notes": "Profile opened and verified 2026-12-14: 'MeidasTouch News's media bias is Left' (Left from Ad Fontes Media, Media Bias/Fact Check, and AllSides) and 'we've assigned a Mixed factuality rating'. Separately, 'The MeidasTouch Podcast' is labelled Far Left in Podcasts & Opinions mentions; the source profile rating recorded here is Left/Mixed.",
+      "profile_exists": true,
+      "profile_name": "MeidasTouch News (meidasnews.com)",
+      "profile_url": "https://ground.news/interest/meidasnewscom"
+    },
+    {
+      "bias": null,
+      "creator_id": "theo-von",
+      "factuality": null,
+      "name": "Theo Von",
+      "notes": "No 'Theo Von Bias & Factuality Rating' source profile found (exact-phrase search returned no results). 'This Past Weekend with Theo Von' is labelled Lean Right in a Podcasts & Opinions mention; no factuality rating profile found.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": null,
+      "creator_id": "shawn-ryan",
+      "factuality": null,
+      "name": "Shawn Ryan",
+      "notes": "No 'Shawn Ryan Bias & Factuality Rating' source profile found; searches returned only Ground News story pages mentioning him/The Shawn Ryan Show, with no bias/factuality rating profile and no podcast bias label observed.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": null,
+      "creator_id": "tucker-carlson",
+      "factuality": null,
+      "name": "Tucker Carlson",
+      "notes": "No 'Tucker Carlson Bias & Factuality Rating' source profile found (exact-phrase search returned no results). Ground News has a topic/interest page about him (https://ground.news/interest/tucker-carlson, 'News about Tucker Carlson' coverage breakdown, not a rating of him as a publication) and labels 'The Tucker Carlson Show' Right in Podcasts & Opinions mentions; no factuality rating profile found.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": null,
+      "creator_id": "megyn-kelly",
+      "factuality": null,
+      "name": "Megyn Kelly",
+      "notes": "No 'Megyn Kelly Bias & Factuality Rating' source profile found (exact-phrase search returned no results). Ground News has a topic/interest page about her (https://ground.news/interest/megyn-kelly, 'News about Megyn Kelly' coverage breakdown, not a rating of her as a publication) and labels 'The Megyn Kelly Show' Right in Podcasts & Opinions mentions; no factuality rating profile found.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": null,
+      "creator_id": "benny-johnson",
+      "factuality": null,
+      "name": "Benny Johnson",
+      "notes": "No 'Benny Johnson Bias & Factuality Rating' source profile found. 'The Benny Show' (featuring Benny Johnson) is labelled Far Right in Podcasts & Opinions mentions; no factuality rating profile found.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": null,
+      "creator_id": "brian-tyler-cohen",
+      "factuality": null,
+      "name": "Brian Tyler Cohen",
+      "notes": "No 'Brian Tyler Cohen Bias & Factuality Rating' source profile found (exact-phrase search returned no results). 'No Lie with Brian Tyler Cohen' is labelled Left in Podcasts & Opinions mentions; no factuality rating profile found.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": null,
+      "creator_id": "pod-save-america",
+      "factuality": null,
+      "name": "Pod Save America",
+      "notes": "No 'Pod Save America Bias & Factuality Rating' source profile found, and no Crooked Media source rating profile found in search. 'Pod Save America' is labelled Far Left in Podcasts & Opinions mentions; no factuality rating profile found.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    },
+    {
+      "bias": null,
+      "creator_id": "ben-shapiro",
+      "factuality": null,
+      "name": "Ben Shapiro",
+      "notes": "No 'Ben Shapiro Bias & Factuality Rating' source profile found. 'The Ben Shapiro Show' is labelled Right in Podcasts & Opinions mentions. A related but distinct publication profile exists for The Daily Wire (https://ground.news/interest/43bb32a1-d15d-42eb-87a5-536b96c9e2f9; bias Right, factuality Mixed per search snippet; profile opened confirms Average Bias Rating: Right) — not counted as a Ben Shapiro profile, to avoid forcing a match.",
+      "profile_exists": false,
+      "profile_name": null,
+      "profile_url": null
+    }
+  ]
+}

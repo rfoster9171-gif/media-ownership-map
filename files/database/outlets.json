@@ -1,0 +1,867 @@
+[
+  {
+    "id": "fox-news",
+    "name": "Fox News",
+    "band": "A",
+    "type": "cable news network",
+    "foreign_origin": false,
+    "ultimate_parent": "Fox Corporation",
+    "controller": "Lachlan Murdoch via LGC Holdco, LLC",
+    "control_mechanism": "Dual-class: Class B voting (Class A non-voting); LGC Holdco 38.76% of Class B, ~20.3% economic (calculated), voting solely Lachlan Murdoch's through appointed managing director to 2050; 44% Class B cap",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "38%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "24% offline / 17% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "36%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "77,661,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "notes": "In FOX News Media / Cable Network Programming. Legal subsidiary Fox News Network, LLC per secondary citation of Exhibit 21 — primary unverified. Donors not applicable/disclosed (for-profit)."
+  },
+  {
+    "id": "abc-news",
+    "name": "ABC News",
+    "band": "A",
+    "type": "broadcast news division",
+    "foreign_origin": false,
+    "ultimate_parent": "The Walt Disney Company",
+    "controller": "none — widely held",
+    "control_mechanism": "Single-class common stock; no dual-class, controlling shareholder or board-control agreement identified",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "36%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "19% offline / 9% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "29%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "30,000,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "notes": "News division of American Broadcasting Companies, Inc. d/b/a ABC News, indirect wholly owned Disney subsidiary. No sale/spin by Dec 2026. Donors not applicable/disclosed (for-profit)."
+  },
+  {
+    "id": "nbc-news",
+    "name": "NBC News",
+    "band": "A",
+    "type": "broadcast news division",
+    "foreign_origin": false,
+    "ultimate_parent": "Comcast Corporation",
+    "controller": "Brian L. Roberts",
+    "control_mechanism": "All Comcast Class B: non-dilutable 33 1/3% combined voting, 15 votes/share, separate approval rights; ~0.26% economic via Class B alone, ~1% incl. Class A (approx., flagged)",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "35%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "16% offline / 8% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "28%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "62,830,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "notes": "Via NBCUniversal Media, LLC; exact intermediate LLC unverified. Retained by Comcast in Versant spin 2 Jan 2026. NBCUniversal+Sky spin announced 29 Jun 2026, pending ~mid-2027, not closed. Donors N/A."
+  },
+  {
+    "id": "cnn",
+    "name": "CNN",
+    "band": "A",
+    "type": "cable news network",
+    "foreign_origin": false,
+    "ultimate_parent": "Skydance Corporation",
+    "controller": "Ellison family (Lawrence J. Ellison and David Ellison)",
+    "control_mechanism": "Class A = 100% voting, Class B non-voting; Ellison family ~77.5% of Harbor Lights Entertainment, Inc. which holds all Class A; ~35% economic post-WBD (secondary, flagged)",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "33%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "19% offline / 14% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "32%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "55,985,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "notes": "Parent changed 6 Oct 2026: ex-Warner Bros. Discovery, now sister network to CBS News. Legal entity Cable News Network, Inc. subsidiary line unverified primary. Lawrence/David split of 77.5% unverified. Donors N/A."
+  },
+  {
+    "id": "cbs-news",
+    "name": "CBS News",
+    "band": "A",
+    "type": "broadcast news division",
+    "foreign_origin": false,
+    "ultimate_parent": "Skydance Corporation",
+    "controller": "Ellison family (Lawrence J. Ellison and David Ellison)",
+    "control_mechanism": "Class A = 100% voting, Class B non-voting; Ellison family ~77.5% of Harbor Lights (100% of Class A), RedBird ~22.5%; ~35% economic post-WBD (secondary, flagged)",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "30%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "16% offline / 8% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "26%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "73,796,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "notes": "Operating entity CBS Broadcasting Inc. o/b/o CBS News; TV Media segment. Skydance closed 7 Aug 2025 (Redstone/NAI exit), WBD acquired 6 Oct 2026, parent renamed Skydance Corporation. Donors N/A."
+  },
+  {
+    "id": "ms-now",
+    "name": "MS NOW",
+    "band": "B",
+    "type": "cable news network",
+    "foreign_origin": false,
+    "ultimate_parent": "Versant Media Group, Inc.",
+    "controller": "Brian L. Roberts",
+    "control_mechanism": "All Versant Class B (377,775 shares): non-dilutable 33 1/3% combined voting, 15 votes/share, separate approval rights; 0.26% economic via Class B (derived)",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience; surveyed as MSNBC)",
+        "value": "22%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "7% offline (online not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable; rename-recognition effect flagged)",
+        "value": "10%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Nielsen primetime average-minute audience, total viewers (TV only, not reach/cume, not survey %)",
+        "value": "1,031,000",
+        "period": "Nov 2026",
+        "source": "Nielsen via Adweek"
+      }
+    ],
+    "notes": "Formerly MSNBC, rebranded 15 Nov 2025. Independent since Versant spin closed 2 Jan 2026; Comcast retained nothing. Intermediate MS NOW Cable, LLC secondary only, unverified. Donors N/A."
+  },
+  {
+    "id": "associated-press",
+    "name": "Associated Press",
+    "band": "B",
+    "type": "independent not-for-profit news cooperative (wire agency)",
+    "foreign_origin": false,
+    "ultimate_parent": "none — independent cooperative, no parent or outside shareholders verified",
+    "controller": "none — member-governed nonprofit; no controlling member verified",
+    "control_mechanism": "U.S. newspaper members elect a 10-member board (Apr 2026; directors elected by members or appointed by directors, 9-year eligibility, chair exempt); U.S. broadcasters are also members",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "21%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "17%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "73.4m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "notes": "Chair Gracia C. Martore; Vice Chair Maribel Perez Wadsworth, President/CEO of Knight Foundation — disclosed GOVERNS + FUNDS interlock. AP 2025 annual report publishes no total revenue and no breakdown (member assessments, licensing, commercial, philanthropy, government all undisclosed); no Form 990 for the AP cooperative itself located. Customers in 126 countries, 220 locations in 90 countries (2025); reader donations +447% in 2025, dollar base undisclosed. Material philanthropy is largely routed via sister organisation AP Fund for Journalism (created 2024), not AP parent revenue. ~20 other named foundation supporters listed with no amounts — materiality unverified, not mapped as material funders. Funding is not proof of editorial influence."
+  },
+  {
+    "id": "pbs",
+    "name": "PBS",
+    "band": "B",
+    "type": "private 501(c)(3) nonprofit membership corporation (public television)",
+    "foreign_origin": false,
+    "ultimate_parent": "none — no owner, no shares",
+    "controller": "none — member-governed nonprofit; PBS does not own its member stations",
+    "control_mechanism": "27-person board: 14 professional directors elected by 151 member licensees (operating >330 stations, each separately incorporated and FCC-licensed), 12 general directors elected by the board, plus president Paula Kerger; 3-year unpaid terms. Board split labelled reported, not re-verified in a 2026 primary document",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "21%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "8% offline (PBS News; online not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "12%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "PBS monthly linear primetime reach, adults (cume, all PBS primetime programming, not news-only, not average-minute audience)",
+        "value": "over 36 million",
+        "period": "Monthly (reported Dec 10, 2026)",
+        "source": "PBS/Nielsen press release"
+      }
+    ],
+    "notes": "PBS controls PBS Enterprises, PBS Foundation and PBS UK, and 60% of Public Media Distribution LLC (WGBH Educational Foundation 40%). FY2026 audited (ended 30 Jun 2026) total $803.0M: ventures/licensing $224.1M (27.9%), member dues ~$191.4M (23.8%), donated broadcast rights $174.8M (21.8%, non-cash), grants/contributions ~$148.7M (18.5%), investment $36.3M, other $27.7M incl. sponsorship/underwriting $24.7M; one unnamed customer = ~23% of FY2026 revenue. Federal CPB funding ended 2025-26: Rescissions Act of 2025 (P.L. 119-28) rescinded $1.07bn CPB FY2026+FY2027 appropriations, CPB board voted to dissolve 5 Jan 2026, EO 14290 permanently enjoined 31 Mar 2026 without restoring money. Pre-cut CPB was $59.8M = 16% of $373.4M budget. NewsHour corporate funders named (BDO, BNSF, Consumer Cellular, American Cruise Lines, Raymond James), amounts undisclosed — not mapped as confirmed material. Funding is not proof of editorial influence."
+  },
+  {
+    "id": "bbc-news",
+    "name": "BBC News",
+    "band": "B",
+    "type": "UK chartered public corporation (BBC News within the British Broadcasting Corporation)",
+    "foreign_origin": true,
+    "ultimate_parent": "none — chartered public corporation, no owner or shareholders; Board members are the Corporation",
+    "controller": "none — governed by 14-member BBC Board; UK government appoints Chair + 4 Nation Members (5/14 seats) by Order in Council and sets Charter/licence-fee framework",
+    "control_mechanism": "Charter 1 Jan 2017-31 Dec 2027 (art. 3 requires editorial independence); Board appoints other 5 non-executives and Director-General/Editor-in-Chief; DCMS Secretary of State determines licence-fee level (art. 43); Ofcom regulates via Operating Licence and Broadcasting Code, fines to £250,000",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "21%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "9% offline / 9% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "20%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "92.4m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "notes": "Chair Samir Shah (4 Mar 2024-3 Mar 2028); Director-General Matt Brittin from 18 May 2026. Group income 2025/26 £5,962M = licence fee £3,879M (65.1%) + other/commercial/grants £2,083M (34.9%); public-service income £4,260M, licence fee 91.1% of it. News & Current Affairs content spend £263M (genre only — no total BBC News budget disclosed). U.S. BBC.com/app commercially funded (ad-supported + $49.99/yr, $8.99/mo pay model from 26 Jun 2025); U.S./Americas revenue and subscriber numbers not disclosed. Charter White Paper not yet published at Dec 2026 snapshot; Dec 2026 household-levy/£150 reports unverified. BBC Media Action is a separate charity, not BBC News funding. Funding is not proof of editorial influence."
+  },
+  {
+    "id": "npr",
+    "name": "NPR",
+    "band": "B",
+    "type": "nonprofit membership corporation (public radio)",
+    "foreign_origin": false,
+    "ultimate_parent": "none — no owner, no shares, no government board seat",
+    "controller": "none — member-governed nonprofit; member stations legally separate, not controlled by NPR",
+    "control_mechanism": "23 directors: 12 station managers elected by 246 member licensees (operating >1,000 signals), 9 public directors elected by board and confirmed by members, President/CEO, NPR Foundation chair; NPR Foundation sole member is NPR Inc., endowment net assets $382.3M at 30 Sep 2025",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "20%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "8% offline / 8% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "12%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "NPR weekly radio listeners, persons 12+ (weekly cume, not average-minute audience)",
+        "value": "21.9m",
+        "period": "Spring 2026",
+        "source": "Nielsen Audio Nationwide via National Public Media (sponsor arm, self-reported)"
+      }
+    ],
+    "notes": "FY2025 audited consolidated total revenues/gains/support $363,081,080 (includes $34.8M releases from donor restrictions — not new money): station programming fees $100,992,810 (27.8%), corporate sponsorship $95,691,773 (26.4%), contributions cash $99,169,724 total, PRSS contract $4,576,362 (1.3%). Audited statements retrieved via proxy of media.npr.org PDF — re-pull from NPR before publication. Direct federal was ~1% pre-cut; CPB stream ended (P.L. 119-28 rescission, CPB dissolved Jan 2026, EO 14290 held unconstitutional 31 Mar 2026 without restoring money). No audited donor/sponsor dollar list located; Schedule B names redacted; most individual giving sits at station level. Funding is not proof of editorial influence."
+  },
+  {
+    "id": "new-york-times",
+    "name": "The New York Times",
+    "band": "B",
+    "type": "newspaper / digital news",
+    "foreign_origin": false,
+    "ultimate_parent": "The New York Times Company (NYSE: NYT)",
+    "controller": "Ochs-Sulzberger Trust",
+    "control_mechanism": "Dual-class board election: trust holds 94.6% of Class B (Mar 3, 2026), Class B elects 9 of 13 directors, ~1.3% economic stake; Class B transfer restrictions and trust indenture directing retention of Class B",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "19%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "7% offline / 13% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "23%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "61,416,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "notes": "Public company; no material donor disclosed meeting threshold. Historical Headway philanthropic funding ($4M over three years, Ford/Stavros Niarchos/Hewlett) excluded as not current-year. Class A holder figures have mixed as-of dates; definitive Dec 2026 ranking unverified. Additional family entity in aggregate 94.6% Class B / 3.5% Class A position is unnamed in proxy."
+  },
+  {
+    "id": "usa-today",
+    "name": "USA Today",
+    "band": "C",
+    "type": "newspaper / digital news network",
+    "foreign_origin": false,
+    "ultimate_parent": "USA TODAY Co., Inc. (NYSE: TDAY; Gannett Co., Inc. renamed Nov 2025)",
+    "controller": "none — widely held",
+    "control_mechanism": "Single common-stock class, no dual-class/super-voting disclosed; largest holder <10%; 80% supermajority charter/bylaw provisions for certain amendments and director removal (2026 proposal to eliminate: vote outcome unverified)",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "14%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "6% offline / 7% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "17%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "72.6m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "notes": "Exact operating subsidiary holding the brand unverified. Apollo-managed funds are both top shareholder and senior lender (FUNDS). No disclosed donor meeting threshold. Several 13G figures stale; Vanguard disaggregated Mar 2026 so 5.8% is not a current single-holder figure. Bank of America 6.0% is secondary-aggregator only, unverified."
+  },
+  {
+    "id": "wall-street-journal",
+    "name": "The Wall Street Journal",
+    "band": "C",
+    "type": "newspaper / digital news",
+    "foreign_origin": false,
+    "ultimate_parent": "News Corporation (News Corp), via Dow Jones segment",
+    "controller": "Lachlan Murdoch via LGC Holdco, LLC (plurality, not majority)",
+    "control_mechanism": "Non-voting Class A / voting Class B (one vote per share); LGC Holdco holds 34.8% of voting Class B (Aug 28, 2026 denominator), ~11.6% economic (calculated); sole voting authority via Lachlan Murdoch's appointed Cruden 2, LLC managing director; 44% voting-power cap in Sep 8, 2025 stockholders agreement; trusts to 2050; 30,404,378 Class B shares pledged",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "13%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "15%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "WSJ total subscriptions, average in quarter (paid relationships incl. enterprise, not reach; digital-only 4.663m)",
+        "value": "5.008m",
+        "period": "Quarter ended Sep 30, 2026",
+        "source": "News Corp earnings release"
+      },
+      {
+        "metric": "WSJ print circulation, average daily copies (not digital subscribers or reach)",
+        "value": "391,200",
+        "period": "Six months to Mar 2026",
+        "source": "AAM via Press Gazette"
+      }
+    ],
+    "notes": "Exact legal-entity name of WSJ publisher (commonly Dow Jones & Company, Inc.) not re-verified in FY2026 10-K Exhibit 21. No material donor disclosed. Departing Murdoch siblings' reported ~$3.3B payout not in primary announcement read — unverified, not used."
+  },
+  {
+    "id": "washington-post",
+    "name": "The Washington Post",
+    "band": "C",
+    "type": "newspaper / digital news",
+    "foreign_origin": false,
+    "ultimate_parent": "Nash Holdings LLC → WP Company LLC (private)",
+    "controller": "Jeff Bezos personally",
+    "control_mechanism": "Private wholly owned: 100% voting and 100% economic; bought Oct 1, 2013 for $250M; explicitly not Amazon",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "12%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "8% online (offline not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "15%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Washington Post digital subscribers (paid relationships, not reach; no company-reported 2026 figure found)",
+        "value": "~2.0m",
+        "period": "Q1 2026",
+        "source": "FIPP/WAN-IFRA snapshot via secondary reporting (unverified)"
+      }
+    ],
+    "notes": "Current intermediate structure secondary-verified only (private, no filings). No other shareholders. Loss-covering injections undisclosed — no FUNDS figure. Feb 2026: ~one-third staff cut, publisher Will Lewis stepped down, Jeff D'Onofrio temporary publisher; status after Feb 2026 unverified (search rate limit). Reported ~$100M 2024 loss unverified. No sale found 2025-2026."
+  },
+  {
+    "id": "new-york-post",
+    "name": "New York Post",
+    "band": "C",
+    "type": "newspaper / digital news",
+    "foreign_origin": false,
+    "ultimate_parent": "News Corporation (News Corp), via NYP Holdings / News Media segment",
+    "controller": "Lachlan Murdoch via LGC Holdco, LLC (plurality, not majority)",
+    "control_mechanism": "Same News Corp bloc as Wall Street Journal: 34.8% of voting Class B, ~11.6% economic (calculated), sole voting authority via Lachlan Murdoch appointee, 44% voting cap, trusts to 2050",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "9%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "13%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "84.1m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      },
+      {
+        "metric": "New York Post print circulation, average daily copies (not visits or reach)",
+        "value": "112,400",
+        "period": "Six months to Mar 2026",
+        "source": "AAM via Press Gazette"
+      }
+    ],
+    "notes": "Full legal name 'NYP Holdings, Inc.' seen only in secondary profile; 10-K snippet says 'NYP Holdings' — verify suffix in Exhibit 21. No separate Post-level shareholder register disclosed; no minority holder disclosed. California Post launched early 2026 within NYP Holdings. No material donor disclosed."
+  },
+  {
+    "id": "politico",
+    "name": "Politico",
+    "band": "D",
+    "type": "digital political news / B2B subscriptions",
+    "foreign_origin": false,
+    "ultimate_parent": "Axel Springer SE (Berlin, private)",
+    "controller": "Mathias Döpfner (voting control of Axel Springer SE); Friede Springer and Mathias Döpfner jointly 95% economic",
+    "control_mechanism": "Axel Springer 100% owner since Oct 19, 2021; Döpfner exercises voting rights over Friede Springer's shares under 2020 arrangement (secondary source; primary agreement not obtained), giving effective voting control",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "9% online (offline not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "13%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "25.9m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "notes": "Exact U.S. operating subsidiary legal name unverified. KKR/CPP exited Axel Springer Apr 29, 2025 — former holders, no current link. Individual Friede Springer/Döpfner economic split post-2025 not disclosed. 2021 deal reported ~$1B, not company-confirmed. No material donor disclosed; Politico Pro/government subscriptions are customer revenue, not donations — do not label any government a FUNDS link without primary contract data."
+  },
+  {
+    "id": "newsmax",
+    "name": "Newsmax",
+    "band": "D",
+    "type": "cable news network",
+    "foreign_origin": false,
+    "ultimate_parent": "Newsmax Inc.",
+    "controller": "Christopher Ruddy",
+    "control_mechanism": "All Class A (39,239,297 shares, 10 votes/share) via Christopher Ruddy Revocable Trust; ~81.3% voting / ~30.4% economic (calculated, 4 Nov 2026 counts); NYSE controlled company",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "5% offline (Newsmax TV; online not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "10%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Nielsen total-day average-minute audience (TV only, not reach/cume; second-hand via Mediaite summaries)",
+        "value": "127,000",
+        "period": "Through Nov 19, 2026",
+        "source": "Nielsen via Mediaite summaries (unverified)"
+      }
+    ],
+    "notes": "Newsmax Inc. owns 100% of Newsmax Media, Inc. IPO Mar 2025 without ceding control. Donors N/A (for-profit)."
+  },
+  {
+    "id": "reuters",
+    "name": "Reuters",
+    "band": "D",
+    "type": "for-profit news agency segment of Thomson Reuters Corporation (renamed Reuters News to Reuters Feb 2026)",
+    "foreign_origin": true,
+    "ultimate_parent": "Thomson Reuters Corporation",
+    "controller": "The Woodbridge Company Ltd. + affiliates (Thomson family), ~70% of Thomson Reuters common shares",
+    "control_mechanism": "Woodbridge voting control of parent (~70%, company statement 11 Nov 2026) determines ordinary resolutions incl. director elections; Trust Principles / Thomson Reuters Founders Share Company consent rights over sale/material transaction involving Reuters and enhanced voting on control-seeking transactions — safeguard only, does not cap Woodbridge stake (designated Approved Person 2008) and does not own Reuters economics",
+    "audience_evidence": [
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "13%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "43.8m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      },
+      {
+        "metric": "Reuters consumer paying subscribers, global (paid relationships, not U.S. reach)",
+        "value": "nearly 250,000",
+        "period": "Reported ~Dec 2026",
+        "source": "Press Gazette (executive statement)"
+      }
+    ],
+    "notes": "FY2025 group revenue $7,476M; Reuters segment $853M = 11.4% (12.2% of $6,986M continuing revenue ex-Global Print); Reuters adjusted EBITDA $174M / 20.4%. Donors not applicable/not disclosed for for-profit Reuters; no foundation funder meeting threshold for Reuters News — Thomson Reuters Foundation / Reuters Institute funding is a separate node, do not merge. No material U.S. federal contract to Reuters News documented; federal awards found are to Tax & Accounting / Special Services (non-Reuters), labelled UNVERIFIED-PRIMARY in research, incl. '$9M USAID' claim = DARPA to Special Services. Agency/Professional/AI-licensing revenue mix not disclosed in dollars. Funding is not proof of editorial influence."
+  },
+  {
+    "id": "the-guardian",
+    "name": "The Guardian",
+    "band": "D",
+    "type": "newspaper / digital news (Guardian US operation)",
+    "foreign_origin": true,
+    "ultimate_parent": "Guardian Media Group plc, owned by The Scott Trust Limited",
+    "controller": "The Scott Trust Limited — purpose-locked, no individual controller",
+    "control_mechanism": "Scott Trust is sole shareholder (100%) of Guardian Media Group plc; constitution purpose is to secure financial and editorial independence in perpetuity; dividend ban; Trust appoints editor-in-chief and GMG board chair but does not manage GMG",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "10%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "65.1m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "notes": "Only outlet in this set with material disclosed philanthropic/reader funding. Reader revenue diffuse across 1.4M recurring supporters. theguardian.org foundation amounts are cumulative/multi-year, project-tied; whether any funder gave $1M+ in latest year not established. Scott Trust Limited's own share register unverified (secondary accounts conflict). The Observer sold to Tortoise Media Apr 22, 2025; reported Scott Trust 9% stake in Tortoise / £5M / £25M terms not verified from primary source — no link drawn. Gates figure discrepancy flagged in links."
+  },
+  {
+    "id": "newsweek",
+    "name": "Newsweek",
+    "band": "D",
+    "type": "magazine / digital news",
+    "foreign_origin": false,
+    "ultimate_parent": "NW Media Holdings Corp. (private), operating via Newsweek Publishing LLC",
+    "controller": "Dev Pragad (50%, operational control) and Jonathan Davis Holding Company (50%) — 50/50 co-owners",
+    "control_mechanism": "50/50 ownership; Pragad is president/CEO with operational control; any tie-break, buy-sell or voting agreement not disclosed",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "8%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "26.9m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "notes": "Exact entity chain unverified against corporate registry; spelling variants Johnathan/Jonathan Davis and Newsweek Publishing LLC vs Newsweek Digital LLC across sources. IBT Media is a contested claimant, not owner: courts to date upheld 2018 transfer (2023 Appellate Division declared MIPA enforceable per Newsweek release; ~$11M judgment for Newsweek June 2026 per company release republication, verify against court record); IBT Apr 2026 declaration that transfer was void is its assertion, not adjudicated — no CONTROLS/FUNDS link drawn for IBT. No material donor disclosed. No primary evidence Olivet University/David Jang entities fund or control Newsweek — no link drawn."
+  },
+  {
+    "id": "telemundo",
+    "name": "Telemundo",
+    "band": "D",
+    "type": "broadcast network",
+    "foreign_origin": false,
+    "ultimate_parent": "Comcast Corporation",
+    "controller": "Brian L. Roberts",
+    "control_mechanism": "Same Comcast dual-class as NBC News: all Class B, 33 1/3% non-dilutable voting, ~1% economic incl. Class A (approx., flagged)",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "6%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Noticias Telemundo evening newscast average viewers, week ending Jul 12, 2026 (program average, World Cup lead-in inflated; no verified typical-month average found)",
+        "value": "1.44m",
+        "period": "Week ending Jul 12, 2026",
+        "source": "Nielsen via The Desk"
+      }
+    ],
+    "notes": "Within NBCUniversal Media, LLC. Telemundo Network Group LLC chain sourced to 2013 disclosure — current chain not re-verified. Retained in Versant spin; in pending NBCUniversal+Sky spin. Donors N/A."
+  },
+  {
+    "id": "univision",
+    "name": "Univision",
+    "band": "D",
+    "type": "broadcast network",
+    "foreign_origin": false,
+    "ultimate_parent": "TelevisaUnivision, Inc.",
+    "controller": "none — no single controller",
+    "control_mechanism": "Shared governance; largest holder Grupo Televisa 44.3% as-converted (31 Mar 2026), explicitly non-controlling, 5-of-11 director designation right (3 currently designated)",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "6%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Noticiero N+ Univision evening newscast average audience (program average-minute, rounded, self-reported)",
+        "value": "1.2 million",
+        "period": "Oct 2026 (Sep 28-Oct 25, 2026)",
+        "source": "Nielsen via TelevisaUnivision press release (self-reported)"
+      },
+      {
+        "metric": "N+ Univision news division reach, 1+ minute qualifier (monthly cume, not average-minute audience)",
+        "value": "14 million",
+        "period": "Oct 2026",
+        "source": "Nielsen via TelevisaUnivision press release (self-reported)"
+      }
+    ],
+    "notes": "Private parent. Chain: Univision Communications Inc. via Broadcast Media Partners Holdings, Inc. and Univision Holdings, Inc. Other holders named, current % undisclosed. Donors N/A (for-profit)."
+  },
+  {
+    "id": "the-daily-wire",
+    "name": "The Daily Wire",
+    "band": "D",
+    "type": "digital news / media",
+    "foreign_origin": false,
+    "ultimate_parent": "Bentkey Ventures, LLC → The Daily Wire, LLC (private)",
+    "controller": "Co-founders Ben Shapiro, Jeremy Boreing and Caleb Robinson, stated majority owners collectively; percentages never disclosed",
+    "control_mechanism": "Private LLC majority ownership as stated by company; whether founders still hold majority after 2025-2026 Form D sales is unverified — majority statement may predate them",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "6%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Daily Wire global web visits (estimated sessions, not unique people; no Press Gazette U.S. figure, podcast/video not included; provider conflict)",
+        "value": "7.6m (Similarweb, Oct 2026) / 4.23m global, 3.99m U.S. (Semrush, Nov 2026)",
+        "period": "Oct-Nov 2026",
+        "source": "Similarweb / Semrush estimates"
+      }
+    ],
+    "notes": "All ownership percentages undisclosed. Unnamed Form D investors $30M (first sale Jul 31, 2025) and $15M of $25M offering (first sale Oct 29, 2026); identities/% undisclosed. Reported ≥$100M Highmount Capital-led talks June 2026 unconfirmed; closing/IPO unverified. Dan Wilks: some accounts credit seed funding, NewsGuard correction says he holds no ownership stake — disputed, flagged in links. Boreing current equity/board status unverified. No disclosed donors meeting threshold."
+  },
+  {
+    "id": "the-hill",
+    "name": "The Hill",
+    "band": "D",
+    "type": "digital political news",
+    "foreign_origin": false,
+    "ultimate_parent": "Nexstar Media Group, Inc. (Nasdaq: NXST), via Nexstar Media Inc.",
+    "controller": "none — widely held at parent",
+    "control_mechanism": "One share, one vote since 2022 (multiple classes eliminated); board declassified 2023; founder Perry A. Sook is Chair/CEO with 6.1% (Apr 20, 2026), not voting control",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "5%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "11%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "31.1m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "notes": "Acquired by Nexstar Aug 20, 2021 for $130M cash. Nexstar-TEGNA deal closed Mar 19, 2026 under hold-separate injunction (affirmed Dec 11, 2026); no effect on The Hill ownership. Vanguard 11.0% is 2024, pre-disaggregation — not current single holder. Post-April-2026 13D/13G changes not checked. No disclosed donor/funder meeting threshold."
+  },
+  {
+    "id": "the-atlantic",
+    "name": "The Atlantic",
+    "band": "D",
+    "type": "magazine / digital news",
+    "foreign_origin": false,
+    "ultimate_parent": "The Atlantic Monthly Group LLC (Emerson Collective + Atlantic Media, Inc.)",
+    "controller": "Emerson Collective, LLC (Laurene Powell Jobs), majority owner",
+    "control_mechanism": "Majority ownership (reported 70% at July 2017 acquisition; current exact % unverified, not 100% as of Feb 2026 two-owner court disclosures) plus Powell Jobs as board chair per CJR; voting vs economic split and operating-agreement rights not disclosed",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "5%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "9%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "20.7m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      },
+      {
+        "metric": "The Atlantic paid subscribers, total (paid relationships, not reach; no U.S. split)",
+        "value": "1.6m",
+        "period": "Sep 2026",
+        "source": "Press Gazette / Nieman Lab (executive statement)"
+      }
+    ],
+    "notes": "David G. Bradley/Atlantic Media, Inc. minority, % not disclosed; ~30% remainder is arithmetic implication, not disclosed. Powell Jobs exact ownership % of Emerson Collective, LLC not disclosed. Purchase price reported around $100M+ in secondary coverage, terms officially undisclosed. No disclosed donor meeting threshold apart from Emerson as owner. Atlantic Philanthropies is unrelated."
+  }
+]

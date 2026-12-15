@@ -1,0 +1,92 @@
+[
+  {
+    "person": "Lachlan Murdoch",
+    "slug": "lachlan-murdoch",
+    "file": "/tmp/influence/assets/people/lachlan-murdoch.jpg",
+    "media_url": "https://media.foxcorporation.com/wp-content/uploads/prod/2019/01/18223632/Lachlan-Murdoch-1024x1024.png",
+    "page_url": "https://www.foxcorporation.com/management/board-of-directors/lachlan-murdoch/",
+    "license_if_known": null,
+    "identity_evidence": "Fox Corporation official board page titled 'Lachlan K. Murdoch'; text: Executive Chair and CEO of Fox Corporation, Chair of News Corp. Image 1024x1024. Wikimedia alternative 'Lachlan Murdoch in May 2013.jpg' (Eva Rinaldi, CC BY-SA 2.0 per secondary credits) is only 354x531, below size target. WARNING: Wikimedia 'Lachlan Murdoch at the 2018 CFC Annual BBQ Fundraiser' is a different person (Canadian actor Lachlan Murdoch) and was excluded.",
+    "fallback_reason": "Downloaded from official Fox Corp page because the verified Wikimedia portrait of the media executive is low-resolution (354px short side); license unknown - clear before publication, or swap in the CC BY-SA 2.0 Wikimedia file if licensing matters more than resolution."
+  },
+  {
+    "person": "Brian L. Roberts",
+    "slug": "brian-l-roberts",
+    "file": "/tmp/influence/assets/people/brian-l-roberts.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Brian_Roberts_Comcast_%28cropped%29.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Brian_Roberts_Comcast_(cropped).jpg",
+    "license_if_known": "Creative Commons Attribution (CC BY; version not shown in extracted Commons page text) - author Scott McLeod, via Flickr",
+    "identity_evidence": "Commons file description: 'Brian Roberts, the CEO of Comcast', dated 12 June 2012; used as infobox image on en.wikipedia Brian L. Roberts (Chairman and CEO, Comcast). 592x752. Not the basketball/baseball Brian Roberts files that image search also returned.",
+    "fallback_reason": null
+  },
+  {
+    "person": "Lawrence J. Ellison (Larry Ellison)",
+    "slug": "lawrence-j-ellison",
+    "file": "/tmp/influence/assets/people/lawrence-j-ellison.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Larry_Ellison_on_stage_%28cropped%29.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Larry_Ellison_on_stage.jpg",
+    "license_if_known": "Creative Commons Attribution (CC BY 2.0 per secondary credits; Commons page shows CC BY attribution terms) - Oracle Corporate Communications / Steve Walker, via Flickr",
+    "identity_evidence": "Commons file 'Larry Ellison on stage.jpg', description 'Larry Ellison on stage', 15 Oct 2009, author Oracle Corporate Communications. Downloaded cropped version 940x1483. Visually older man with goatee, distinct from son David Ellison in contact sheet.",
+    "fallback_reason": null
+  },
+  {
+    "person": "David Ellison",
+    "slug": "david-ellison",
+    "file": "/tmp/influence/assets/people/david-ellison.jpg",
+    "media_url": "https://cdn.kidscreen.com/wp/wp-content/uploads/2024/07/David-Ellison-Skydance.png",
+    "page_url": "https://kidscreen.com/2024/07/08/paramount-and-skydance-agree-to-merge/?utm_source=newsletter&utm_medium=email&utm_campaign=paramount-and-skydance-agree-to-merge&_u=7yYNbdKMVHM%3d",
+    "license_if_known": null,
+    "identity_evidence": "Kidscreen article text: 'Skydance CEO David Ellison (pictured) will become CEO/chairman'; media filename David-Ellison-Skydance.png, 680x510. No infobox/free portrait on en.wikipedia David Ellison page and no Commons portrait found in image search. Paramount official board image (DAVID_ELLISON_0252_FINAL.jpg) returned 403 on download.",
+    "fallback_reason": "No Wikimedia Commons portrait found; used clearly-captioned press headshot. License unknown - clear before publication."
+  },
+  {
+    "person": "Jeff Bezos",
+    "slug": "jeff-bezos",
+    "file": "/tmp/influence/assets/people/jeff-bezos.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Jeff_Bezos_Unveils_Blue_Origin_Lunar_Lander_%28cropped%29.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_Unveils_Blue_Origin_Lunar_Lander_(cropped).jpg",
+    "license_if_known": "Creative Commons Attribution (CC BY 4.0 per secondary credits; Commons page shows CC BY attribution terms) - Daniel Oberhaus, own work",
+    "identity_evidence": "Commons description: Blue Origin event, Washington DC, May 2019, 'Jeff Bezos unveiled the company's prototype lunar lander', 9 May 2019. 2389x3313, profile view.",
+    "fallback_reason": null
+  },
+  {
+    "person": "Mathias Döpfner",
+    "slug": "mathias-dopfner",
+    "file": "/tmp/influence/assets/people/mathias-dopfner.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/D%C3%B6pfner-Mathias_%28cropped%29.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6pfner-Mathias_(cropped).jpg",
+    "license_if_known": "Wikimedia Commons file, source/author Axel Springer SE (2018), uploaded by verified Axel Springer account ASUKomm; exact license template not shown in extracted page text - check file page before publication",
+    "identity_evidence": "Commons description 'Mathias Döpfner', source Axel Springer SE; used as infobox image ('Döpfner in 2023') on en.wikipedia Mathias Döpfner. 555x862.",
+    "fallback_reason": null
+  },
+  {
+    "person": "Christopher Ruddy",
+    "slug": "christopher-ruddy",
+    "file": "/tmp/influence/assets/people/christopher-ruddy.jpg",
+    "media_url": "https://kf-site-production.s3.amazonaws.com/media_elements/files/000/000/036/original/Christopher_Ruddy_2011_LtBlueBG_%28002%29.jpg",
+    "page_url": "https://legacy.knightfoundation.org/media-learning-seminar/speakers-8/?_escaped_fragment_",
+    "license_if_known": null,
+    "identity_evidence": "Knight Foundation speakers page lists 'Christopher Ruddy - Christopher Ruddy is CEO of Newsmax Media, Inc... In 1998, Ruddy founded Newsmax Media'; media filename Christopher_Ruddy_2011_LtBlueBG_(002).jpg, 848x1050 studio headshot. No infobox/free portrait on en.wikipedia Christopher Ruddy and no Commons portrait found.",
+    "fallback_reason": "No Wikimedia Commons portrait found; used foundation speaker headshot with clear identity context. License unknown - clear before publication."
+  },
+  {
+    "person": "Laurene Powell Jobs",
+    "slug": "laurene-powell-jobs",
+    "file": "/tmp/influence/assets/people/laurene-powell-jobs.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Laurene_Powell_Jobs_2025.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Laurene_Powell_Jobs_2025.jpg",
+    "license_if_known": "Creative Commons Attribution (CC BY; version not shown in extracted Commons page text) as stated on Commons file page - work by Emerson Collective, uploaded 13 Dec 2025",
+    "identity_evidence": "Commons file description: 'American businesswoman and philanthropist Laurene Powell Jobs'; source Emerson Collective Q&A with its founder/president Laurene Powell Jobs; used on en.wikipedia Laurene Powell Jobs. 3170x4230. Note: recent upload of a corporate photo - license claim is as stated on Commons, not independently verified with Emerson Collective.",
+    "fallback_reason": null
+  },
+  {
+    "person": "Ben Shapiro",
+    "slug": "ben-shapiro",
+    "file": "/tmp/influence/assets/people/ben-shapiro.jpg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ben_Shapiro_%2842864830152%29_cropped.jpg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Ben_Shapiro_(42864830152)_cropped.jpg",
+    "license_if_known": "Creative Commons (Gage Skidmore Flickr photo; Commons page: 'Please attribute to Gage Skidmore if used elsewhere' - exact CC version not shown in extracted page text)",
+    "identity_evidence": "Commons description: 'Ben Shapiro speaking with attendees at the 2018 Young Women's Leadership Summit hosted by Turning Point USA at the Hyatt Regency DFW Hotel in Dallas, Texas', 14 June 2018, author Gage Skidmore. 1397x1922.",
+    "fallback_reason": null
+  }
+]

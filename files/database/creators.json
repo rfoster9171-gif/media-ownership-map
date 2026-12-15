@@ -1,0 +1,312 @@
+[
+  {
+    "id": "joe-rogan",
+    "name": "Joe Rogan",
+    "band": "A",
+    "entity": "Higher Primate LLC (Texas, trademark holder) / Rogan individually; Spotify contracting entity undisclosed",
+    "owner_controller": "Joe Rogan — CONTROLS; no disclosed outside investors",
+    "independence_class": "creator-controlled",
+    "known_backers_deals": "Spotify LICENSES: new multi-year deal announced 8 Oct 2026, non-exclusive (structure since Feb 2024; Spotify distribution + ad sales). Terms undisclosed; WSJ-reported as similar to 2024, whose estimated earnout was up to $250M (reported, not confirmed). No EMPLOYS link to Spotify documented.",
+    "disclosure_level": "Medium-Low",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "12%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#1",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~51.37M views/30d",
+        "period": "30 days to Dec 13, 2026",
+        "source": "YouTube via Trari"
+      }
+    ],
+    "notes": "Whether Higher Primate LLC is the Spotify contracting entity is not publicly disclosed — do not assume it. 2020 deal reported >$100M (WSJ) then >$200M (NYT 2022), both reported not confirmed. No outside investors/equity partners disclosed."
+  },
+  {
+    "id": "meidastouch",
+    "name": "MeidasTouch",
+    "band": "A",
+    "entity": "Exact current legal entity name not in primary announcements (registry check flagged); secondary sources describe an identically named California LLC formed May 2020 — unverified",
+    "owner_controller": "Meiselas brothers (Ben, Brett, Jordan) / founders — CONTROLS per company statement; stakes/governance undisclosed",
+    "independence_class": "founder-controlled with outside minority",
+    "known_backers_deals": "FUNDS: first strategic investment round Apr 2026 led by Soros Fund Management + unnamed U.S. investors; amount/stakes/governance undisclosed. LICENSES: Audacy exclusive audio sales/distribution/hosting from 1 Sep 2026 (announced 19 Aug 2026), terms undisclosed. Spotify Partner Program revenue share by June 2025. Original PAC renamed Democracy Defense Action July 2023; founders state no affiliation — kept separate, no current link.",
+    "disclosure_level": "Low-Medium",
+    "audience_evidence": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#20",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "+221.06M views",
+        "period": "Nov 15-Dec 14, 2026",
+        "source": "YouTube via Channellytics"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "6.51M",
+        "period": "Dec 14, 2026",
+        "source": "YouTube public channel data via tracker"
+      }
+    ],
+    "notes": "DISCREPANCY/UNVERIFIED: research synthesis classes this as founder-controlled with outside minority money, but detailed section says do not assign a minority/majority label from public sources — stake undisclosed. Soros Fund Management also reported as Audacy's largest shareholder (no exact URL in research for that claim, so no link drawn). FAST channel on Prime Video/Fire TV reportedly launched 27 Oct 2026 — single secondary source, unverified, not linked. Historical PAC receipts belong to the separate committee, not the media company."
+  },
+  {
+    "id": "theo-von",
+    "name": "Theo Von",
+    "band": "B",
+    "entity": "Theo Von Podcasting LLC (trademark holder); Theo Von Inc. also documented",
+    "owner_controller": "Theo Von — CONTROLS; no disclosed outside investors",
+    "independence_class": "creator-controlled",
+    "known_backers_deals": "LICENSES/services: Podium network (ex-The Roost; roster + brand deals, terms undisclosed, no ownership evidenced); Shots Podcast Network documented Jan 2025, division vs Podium in Dec 2026 unresolved. Spotify Partner Program revenue share. No Spotify licensing deal verified — circulating '~$40-50M Nov 2024' claim is unverified, not used.",
+    "disclosure_level": "Low",
+    "audience_evidence": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#7",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "Spotify Wrapped U.S. podcasts rank (platform rank only, not audience size)",
+        "value": "#2",
+        "period": "2026 (reported Dec 2, 2026)",
+        "source": "Spotify Wrapped via USA Today / Barrett Media"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~24-25.6M views/28-30d",
+        "period": "28-30 days to Dec 10-13, 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "notes": "Theo Von Inc. listed as creditor in Kast Media Mar 2024 Chapter 11 with $456,398.57 unsecured claim for 'Podcast Content' — money allegedly owed, not received; recovery undisclosed. Night (Podium parent) reportedly raised $70M late 2025/early 2026, investors not verified (search 429) — not linked. Trademark registration number cited secondarily needs USPTO verification."
+  },
+  {
+    "id": "shawn-ryan",
+    "name": "Shawn Ryan",
+    "band": "B",
+    "entity": "Vigilance Elite LLC",
+    "owner_controller": "Shawn Ryan, founder — CONTROLS; no disclosed outside investors in Vigilance Elite",
+    "independence_class": "creator-controlled",
+    "known_backers_deals": "LICENSES/services: Daylight Media (QCODE) from Oct 2025 — revenue-share ad sales/distribution/IP/marketing, expressly retaining full ownership/creative control; '>$10M annually' is Ryan's reported estimate of potential, not a confirmed contract value. Prior: Cumulus Podcast Network from Dec 2022 (reported minimum guarantee >$500,000/year plus ad-revenue share via secondary summaries of WSJ, not primary-confirmed; no exact URL in research, so no link drawn). Bell Ventures/Eldridge fund Daylight/QCODE (the sales partner), not Vigilance Elite. Spotify Partner Program revenue share.",
+    "disclosure_level": "Medium",
+    "audience_evidence": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#35",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "Spotify Wrapped U.S. podcasts rank (platform rank only, not audience size)",
+        "value": "#4",
+        "period": "2026 (reported Dec 2, 2026)",
+        "source": "Spotify Wrapped via USA Today / Barrett Media"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~99.08M views/28d",
+        "period": "28 days to Dec 11, 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "notes": "Vigilance Elite LLC corporate-record detail (Franklin, TN principal address, Florida foreign LLC, home state TN) is from a secondary registry mirror — verify against state records before publishing. Eldridge Industries funding of Daylight reported by Axios via secondary profile, amount undisclosed, no exact URL — mentioned here only, not linked."
+  },
+  {
+    "id": "tucker-carlson",
+    "name": "Tucker Carlson",
+    "band": "B",
+    "entity": "Last Country, Inc. (Nevada), Tucker Carlson Network",
+    "owner_controller": "Tucker Carlson + Neil Patel — CONTROLS after reported June 2025 buyout of all outside investors (price/financing undisclosed)",
+    "independence_class": "creator-controlled",
+    "known_backers_deals": "FUNDS (historical, exited June 2025): 1789 Capital led ~$15M SAFE seed Oct 2023 (WSJ-reported; other investors undisclosed; do not state 1789 supplied the entire $15M as confirmed). No current material investors disclosed. Services: Red Seat Ventures ad sales (Fox Corp acquired Red Seat 10 Feb 2025; service provider only, not TCN ownership; Carlson's client status through Dec 2026 unverified). PublicSq. >=$1M ad deal Oct 2023 (advertiser, historical). ALP Supply Co. LLC 50/50 JV with Turning Point Brands (not Turning Point USA).",
+    "disclosure_level": "Medium",
+    "audience_evidence": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience; Tucker Carlson Network)",
+        "value": "5%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Spotify Wrapped U.S. podcasts rank (platform rank only, not audience size)",
+        "value": "#10",
+        "period": "2026 (reported Dec 2, 2026)",
+        "source": "Spotify Wrapped via USA Today / Barrett Media"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~44-45.6M views/28-30d, main channel (separate @tcnetwork not added)",
+        "period": "28-30 days to Dec 4-14, 2026",
+        "source": "YouTube via Trari"
+      }
+    ],
+    "notes": "DISCREPANCY FLAGGED: Barrett Media lead says 'solely owned by Carlson himself' while the Axios reporting it cites and Carlson's 'owned by the people who work there' describe Carlson+Patel / employee ownership. Exact Carlson-vs-Patel-vs-employee split undisclosed/unverified; map shows Carlson+Patel CONTROLS. No primary filing/announcement confirming the buyout was found. Reported $6/month membership price unverified against primary pricing."
+  },
+  {
+    "id": "megyn-kelly",
+    "name": "Megyn Kelly",
+    "band": "B",
+    "entity": "Devil May Care Media; MK Media launched Mar 2025 under it",
+    "owner_controller": "Megyn Kelly, founder/owner — CONTROLS; cap table undisclosed, no outside investors disclosed. Hope Hicks COO from July 2025 (EMPLOYS)",
+    "independence_class": "creator-controlled",
+    "known_backers_deals": "LICENSES: SiriusXM new multi-year deal confirmed 9 Oct 2025 — Megyn Kelly Channel from 4 Nov 2025, exclusive first window; fee/term undisclosed. Red Seat Ventures ad sales per Kelly (Fox Corp acquired Red Seat 10 Feb 2025).",
+    "disclosure_level": "Medium",
+    "audience_evidence": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (outside Top 50; rank only, secondary reporting)",
+        "value": "reported #56",
+        "period": "Q3 2026",
+        "source": "Edison Research via secondary reporting (unverified)"
+      },
+      {
+        "metric": "Apple Podcasts U.S. News chart rank (platform chart rank, not audience size)",
+        "value": "#4",
+        "period": "Dec 10, 2026",
+        "source": "Apple Podcasts U.S. News chart"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~67.36M views/28d",
+        "period": "28 days to Dec 11, 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "notes": "UNVERIFIED: whether Devil May Care's own in-house ad-sales team (per its site) has superseded Red Seat by Dec 2026 — both claims coexist in sources. Legal form/cap table/minority holders undisclosed. MK Media host-level ownership/revenue splits undisclosed."
+  },
+  {
+    "id": "benny-johnson",
+    "name": "Benny Johnson",
+    "band": "B",
+    "entity": "Benny Media LLC (Florida)",
+    "owner_controller": "Benjamin Johnson (CEO; Katelyn Johnson manager) — CONTROLS, creator-owned; member percentages undisclosed",
+    "independence_class": "creator-controlled",
+    "known_backers_deals": "LICENSES: Cumulus/Westwood One exclusive distribution/marketing/monetisation from 2 Oct 2024; price/term undisclosed. TPUSA: CCO 2019-2022, then contributor (EMPLOYS, not ownership). Tenet Media deal historical/terminated 2024; DOJ ~$9.7-10M went to Tenet — amount to Johnson undocumented, not attributed. No outside investors >=$1M disclosed.",
+    "disclosure_level": "Medium",
+    "audience_evidence": [
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~93.32M views/28d",
+        "period": "28 days to Dec 11, 2026",
+        "source": "YouTube via vidIQ"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "6.10M",
+        "period": "Dec 2026",
+        "source": "YouTube public channel data via tracker"
+      },
+      {
+        "metric": "Spotify News chart rank (platform chart rank, not audience size; Apple News #136 same date)",
+        "value": "#47",
+        "period": "Dec 10, 2026",
+        "source": "Spotify News chart"
+      }
+    ],
+    "notes": "UNVERIFIED/TENSION: Cumulus status in Dec 2026 is secondary-reported only, and Johnson's Nov 2026 direct-advertising page pitches 'no network, agency or ad server between you and the show' — relationship between direct sales and Cumulus unverified. No exclusive Rumble deal/equity found; no Salem deal found. TPUSA compensation ~$452,046 across FY2020-2022 is a secondary summary of Form 990s — verify before mapping as a figure, not linked as an amount. Arsenal Media Group co-founder description disputed/unresolved."
+  },
+  {
+    "id": "brian-tyler-cohen",
+    "name": "Brian Tyler Cohen",
+    "band": "B",
+    "entity": "No named show entity/LLC found — self-published, entity undisclosed",
+    "owner_controller": "Brian Tyler Cohen — CONTROLS as far as documented; no investors found",
+    "independence_class": "creator-controlled",
+    "known_backers_deals": "LICENSES (ad sales only): Crooked Media exclusive host-read sales for No Lie (confirmed Sep 2026 announcement; start/split undisclosed). MS NOW contributor since June 2023 (EMPLOYS). Separate Chorus co-founding: Sixteen Thirty Fund fiscal sponsor from Apr 2025 (up to $8k/mo per WIRED, terms disputed by Cohen; reported spin-off Dec 2025/Jan 2026) — no evidence it funds his own show; total funding/donors undisclosed.",
+    "disclosure_level": "Low",
+    "audience_evidence": [
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "+83.42M views/30d",
+        "period": "30d (Dec 2026 snapshot)",
+        "source": "YouTube via Trari"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "5.35M",
+        "period": "Dec 12, 2026",
+        "source": "YouTube public channel data via tracker"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~108.76M views",
+        "period": "Nov 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "notes": "Chorus is a separate nonprofit/incubator, not ownership/funding of No Lie. No SiriusXM deal found. HarperCollins book publishing (Shameless, Aug 2024) terms undisclosed, not linked. Chorus spin-off/incorporation detail is secondary, verify; Cohen's exact legal control post-spin-off unverified."
+  },
+  {
+    "id": "pod-save-america",
+    "name": "Pod Save America",
+    "band": "C",
+    "entity": "Crooked Media, Inc. (Delaware, per secondary renderings of USPTO records)",
+    "owner_controller": "Founders Jon Favreau, Jon Lovett, Tommy Vietor — collective majority CONTROLS (Dan Pfeiffer co-hosts, not an owner-founder); CEO Lucinda Treat (EMPLOYS)",
+    "independence_class": "founder-controlled with outside minority",
+    "known_backers_deals": "FUNDS: Soros Fund Management minority stake + board seat, first outside financing closed 28 Sep 2022; amount/% undisclosed, current holding unverified, no editorial-control term reported. James/Kathryn Murdoch: reported exploration only (Nov 2026), no deal — not linked. LICENSES: Audioboom exclusive commercial partnership 3 Feb 2026 (through 2028 election); MS NOW weekly compilation from 28 Feb 2026; Amazon Prime Video SANEtv FAST carriage from 23 Apr 2026; SiriusXM exclusive ad sales 2022, superseded/undisclosed. Friends of the Pod subscriptions (65,000 paid, Nov 2026, founder-stated; from $9.99/month Dec 2026).",
+    "disclosure_level": "Medium",
+    "audience_evidence": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#26",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "Apple Podcasts U.S. overall chart rank (platform chart rank, not audience size)",
+        "value": "#8",
+        "period": "Dec 13, 2026",
+        "source": "Apple Podcasts via Pod Engine charts"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "+10.31M views/30d",
+        "period": "30 days to Dec 14, 2026",
+        "source": "YouTube via Trari"
+      }
+    ],
+    "notes": "UNVERIFIED: Soros current stake/board seat in Dec 2026 (no 2025-2026 primary confirmation; no exit/increase/second round found). Claimed June 2026 MS NOW expansion to weekend primetime uncorroborated — not mapped. Third-party revenue estimates unverified, excluded. Delaware jurisdiction from secondary USPTO renderings, primary record not directly opened."
+  },
+  {
+    "id": "ben-shapiro",
+    "name": "Ben Shapiro",
+    "band": "C",
+    "entity": "Bentkey Ventures, LLC wholly owns The Daily Wire, LLC (cross-reference only; full outlet tracing in Daily Wire slice)",
+    "owner_controller": "Co-founders collectively majority-own Bentkey; Shapiro's individual %/voting rights undisclosed, no evidence of personal majority; editor emeritus since June 2020, host and Director (Nov 2026 Form D)",
+    "independence_class": "founder-controlled with outside minority",
+    "known_backers_deals": "FUNDS: Farris Wilks $4.7M founding investment 2015 (company account; current % undisclosed); unnamed-investor Form D placements $30M sold (2025-26) and $15M of $25M sold (2026) — investors unnamed. LICENSES (historical): Westwood One syndication ended 31 Dec 2024; no successor terrestrial deal found. Reported June 2026 talks for >=$100M at $750M valuation with Highmount Capital helping lead — talks only, no closing confirmed, not linked.",
+    "disclosure_level": "Medium-Low (personal stake)",
+    "audience_evidence": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#41",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~21.04M views/28d",
+        "period": "28 days to Dec 13, 2026",
+        "source": "YouTube via Trari"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "6.95M",
+        "period": "Dec 10-14, 2026",
+        "source": "YouTube public channel data via tracker"
+      }
+    ],
+    "notes": "DISPUTED: many secondary sources credit 'Dan and Farris Wilks' jointly; NewsGuard correction quoted in research says Dan Wilks has no ownership stake — prefer company/NewsGuard version. Do not attribute Form D placements to Highmount Capital or any named party. Whether Boreing/Robinson retained equity after stepping down is secondary-reported, unverified from primary filings. Shapiro compensation/revenue share undisclosed."
+  }
+]

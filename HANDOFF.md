@@ -1,0 +1,134 @@
+# Handoff — U.S. Political Media Ownership Map
+
+Prepared Dec 14, 2026 for external review (Grok Build). Owner: Roland Foster.
+Status: **not public yet** — owner wants more sources added and elements
+tweaked before any public release. Do not publish or share.
+Repo (private): https://github.com/rfoster9171-gif/media-ownership-map
+
+## Purpose / framing (owner's words)
+
+Trace the money and power behind the media in America. Power (who controls)
+and Money (who funds) are equal pillars. Copy follows money/power to named
+people, families, trusts, funds, and governments — not abstract "ownership
+structures."
+
+## What this is
+
+- Top 25 U.S. outlets discussing American government/politics by audience
+  (Dec 2026 snapshot, ranked in bands A5/B6/C4/D10, no composite score)
+  plus a separate 10-creator/podcast appendix.
+- Each outlet/creator traced to owners, controlling shareholders, and
+  disclosed material funders/donors ($1M+ / 5% revenue / founding /
+  governance link), from primary sources where possible.
+- Hero claim: 8 of the top 25 answer to 3 controlling owners
+  (Murdoch 3, Roberts 3, Ellison family 2).
+- Money hook: ~$25.5B in non-voting Gulf sovereign stakes behind CNN/CBS
+  (Saudi PIF $10.0B / 16.62%, Abu Dhabi L'Imad $8.5B / 14.13%,
+  Qatar QIA $7.0B / 11.64% of non-voting Class B; verified against the
+  primary SEC filing Dec 14, 2026; board/observer rights unverified).
+
+## Repository layout
+
+- `files/database/` — the documented database (source of truth):
+  - `outlets.json/.csv` (25), `creators.json/.csv` (10),
+    `links.json/.csv` (242 links), `sources.md` (270 grouped source URLs),
+    `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
+  - Link types: CONTROLS 57, FUNDS 74, HOLDS_SHARES 58, GOVERNS 31,
+    LICENSES 16, EMPLOYS 6.
+  - Confidence tiers: 101 primary-verified / 106 secondary /
+    17 reported-unconfirmed / 18 stale-flagged. Reported-unconfirmed and
+    stale links stay badged, never published as verified.
+- `files/influence-series/` — 5-image series (solid=controls, dashed=funds,
+  dotted=licenses). Some photo/logo licenses unknown — see
+  `credits-and-sources.md` before any commercial use.
+- `GOAL.md`, `README.md`, `CHANGELOG.md` — brief and history.
+- `pages/` — the two web pages built from this database, exported
+  Dec 14, 2026 as self-contained HTML: `dense-research-map.html` (the
+  research record) and `who-controls-the-news.html` (simple companion).
+  These are built exports of the owner's Muse artifacts, not the
+  artifacts' editable source; treat them as the rendered truth to audit
+  against the database. Database changes must be reflected on both
+  pages, and vice versa — page edits land through the owner/Muse, not
+  by hand-editing the exports.
+- Limitation: this GitHub copy carries text files only. Binary assets
+  (influence-series images and other .png/.jpg files) are not in the
+  GitHub repo — the push route used cannot carry binaries. They remain
+  in the owner's local repo; ask the owner if you need them.
+
+## Ratings layer
+
+AllSides bias + Ad Fontes reliability, sourced directly, never blended
+into a composite. AllSides: 22 of 25 labels chart-direct (owner-supplied
+chart screenshot Dec 14, 2026); PBS/Telemundo/Univision secondary (not on
+chart); Newsmax Lean Right, meter withheld on conflicting secondary
+values. Ad Fontes direct for 23/25 outlets, 7/10 creators. Ground News
+was removed entirely Dec 14, 2026 — do not reintroduce.
+
+## Conventions (binding)
+
+- Accuracy: every number/date/name/URL re-checked against its source, not
+  against earlier text; totals must add up; same fact stated the same way
+  everywhere; never claim an inaccessible source was checked; unverified
+  stated plainly. Errors corrected visibly in every copy.
+- Version control: commit at every delivered milestone and data change;
+  commit message + CHANGELOG entry state what changed and why, with
+  reconciled counts. Never commit credentials.
+- Wording: "controlling owner" (not "controller"); National Calling byline.
+- Nothing posts or goes public without the owner's explicit go-ahead.
+
+## Known open items
+
+- Sources pass in progress: Skydance sovereign stakes done (primary-
+  verified). Remaining weak links are mostly the money layer
+  (shareholdings, funding, licenses); 2 weak control links, neither
+  touching the big three.
+- Board/observer rights for PIF/L'Imad/QIA unverified.
+- Owner wants more sources and element tweaks before going public.
+
+## Assignment for Grok Build (owner-approved Dec 14, 2026)
+
+**Independent audit first. Element tweaks only after the audit.**
+The most valuable thing a second agent can do before this goes public is
+try to break it; a caught error before publication beats design opinions.
+
+Audit scope:
+
+1. Database integrity: counts reconcile — 242 links (CONTROLS 57,
+   FUNDS 74, HOLDS_SHARES 58, GOVERNS 31, LICENSES 16, EMPLOYS 6);
+   confidence 101 primary-verified / 106 secondary /
+   17 reported-unconfirmed / 18 stale-flagged; 25 outlets (A5/B6/C4/D10),
+   10 creators, 270 grouped source URLs. JSON and CSV identical; every
+   link sourced; confidence tiers honest (nothing badged weaker than it
+   is, nothing claimed stronger than its source).
+2. Claims trace: the hero claim (8 of the top 25 answer to 3 controlling
+   owners — Murdoch 3, Roberts 3, Ellison family 2) and the money hook
+   (~$25.5B non-voting Gulf sovereign stakes: PIF 16.62%, L'Imad 14.13%,
+   QIA 11.64% of Class B) must trace to primary-verified records, on both
+   pages and in the database, stated identically everywhere.
+3. Ratings layer: AllSides/Ad Fontes data matches its sources; gaps
+   (PBS/Telemundo/Univision secondary, Newsmax meter withheld) badged,
+   never filled in; no composite score anywhere.
+4. Publication embarrassments: stale figures, unlabeled denominators,
+   unsourced assertions, dead or wrong URLs, copy that overclaims what
+   the records support.
+5. Page/database drift: every figure on `pages/dense-research-map.html`
+   and `pages/who-controls-the-news.html` matches the database exactly.
+
+Report findings as a list with file/record references and severity.
+Do not fix data silently — proposed fixes come back as a branch/PR (see
+coordination below) with sources cited for every changed figure.
+
+Only after the audit is reported (and any fixes merged) propose element
+tweaks: layout, copy, structure. Tweaks are proposals for the owner,
+not changes to published claims.
+
+## Coordination (binding)
+
+- Grok works on its own branch. **Never commit to main.**
+- Changes return as a pull request or patch. Muse (the owner's agent)
+  verifies counts and claims, reconciles database and both pages so
+  they never drift, and commits with a CHANGELOG entry.
+- The owner approves any change to a published claim (hero, money hook,
+  ratings presentation) before it merges.
+- Nothing goes public — no sharing, posting, or public link — without
+  the owner's explicit word. This repo stays private.

@@ -1,0 +1,263 @@
+[
+  {
+    "brand": "Fox News",
+    "slug": "fox-news",
+    "file": "/tmp/influence/assets/logos/fox-news.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Fox_News_Channel_logo.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Fox_News_Channel_logo.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "The Wall Street Journal",
+    "slug": "wall-street-journal",
+    "file": "/tmp/influence/assets/logos/wall-street-journal.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/WSJ_Logo.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:WSJ_Logo.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "New York Post",
+    "slug": "new-york-post",
+    "file": "/tmp/influence/assets/logos/new-york-post.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/New_York_Post.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:New_York_Post.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "NBC News",
+    "slug": "nbc-news",
+    "file": "/tmp/influence/assets/logos/nbc-news.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/NBC_News_(2023).svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:NBC_News_(2023).svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "MS NOW",
+    "slug": "ms-now",
+    "file": "/tmp/influence/assets/logos/ms-now.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/MS_NOW_logo.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:MS_NOW_logo.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Telemundo",
+    "slug": "telemundo",
+    "file": "/tmp/influence/assets/logos/telemundo.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Telemundo_logo_2018.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Telemundo_logo_2018.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "CNN",
+    "slug": "cnn",
+    "file": "/tmp/influence/assets/logos/cnn.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:CNN.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "CBS News",
+    "slug": "cbs-news",
+    "file": "/tmp/influence/assets/logos/cbs-news.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/CBS_News_logo_(2020).svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:CBS_News_logo_(2020).svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "The Washington Post",
+    "slug": "washington-post",
+    "file": "/tmp/influence/assets/logos/washington-post.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_Washington_Post_logo.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:The_Washington_Post_logo.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Politico",
+    "slug": "politico",
+    "file": "/tmp/influence/assets/logos/politico.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Politico-logo_2024_red.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Politico-logo_2024_red.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Newsmax",
+    "slug": "newsmax",
+    "file": "/tmp/influence/assets/logos/newsmax.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Newsmax_logo.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Newsmax_logo.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "The Atlantic",
+    "slug": "atlantic",
+    "file": "/tmp/influence/assets/logos/atlantic.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_Atlantic_Logo_11.2019.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:The_Atlantic_Logo_11.2019.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "The New York Times",
+    "slug": "new-york-times",
+    "file": "/tmp/influence/assets/logos/new-york-times.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/NewYorkTimes.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:NewYorkTimes.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "The Guardian",
+    "slug": "guardian",
+    "file": "/tmp/influence/assets/logos/guardian.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_Guardian_2018.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:The_Guardian_2018.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Reuters",
+    "slug": "reuters",
+    "file": "/tmp/influence/assets/logos/reuters.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Reuters_Logo.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Reuters_Logo.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Newsweek",
+    "slug": "newsweek",
+    "file": "/tmp/influence/assets/logos/newsweek.svg",
+    "media_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Newsweek_Logo.svg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Newsweek_Logo.svg",
+    "license_if_known": "Public domain (Wikimedia Commons; trademark may still apply)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "The Daily Wire",
+    "slug": "daily-wire",
+    "file": "/tmp/influence/assets/logos/daily-wire.png",
+    "media_url": "https://library.iterable.com/3203/20969/4f242782c4464bba9987217595176606-dw-new-dark.png",
+    "page_url": "https://politicalemails.org/messages/2201687/html_body",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "ABC News",
+    "slug": "abc-news",
+    "file": "/tmp/influence/assets/logos/abc-news.png",
+    "media_url": "https://magid.com/wp-content/uploads/2024/08/Abc-News.png",
+    "page_url": "https://magid.com/industries/news-information-content/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "USA Today",
+    "slug": "usa-today",
+    "file": "/tmp/influence/assets/logos/usa-today.png",
+    "media_url": "https://cae.org/wp-content/uploads/2022/07/usa-today-transparent-e1657730464657.png",
+    "page_url": "https://cae.org/news/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "The Hill",
+    "slug": "hill",
+    "file": "/tmp/influence/assets/logos/hill.png",
+    "media_url": "https://www.biasly.com/wp-content/uploads/biasly-sources-croped-logos/The_Hill_logo.png",
+    "page_url": "https://www.biasly.com/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Univision",
+    "slug": "univision",
+    "file": "/tmp/influence/assets/logos/univision.png",
+    "media_url": "https://images.squarespace-cdn.com/content/v1/5612d12ce4b00e2783c1e609/1747943694571-BTEU2G6J4HHDKZ34R7ZX/univision.png?format=1000w",
+    "page_url": "http://www.plotpointcreative.com/home-shift",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Associated Press",
+    "slug": "associated-press",
+    "file": "/tmp/influence/assets/logos/associated-press.png",
+    "media_url": "https://ict.usc.edu/wp-content/uploads/2023/05/Associated_Press_Logo.webp",
+    "page_url": "https://ict.usc.edu/news/press-portal",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "PBS",
+    "slug": "pbs",
+    "file": "/tmp/influence/assets/logos/pbs.png",
+    "media_url": "https://www.gardenmarcus.com/assets/images/logos/pbs.png",
+    "page_url": "https://www.gardenmarcus.com/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "NPR",
+    "slug": "npr",
+    "file": "/tmp/influence/assets/logos/npr.png",
+    "media_url": "https://www.quincy.edu/wp-content/uploads/2025/12/NPR-logo.png",
+    "page_url": "https://www.quincy.edu/academics/career-preparation/internships/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "BBC News",
+    "slug": "bbc-news",
+    "file": "/tmp/influence/assets/logos/bbc-news.png",
+    "media_url": "https://media.cr/wp-content/uploads/2022/11/bbc-news-icon.png",
+    "page_url": "https://www.media.cr/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Spotify",
+    "slug": "spotify",
+    "file": "/tmp/influence/assets/logos/spotify.png",
+    "media_url": "https://www.freshcognate.com/images/company/spotify-v2.png",
+    "page_url": "https://www.freshcognate.com/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "MeidasTouch",
+    "slug": "meidastouch",
+    "file": "/tmp/influence/assets/logos/meidastouch.png",
+    "media_url": "https://storage.googleapis.com/twtdata-blog/original_images/hometwitterappreports_dataprofile_image_MeidasTouch.jpeg",
+    "page_url": "https://twtdata.com/blog/meidastouch-twitter-account-stats-2023-11-28/",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Pod Save America",
+    "slug": "pod-save-america",
+    "file": "/tmp/influence/assets/logos/pod-save-america.png",
+    "media_url": "https://osn-artwork.anghcdn.co/logo_tt_SR8458/8458_TT.png?width=3840",
+    "page_url": "https://osnplus.com/en-id/episode/fourstate-tour-miami-22325",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  },
+  {
+    "brand": "Crooked Media",
+    "slug": "crooked-media",
+    "file": "/tmp/influence/assets/logos/crooked-media.png",
+    "media_url": "https://images.squarespace-cdn.com/content/v1/5821fcda579fb3ff43e5876c/1506709500829-ZY9OJWJX9MPDO3NWQXWP/crooked1.png?format=1500w",
+    "page_url": "https://castbox.fm/channel/id1078010",
+    "license_if_known": "unknown (brand trademark; no licence stated at source)",
+    "fallback_reason": null
+  }
+]

@@ -1,0 +1,894 @@
+{
+ "accessed": "2026-12-14",
+ "purpose": "Direct AllSides bias + Ad Fontes bias/reliability ratings replacing Ground News composite layer",
+ "access_limits": "Ad Fontes profile pages opened directly for 23/25 outlets and 7/10 creators. AllSides bias labels for 22/25 outlets direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; labels only). allsides.com is blocked by policy in this environment's page fetcher (not a paywall) and bot-walled in the live browser, so AllSides meter scores/confidence remain secondary recordings (chiefly Spin Cycle 2026-11-17, CC BY-NC; Boston Report Oct 2026) and PBS/Telemundo/Univision labels (not on chart) remain secondary. A direct AllSides profile pass is still needed before publishing meter scores/confidence or those three labels as direct-verified.",
+ "methodology": {
+  "allsides": {
+   "summary": "AllSides rates political perspective only — not accuracy — Left/Lean Left/Center/Lean Right/Right (Bias Meter -6..+6), aiming to reflect average judgment of Americans. Methods combine multipartisan Editorial Reviews (6-9 left/center/right reviewers), Blind Bias Surveys (rate content without knowing source), Independent Reviews, third-party data and community feedback; each rating carries Low/Initial, Medium or High confidence. Summary from search results describing AllSides methods; page itself blocked to fetcher 2026-12-14.",
+   "url": "https://www.allsides.com/media-bias/media-bias-rating-methods"
+  },
+  "adfontes": {
+   "summary": "Ad Fontes rates individual articles/episodes for bias (-42 left..+42 right) and reliability (0-64), combined into weighted overall source scores (low-reliability/highly biased content weights a source down/outward; exact algorithm proprietary). Live panels of at least three trained analysts (left, center, right) score each item; reliability sub-factors Expression/Veracity/Headline-Graphic, bias sub-factors Political Position/Language/Comparison. Page opened directly 2026-12-14.",
+   "url": "https://adfontesmedia.com/methodology/"
+  }
+ },
+ "outlets": [
+  {
+   "outlet_id": "fox-news",
+   "name": "Fox News",
+   "allsides": {
+    "bias": "Right",
+    "score": 3.85,
+    "confidence": "Medium",
+    "profile_name": "Fox News",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Bias confirmed in AllSides Version 12 newsletter opened 2026-12-14; score/confidence secondary (Spin Cycle recording of AllSides page 2026-11-17). allsides.com profile blocked to fetcher. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": 11.42,
+    "bias_category": "Skews Right",
+    "reliability_score": 33.82,
+    "reliability_category": "Analysis or Other Issues",
+    "profile_name": "Fox News (website)",
+    "url": "https://adfontesmedia.com/fox-news-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct profile, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "abc-news",
+   "name": "ABC News",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -1.58,
+    "confidence": "High",
+    "profile_name": "ABC News",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Bias in AllSides newsletter opened 2026-12-14; score/confidence secondary (Spin Cycle 2026-11-17). Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -2.54,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 42.78,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "ABC News (website)",
+    "url": "https://adfontesmedia.com/abc-news-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-06-29. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "nbc-news",
+   "name": "NBC News",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -1.48,
+    "confidence": "Medium",
+    "profile_name": "NBC News",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Bias in AllSides newsletter; score/confidence secondary (Spin Cycle 2026-11-17). Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -4.73,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 42.92,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "NBC News (website)",
+    "url": "https://adfontesmedia.com/nbc-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "cnn",
+   "name": "CNN",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -1.3,
+    "confidence": "High",
+    "profile_name": "CNN",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Bias in AllSides newsletter; score/confidence secondary (Spin Cycle/Both Sides Desk Nov 2026). Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -6.25,
+    "bias_category": "Skews Left",
+    "reliability_score": 41.91,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "CNN (website)",
+    "url": "https://adfontesmedia.com/cnn-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "cbs-news",
+   "name": "CBS News",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -1.69,
+    "confidence": "High",
+    "profile_name": "CBS News",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Bias retained Lean Left per AllSides newsletter; score from AllSides Instagram summary (Dec 2025 blind -1.52, Jan 2026 panel -1.92, weighted -1.69), confidence secondary. NOTE: differs from Ground News composite Center. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -2.56,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 41.91,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "CBS News (website)",
+    "url": "https://adfontesmedia.com/cbs-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "ms-now",
+   "name": "MS NOW",
+   "allsides": {
+    "bias": "Left",
+    "score": -5.08,
+    "confidence": "Medium",
+    "profile_name": "MS NOW",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "AllSides profile now named MS NOW (not MSNBC) per newsletter; score/confidence/last review (Dec 2025) secondary screenshot summary. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -13.75,
+    "bias_category": "Strong Left",
+    "reliability_score": 34.24,
+    "reliability_category": "Analysis or Other Issues",
+    "profile_name": "MS NOW | MSNBC (website)",
+    "url": "https://adfontesmedia.com/msnbc-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct; title MS NOW (MSNBC), slug still msnbc; updated 2026-09-22. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "associated-press",
+   "name": "Associated Press",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -2.93,
+    "confidence": "Medium",
+    "profile_name": "Associated Press",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "allsides.com blocked; secondary Spin Cycle 2026-11-17 + AllSides Instagram: shifted Left (-3.02) to Lean Left (-2.93) May 2026 review. Separate fact-check rating exists. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -2.64,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 44.28,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "AP | Associated Press",
+    "url": "https://adfontesmedia.com/ap-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "pbs",
+   "name": "PBS",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -2.94,
+    "confidence": "Medium",
+    "profile_name": "PBS NewsHour",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "AllSides profile is PBS NewsHour, not PBS generally; secondary screenshot Jan 2026 (editorial Nov 2022, blind Jul 2025); older Center superseded. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Not on AllSides chart screenshot Dec 14, 2026; label unchanged, still secondary."
+   },
+   "adfontes": {
+    "bias_score": -4.18,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 43.36,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "PBS",
+    "url": "https://adfontesmedia.com/pbs-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct PBS (pbs.org) profile, updated 2026-07-19. Separate PBS NewsHour profile: bias -9.97, reliability 42.00, https://adfontesmedia.com/pbs-newshour-bias-and-reliability/ Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "bbc-news",
+   "name": "BBC News",
+   "allsides": {
+    "bias": "Center",
+    "score": -0.8,
+    "confidence": "Medium",
+    "profile_name": "BBC News",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Spin Cycle 2026-11-17 Center -0.80; another secondary -0.76 Oct 2026 blind survey — meter discrepancy, label consistent. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -1.27,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 43.39,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "BBC | British Broadcasting Corporation",
+    "url": "https://adfontesmedia.com/bbc-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct BBC profile (bbc.com samples), updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "npr",
+   "name": "NPR",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -1.88,
+    "confidence": "Medium",
+    "profile_name": "NPR",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary: online news, not radio; reconfirmed May 2025 blind survey per secondary. Separate opinion/fact-check ratings mentioned. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -4.38,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 42.67,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "NPR (website)",
+    "url": "https://adfontesmedia.com/npr-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct website profile, updated 2026-07-19; separate show/podcast profiles exist. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "new-york-times",
+   "name": "The New York Times",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -2.2,
+    "confidence": "High",
+    "profile_name": "The New York Times (news)",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary news Lean Left -2.20 High; opinion rated separately Left (no meter verified). Fills Ground News access gap, but secondary — verify direct. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -7.81,
+    "bias_category": "Skews Left",
+    "reliability_score": 40.83,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "The New York Times",
+    "url": "https://adfontesmedia.com/new-york-times-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-09-22; samples include some opinion, no news-only split stated. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "usa-today",
+   "name": "USA Today",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -2.0,
+    "confidence": "High",
+    "profile_name": "USA Today",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Spin Cycle 2026-11-17; opinion possibly Left separately, unverified. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -3.84,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 37.45,
+    "reliability_category": "Analysis or Other Issues",
+    "profile_name": "USA Today",
+    "url": "https://adfontesmedia.com/usa-today-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "wall-street-journal",
+   "name": "The Wall Street Journal",
+   "allsides": {
+    "bias": "Center",
+    "score": 0.33,
+    "confidence": "High",
+    "profile_name": "Wall Street Journal (news)",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary news Center +0.33 High, Feb 2025 blind survey reaffirmed; opinion separate Lean Right (no score/confidence found). allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": 4.24,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 42.41,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "Wall Street Journal",
+    "url": "https://adfontesmedia.com/wall-street-journal-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct single overall profile (news+opinion samples), updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "washington-post",
+   "name": "The Washington Post",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -1.9,
+    "confidence": "High",
+    "profile_name": "Washington Post (news)",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary news Lean Left -1.90 High (Aug 2026 editorial review); AllSides v12 announcement confirms news Lean Left, Editorial Board barely Lean Right/borderline Center. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -6.95,
+    "bias_category": "Skews Left",
+    "reliability_score": 38.63,
+    "reliability_category": "Analysis or Other Issues",
+    "profile_name": "Washington Post",
+    "url": "https://adfontesmedia.com/washington-post-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19; news+opinion samples one score. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "new-york-post",
+   "name": "New York Post",
+   "allsides": {
+    "bias": "Right",
+    "score": 3.13,
+    "confidence": "Medium",
+    "profile_name": "New York Post (news)",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary: moved Lean Right to Right June 2026 editorial review (+3.13; one AllSides caption summary reads 3.15). Differs from Ground News Lean Right — composite lagged the move. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": 9.55,
+    "bias_category": "Skews Right",
+    "reliability_score": 29.95,
+    "reliability_category": "Opinion or Other Issues",
+    "profile_name": "New York Post",
+    "url": "https://adfontesmedia.com/new-york-post-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "politico",
+   "name": "Politico",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": -1.2,
+    "confidence": "Medium",
+    "profile_name": "Politico",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Spin Cycle 2026-11-17, digital/online news; no last-review date found. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -5.52,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 41.26,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "Politico",
+    "url": "https://adfontesmedia.com/politico-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19; separate Playbook profile exists. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "newsmax",
+   "name": "Newsmax",
+   "allsides": {
+    "bias": "Lean Right",
+    "score": null,
+    "confidence": null,
+    "profile_name": "Newsmax (News)",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary-unverified",
+    "notes": "RESOLVED 2026-12-14: AllSides Media Bias Chart screenshot captured by Roland places Newsmax in Lean Right column (chart version/date not visible in screenshot). Meter/confidence remain unverified secondary: +2.76 Low/initial (Spin Cycle) is consistent with Lean Right; Right 3.05 Medium secondary is superseded by the chart label. Score/confidence fields left null pending direct profile check. Prior note: CONFLICT unresolved: secondary Spin Cycle Lean Right +2.76 Low/initial vs screenshot summary Right 3.05 Medium (also Dec 2026 secondary listings Right). Do not publish either until AllSides profile opened directly. Ground News composite: Right. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification."
+   },
+   "adfontes": {
+    "bias_score": 13.4,
+    "bias_category": "Strong Right",
+    "reliability_score": 28.3,
+    "reliability_category": "Opinion or Other Issues",
+    "profile_name": "Newsmax (website)",
+    "url": "https://adfontesmedia.com/newsmax-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct website profile, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "reuters",
+   "name": "Reuters",
+   "allsides": {
+    "bias": "Center",
+    "score": -0.78,
+    "confidence": "High",
+    "profile_name": "Reuters",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Center -0.78 High (multiple Nov 2026 recordings); no last-review date found. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -1.38,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 44.96,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "Reuters",
+    "url": "https://adfontesmedia.com/reuters-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Highest reliability of the 25. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "the-guardian",
+   "name": "The Guardian",
+   "allsides": {
+    "bias": "Left",
+    "score": -3.5,
+    "confidence": "Low",
+    "profile_name": "The Guardian",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Left -3.50 Low/initial, editorial review Nov 2024. Stronger than Ground News Lean Left (which was source-tag only, unverified). allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -8.51,
+    "bias_category": "Skews Left",
+    "reliability_score": 38.29,
+    "reliability_category": "Analysis or Other Issues",
+    "profile_name": "The Guardian",
+    "url": "https://adfontesmedia.com/the-guardian-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "newsweek",
+   "name": "Newsweek",
+   "allsides": {
+    "bias": "Center",
+    "score": -0.63,
+    "confidence": "Medium",
+    "profile_name": "Newsweek",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Center -0.63 Medium (Mar 2026 editorial Center, Dec 2025 blind Lean Left -1.53, reconciled Center). allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -1.77,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 36.1,
+    "reliability_category": "Analysis or Other Issues",
+    "profile_name": "Newsweek",
+    "url": "https://adfontesmedia.com/newsweek-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "telemundo",
+   "name": "Telemundo",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": null,
+    "confidence": null,
+    "profile_name": "Noticias Telemundo",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary-weak",
+    "notes": "Secondary only: Lean Left, 2025 independent review per secondary citation; no score/confidence found. Verify direct. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Not on AllSides chart screenshot Dec 14, 2026; label unchanged, still secondary."
+   },
+   "adfontes": {
+    "bias_score": null,
+    "bias_category": null,
+    "reliability_score": null,
+    "reliability_category": null,
+    "profile_name": null,
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "none-found",
+    "notes": "No direct Ad Fontes individual profile/score found; searches returned general chart pages. Secondary Skews Left/Reliable claim unverified, not used."
+   }
+  },
+  {
+   "outlet_id": "univision",
+   "name": "Univision",
+   "allsides": {
+    "bias": "Lean Left",
+    "score": null,
+    "confidence": null,
+    "profile_name": "Univision Noticias",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary-weak",
+    "notes": "Secondary only Lean Left; no score/confidence/date. Conflicts with Ground News profile Center (Ad Fontes only) vs its Lean Left article tag — unresolved. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Not on AllSides chart screenshot Dec 14, 2026; label unchanged, still secondary."
+   },
+   "adfontes": {
+    "bias_score": null,
+    "bias_category": null,
+    "reliability_score": null,
+    "reliability_category": null,
+    "profile_name": "Univision News",
+    "url": "https://adfontesmedia.com/sources-bottom-right-may25-web-chart/",
+    "accessed": "2026-12-14",
+    "verification": "none-found",
+    "notes": "Direct May 2025 chart listing only: Univision News in green box (minimally biased, reliable fact-based). No numeric score/profile found; do not treat as current numeric rating."
+   }
+  },
+  {
+   "outlet_id": "the-daily-wire",
+   "name": "The Daily Wire",
+   "allsides": {
+    "bias": "Right",
+    "score": null,
+    "confidence": "High",
+    "profile_name": "Daily Wire",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Right, high confidence, reviewed Dec 2025; no meter found. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": 13.13,
+    "bias_category": "Strong Right",
+    "reliability_score": 30.87,
+    "reliability_category": "Opinion or Other Issues",
+    "profile_name": "Daily Wire",
+    "url": "https://adfontesmedia.com/daily-wire-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "the-hill",
+   "name": "The Hill",
+   "allsides": {
+    "bias": "Center",
+    "score": -0.95,
+    "confidence": null,
+    "profile_name": "The Hill",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Center (Apr 2026 editorial review); meter -0.95 from Spin Cycle table; confidence medium per secondary quote — recorded null here pending direct check; older Lean Left blind survey superseded. allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -1.58,
+    "bias_category": "Middle or Balanced Bias",
+    "reliability_score": 41.54,
+    "reliability_category": "Mix of Fact Reporting and Analysis or Simple Fact Reporting",
+    "profile_name": "The Hill",
+    "url": "https://adfontesmedia.com/hill-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  },
+  {
+   "outlet_id": "the-atlantic",
+   "name": "The Atlantic",
+   "allsides": {
+    "bias": "Left",
+    "score": -4.69,
+    "confidence": "Low",
+    "profile_name": "The Atlantic",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "bias-direct (AllSides chart screenshot captured by Roland 2026-12-14; chart version/date not visible in screenshot); score/confidence secondary",
+    "notes": "Secondary Left -4.69 Low/initial (editorial Oct 2022, blind Jul 2025); conflicting secondary -4.00 High also found — verify direct. Stronger than Ground News Lean Left (source-tag only). allsides.com was blocked to the page fetcher 2026-12-14 (policy block, not paywall); profile URL not retrieved, left null rather than guessed. Live-browser check needed for direct verification. Bias label direct-verified from AllSides Media Bias Chart screenshot captured by Roland 2026-12-14 (chart version/date not visible in screenshot; chart shows labels only, meter/confidence verification unchanged)."
+   },
+   "adfontes": {
+    "bias_score": -9.35,
+    "bias_category": "Skews Left",
+    "reliability_score": 37.8,
+    "reliability_category": "Analysis or Other Issues",
+    "profile_name": "The Atlantic",
+    "url": "https://adfontesmedia.com/the-atlantic-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes chart bands (profile pages print scores only)."
+   }
+  }
+ ],
+ "creators": [
+  {
+   "creator_id": "joe-rogan",
+   "name": "Joe Rogan",
+   "allsides": {
+    "bias": "Center",
+    "score": null,
+    "confidence": "Low",
+    "profile_name": "Joe Rogan",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Secondary attribution, Apr 2025 editorial review; Center on AllSides X Influencer Chart 2025. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": 9.34,
+    "bias_category": "Skews Right",
+    "reliability_score": 18.67,
+    "reliability_category": "Selective or Incomplete/Unfair Persuasion, Propaganda, or Other Issues",
+    "profile_name": "The Joe Rogan Experience",
+    "url": "https://adfontesmedia.com/joe-rogan-experience-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-09. Categories derived from score via Ad Fontes bands."
+   }
+  },
+  {
+   "creator_id": "meidastouch",
+   "name": "MeidasTouch",
+   "allsides": {
+    "bias": "Left",
+    "score": null,
+    "confidence": "Low",
+    "profile_name": "MeidasTouch News",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Secondary, initial/low confidence, checked Nov 2026. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": -20.12,
+    "bias_category": "Hyper-Partisan Left",
+    "reliability_score": 23.55,
+    "reliability_category": "Selective or Incomplete/Unfair Persuasion, Propaganda, or Other Issues",
+    "profile_name": "The MeidasTouch Podcast",
+    "url": "https://adfontesmedia.com/meidastouch-podcast-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct podcast profile, updated 2026-07-19; MeidasTouch News rated separately. Categories derived from score via Ad Fontes bands."
+   }
+  },
+  {
+   "creator_id": "theo-von",
+   "name": "Theo Von",
+   "allsides": {
+    "bias": "Lean Right",
+    "score": null,
+    "confidence": "Low",
+    "profile_name": "Theo Von",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Secondary attribution. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": null,
+    "bias_category": null,
+    "reliability_score": null,
+    "reliability_category": null,
+    "profile_name": "This Past Weekend w/ Theo Von",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "chart-only-no-score",
+    "notes": "On Ad Fontes podcast charts, no individual score page found."
+   }
+  },
+  {
+   "creator_id": "shawn-ryan",
+   "name": "Shawn Ryan",
+   "allsides": {
+    "bias": null,
+    "score": null,
+    "confidence": null,
+    "profile_name": null,
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "none-found",
+    "notes": "No AllSides rating found; absence not verified on allsides.com (blocked). allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": null,
+    "bias_category": null,
+    "reliability_score": null,
+    "reliability_category": null,
+    "profile_name": "Shawn Ryan Show",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "chart-only-no-score",
+    "notes": "On Ad Fontes podcast charts, no individual score page found."
+   }
+  },
+  {
+   "creator_id": "tucker-carlson",
+   "name": "Tucker Carlson",
+   "allsides": {
+    "bias": "Right",
+    "score": null,
+    "confidence": null,
+    "profile_name": "Tucker Carlson",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Secondary + AllSides X Influencer Chart 2025. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": 19.56,
+    "bias_category": "Hyper-Partisan Right",
+    "reliability_score": 15.62,
+    "reliability_category": "Contains Misleading Info",
+    "profile_name": "Tucker on X",
+    "url": "https://adfontesmedia.com/tucker-on-x-bias-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct Tucker on X / Tucker Carlson Show, updated 2026-07-19. Categories derived from score via Ad Fontes bands."
+   }
+  },
+  {
+   "creator_id": "megyn-kelly",
+   "name": "Megyn Kelly",
+   "allsides": {
+    "bias": "Right",
+    "score": null,
+    "confidence": "Low",
+    "profile_name": "Megyn Kelly",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Secondary, Apr 2025 review. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": 15.84,
+    "bias_category": "Strong Right",
+    "reliability_score": 30.79,
+    "reliability_category": "Opinion or Other Issues",
+    "profile_name": "The Megyn Kelly Show",
+    "url": "https://adfontesmedia.com/megyn-kelly-show-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes bands."
+   }
+  },
+  {
+   "creator_id": "benny-johnson",
+   "name": "Benny Johnson",
+   "allsides": {
+    "bias": "Right",
+    "score": null,
+    "confidence": null,
+    "profile_name": "Benny Johnson",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Only evidence: Right column, AllSides X Influencer Chart v1 2025; no standalone profile found. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": null,
+    "bias_category": null,
+    "reliability_score": null,
+    "reliability_category": null,
+    "profile_name": "The Benny Show",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "chart-only-no-score",
+    "notes": "On Ad Fontes charts, no individual overall score page; episode scores not used."
+   }
+  },
+  {
+   "creator_id": "brian-tyler-cohen",
+   "name": "Brian Tyler Cohen",
+   "allsides": {
+    "bias": null,
+    "score": null,
+    "confidence": null,
+    "profile_name": null,
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "none-found",
+    "notes": "No AllSides rating found; absence not verified (blocked). allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": -19.85,
+    "bias_category": "Hyper-Partisan Left",
+    "reliability_score": 29.1,
+    "reliability_category": "Opinion or Other Issues",
+    "profile_name": "No Lie with Brian Tyler Cohen",
+    "url": "https://adfontesmedia.com/no-lie-with-brian-tyler-cohen-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes bands."
+   }
+  },
+  {
+   "creator_id": "pod-save-america",
+   "name": "Pod Save America",
+   "allsides": {
+    "bias": "Left",
+    "score": null,
+    "confidence": "Low",
+    "profile_name": "Pod Save America",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Secondary attribution. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": -22.33,
+    "bias_category": "Hyper-Partisan Left",
+    "reliability_score": 27.88,
+    "reliability_category": "Opinion or Other Issues",
+    "profile_name": "Pod Save America",
+    "url": "https://adfontesmedia.com/pod-save-america-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes bands."
+   }
+  },
+  {
+   "creator_id": "ben-shapiro",
+   "name": "Ben Shapiro",
+   "allsides": {
+    "bias": "Right",
+    "score": null,
+    "confidence": "Low",
+    "profile_name": "Ben Shapiro",
+    "url": null,
+    "accessed": "2026-12-14",
+    "verification": "secondary",
+    "notes": "Secondary + X Influencer Chart 2025. allsides.com blocked to fetcher 2026-12-14."
+   },
+   "adfontes": {
+    "bias_score": 19.68,
+    "bias_category": "Hyper-Partisan Right",
+    "reliability_score": 25.87,
+    "reliability_category": "Opinion or Other Issues",
+    "profile_name": "The Ben Shapiro Show",
+    "url": "https://adfontesmedia.com/ben-shapiro-show-bias-and-reliability/",
+    "accessed": "2026-12-14",
+    "verification": "direct",
+    "notes": "Direct, updated 2026-07-19. Categories derived from score via Ad Fontes bands."
+   }
+  }
+ ]
+}

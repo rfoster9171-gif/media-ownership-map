@@ -1,0 +1,796 @@
+{
+  "outlets": {
+    "fox-news": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "38%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "24% offline / 17% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "36%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "77,661,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "abc-news": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "36%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "19% offline / 9% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "29%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "30,000,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "nbc-news": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "35%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "16% offline / 8% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "28%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "62,830,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "cnn": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "33%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "19% offline / 14% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "32%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "55,985,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "cbs-news": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "30%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "16% offline / 8% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "26%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "73,796,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "ms-now": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience; surveyed as MSNBC)",
+        "value": "22%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "7% offline (online not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable; rename-recognition effect flagged)",
+        "value": "10%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Nielsen primetime average-minute audience, total viewers (TV only, not reach/cume, not survey %)",
+        "value": "1,031,000",
+        "period": "Nov 2026",
+        "source": "Nielsen via Adweek"
+      }
+    ],
+    "associated-press": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "21%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "17%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "73.4m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "pbs": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "21%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "8% offline (PBS News; online not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "12%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "PBS monthly linear primetime reach, adults (cume, all PBS primetime programming, not news-only, not average-minute audience)",
+        "value": "over 36 million",
+        "period": "Monthly (reported Dec 10, 2026)",
+        "source": "PBS/Nielsen press release"
+      }
+    ],
+    "bbc-news": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "21%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "9% offline / 9% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "20%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "92.4m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "npr": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "20%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "8% offline / 8% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "12%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "NPR weekly radio listeners, persons 12+ (weekly cume, not average-minute audience)",
+        "value": "21.9m",
+        "period": "Spring 2026",
+        "source": "Nielsen Audio Nationwide via National Public Media (sponsor arm, self-reported)"
+      }
+    ],
+    "new-york-times": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "19%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "7% offline / 13% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "23%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Comscore desktop/mobile unique visitors, U.S. (measured persons, not survey %; excludes social incremental)",
+        "value": "61,416,000",
+        "period": "Oct 2026",
+        "source": "Comscore via Fox News Media press release (self-reported by Fox)"
+      }
+    ],
+    "usa-today": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "14%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "6% offline / 7% online",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "17%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "72.6m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "wall-street-journal": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "13%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "15%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "WSJ total subscriptions, average in quarter (paid relationships incl. enterprise, not reach; digital-only 4.663m)",
+        "value": "5.008m",
+        "period": "Quarter ended Sep 30, 2026",
+        "source": "News Corp earnings release"
+      },
+      {
+        "metric": "WSJ print circulation, average daily copies (not digital subscribers or reach)",
+        "value": "391,200",
+        "period": "Six months to Mar 2026",
+        "source": "AAM via Press Gazette"
+      }
+    ],
+    "washington-post": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "12%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "8% online (offline not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "15%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Washington Post digital subscribers (paid relationships, not reach; no company-reported 2026 figure found)",
+        "value": "~2.0m",
+        "period": "Q1 2026",
+        "source": "FIPP/WAN-IFRA snapshot via secondary reporting (unverified)"
+      }
+    ],
+    "new-york-post": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "9%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "13%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "84.1m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      },
+      {
+        "metric": "New York Post print circulation, average daily copies (not visits or reach)",
+        "value": "112,400",
+        "period": "Six months to Mar 2026",
+        "source": "AAM via Press Gazette"
+      }
+    ],
+    "politico": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "9% online (offline not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "13%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "25.9m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "newsmax": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Reuters Institute weekly reach (% used in last 7 days; offline/online separate, not addable, not comparable to Pew regular use)",
+        "value": "5% offline (Newsmax TV; online not in printed top 16)",
+        "period": "mid-January-end February 2026",
+        "source": "Reuters Institute Digital News Report 2026"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "10%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Nielsen total-day average-minute audience (TV only, not reach/cume; second-hand via Mediaite summaries)",
+        "value": "127,000",
+        "period": "Through Nov 19, 2026",
+        "source": "Nielsen via Mediaite summaries (unverified)"
+      }
+    ],
+    "reuters": [
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "13%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "43.8m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      },
+      {
+        "metric": "Reuters consumer paying subscribers, global (paid relationships, not U.S. reach)",
+        "value": "nearly 250,000",
+        "period": "Reported ~Dec 2026",
+        "source": "Press Gazette (executive statement)"
+      }
+    ],
+    "the-guardian": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "10%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "65.1m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "newsweek": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "8%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "8%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "26.9m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "telemundo": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "6%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Noticias Telemundo evening newscast average viewers, week ending Jul 12, 2026 (program average, World Cup lead-in inflated; no verified typical-month average found)",
+        "value": "1.44m",
+        "period": "Week ending Jul 12, 2026",
+        "source": "Nielsen via The Desk"
+      }
+    ],
+    "univision": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "6%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Noticiero N+ Univision evening newscast average audience (program average-minute, rounded, self-reported)",
+        "value": "1.2 million",
+        "period": "Oct 2026 (Sep 28-Oct 25, 2026)",
+        "source": "Nielsen via TelevisaUnivision press release (self-reported)"
+      },
+      {
+        "metric": "N+ Univision news division reach, 1+ minute qualifier (monthly cume, not average-minute audience)",
+        "value": "14 million",
+        "period": "Oct 2026",
+        "source": "Nielsen via TelevisaUnivision press release (self-reported)"
+      }
+    ],
+    "daily-wire": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "6%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Daily Wire global web visits (estimated sessions, not unique people; no Press Gazette U.S. figure, podcast/video not included; provider conflict)",
+        "value": "7.6m (Similarweb, Oct 2026) / 4.23m global, 3.99m U.S. (Semrush, Nov 2026)",
+        "period": "Oct-Nov 2026",
+        "source": "Similarweb / Semrush estimates"
+      }
+    ],
+    "the-hill": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "5%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "11%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "31.1m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      }
+    ],
+    "the-atlantic": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "5%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "YouGov used in last month (% of U.S. adult citizens; looser wording than Pew/Reuters, not comparable)",
+        "value": "9%",
+        "period": "May 25-26, 2026",
+        "source": "YouGov Trust in Media 2026"
+      },
+      {
+        "metric": "Similarweb U.S. visits (estimated sessions, not unique people, not survey %)",
+        "value": "20.7m",
+        "period": "Oct 2026",
+        "source": "Similarweb via Press Gazette (secondary transcription for some outlets)"
+      },
+      {
+        "metric": "The Atlantic paid subscribers, total (paid relationships, not reach; no U.S. split)",
+        "value": "1.6m",
+        "period": "Sep 2026",
+        "source": "Press Gazette / Nieman Lab (executive statement)"
+      }
+    ]
+  },
+  "creators": {
+    "joe-rogan": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience)",
+        "value": "12%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#1",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~51.37M views/30d",
+        "period": "30 days to Dec 13, 2026",
+        "source": "YouTube via Trari"
+      }
+    ],
+    "meidastouch": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#20",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "+221.06M views",
+        "period": "Nov 15-Dec 14, 2026",
+        "source": "YouTube via Channellytics"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "6.51M",
+        "period": "Dec 14, 2026",
+        "source": "YouTube public channel data via tracker"
+      }
+    ],
+    "theo-von": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#7",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "Spotify Wrapped U.S. podcasts rank (platform rank only, not audience size)",
+        "value": "#2",
+        "period": "2026 (reported Dec 2, 2026)",
+        "source": "Spotify Wrapped via USA Today / Barrett Media"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~24-25.6M views/28-30d",
+        "period": "28-30 days to Dec 10-13, 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "shawn-ryan": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#35",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "Spotify Wrapped U.S. podcasts rank (platform rank only, not audience size)",
+        "value": "#4",
+        "period": "2026 (reported Dec 2, 2026)",
+        "source": "Spotify Wrapped via USA Today / Barrett Media"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~99.08M views/28d",
+        "period": "28 days to Dec 11, 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "tucker-carlson": [
+      {
+        "metric": "Pew regular use (% of U.S. adults regularly get news; survey %, not measured audience; Tucker Carlson Network)",
+        "value": "5%",
+        "period": "Mar 10-16, 2025",
+        "source": "Pew Research Center"
+      },
+      {
+        "metric": "Spotify Wrapped U.S. podcasts rank (platform rank only, not audience size)",
+        "value": "#10",
+        "period": "2026 (reported Dec 2, 2026)",
+        "source": "Spotify Wrapped via USA Today / Barrett Media"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~44-45.6M views/28-30d, main channel (separate @tcnetwork not added)",
+        "period": "28-30 days to Dec 4-14, 2026",
+        "source": "YouTube via Trari"
+      }
+    ],
+    "megyn-kelly": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (outside Top 50; rank only, secondary reporting)",
+        "value": "reported #56",
+        "period": "Q3 2026",
+        "source": "Edison Research via secondary reporting (unverified)"
+      },
+      {
+        "metric": "Apple Podcasts U.S. News chart rank (platform chart rank, not audience size)",
+        "value": "#4",
+        "period": "Dec 10, 2026",
+        "source": "Apple Podcasts U.S. News chart"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~67.36M views/28d",
+        "period": "28 days to Dec 11, 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "benny-johnson": [
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~93.32M views/28d",
+        "period": "28 days to Dec 11, 2026",
+        "source": "YouTube via vidIQ"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "6.10M",
+        "period": "Dec 2026",
+        "source": "YouTube public channel data via tracker"
+      },
+      {
+        "metric": "Spotify News chart rank (platform chart rank, not audience size; Apple News #136 same date)",
+        "value": "#47",
+        "period": "Dec 10, 2026",
+        "source": "Spotify News chart"
+      }
+    ],
+    "brian-tyler-cohen": [
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "+83.42M views/30d",
+        "period": "30d (Dec 2026 snapshot)",
+        "source": "YouTube via Trari"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "5.35M",
+        "period": "Dec 12, 2026",
+        "source": "YouTube public channel data via tracker"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~108.76M views",
+        "period": "Nov 2026",
+        "source": "YouTube via vidIQ"
+      }
+    ],
+    "pod-save-america": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#26",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "Apple Podcasts U.S. overall chart rank (platform chart rank, not audience size)",
+        "value": "#8",
+        "period": "Dec 13, 2026",
+        "source": "Apple Podcasts via Pod Engine charts"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "+10.31M views/30d",
+        "period": "30 days to Dec 14, 2026",
+        "source": "YouTube via Trari"
+      }
+    ],
+    "ben-shapiro": [
+      {
+        "metric": "Edison Podcast Metrics U.S. weekly podcast reach rank (rank only, no listener count; not comparable to YouTube views)",
+        "value": "#41",
+        "period": "Q3 2026",
+        "source": "Edison Research Podcast Metrics"
+      },
+      {
+        "metric": "YouTube views (global view events, not unique people; clip frequency inflates)",
+        "value": "~21.04M views/28d",
+        "period": "28 days to Dec 13, 2026",
+        "source": "YouTube via Trari"
+      },
+      {
+        "metric": "YouTube subscribers (global cumulative stock, not listeners/viewers)",
+        "value": "6.95M",
+        "period": "Dec 10-14, 2026",
+        "source": "YouTube public channel data via tracker"
+      }
+    ]
+  }
+}
