@@ -466,3 +466,18 @@ cutoff; private chains carry more secondary/company-reported badges.
 
 - Roland directed removing "157 of 305 links were checked in a filing. The rest say so." from both pages; methodology ("How we know") already carries the sourcing picture. Confirmed intact on both pages: 305 links, 157 primary-verified / 121 secondary / 16 reported-unconfirmed / 11 stale-flagged, with badge meanings.
 - Hero now claim → three name rows → money line → search on both pages; sticky jump row and copy-link retained. No data/count change (305 links, 157/121/16/11). Exports refreshed; mobile overflow 0 both pages.
+
+## 2026-12-15 — Grok PR #4 closed; fresh page exports synced
+
+- PR #4 ("Phone cover: claim, names, one money line", grok/ux-cover)
+  closed unmerged at Roland's direction, with comment: it duplicates the
+  design/UX implementation already live on both pages (PR #3 implemented
+  in full) and re-adds the hero trust line Roland directed removed.
+- Both live artifacts re-exported (who-controls-the-news,
+  u-s-political-media-ownership-map) into pages/ and verified against the
+  live pages: hero claim → three name rows → one money line → search,
+  sticky jump row present, no trust line, "How we know" counts intact
+  (305 links, 157 primary-verified / 121 secondary /
+  16 reported-unconfirmed / 11 stale-flagged). Fresh exports were
+  byte-identical to the exports already in pages/ — no drift found.
+- No data/claim/count change. Nothing public; repo private.
