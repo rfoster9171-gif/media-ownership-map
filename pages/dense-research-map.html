@@ -457,6 +457,42 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
   body{background:#fff}
   .chain,.card{box-shadow:none;break-inside:avoid}
 }
+
+.hero-panels{display:contents}
+.hero-lead{grid-column:1;grid-row:1;min-width:0}
+.hero .answer-money{grid-column:1;grid-row:2;font-family:"Libre Franklin",sans-serif;font-size:clamp(20px,3.4vw,28px);font-weight:800;line-height:1.25;margin:16px 0 0;color:#e6edfa}
+.hero .answer-money b{color:var(--gold-soft)}
+.hero-grid>.trust-line{grid-column:1;grid-row:3}
+.trust-line{margin:14px 0 0;max-width:46ch;font-size:16.5px;line-height:1.45}
+.trust-line a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.power-panel{grid-column:2;grid-row:1 / span 2}
+.hero-panel.money{grid-column:2;grid-row:3 / span 2}
+.jumpbar{position:sticky;top:0;z-index:45;display:flex;gap:8px;overflow-x:auto;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px;margin:0 -20px 18px}
+.jumpbar a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--line-strong);border-radius:999px;color:var(--ink);background:var(--card);font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:14.5px;text-decoration:none;white-space:nowrap}
+.jumpbar a:hover{border-color:var(--gold)}
+#map-sec,#money-sec,#creators,#local-chains,#how-we-know{scroll-margin-top:68px}
+.who-line{font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:16.5px;margin:8px 0 0;line-height:1.35}
+.chain-scale{color:var(--muted);margin:4px 0 8px}
+details.more-links{margin:2px 0 8px}
+details.more-links summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:15.5px;color:var(--red);list-style:none}
+details.more-links summary::-webkit-details-marker{display:none}
+.filter-toggle{display:none}
+.moved-notes p{color:var(--muted);font-size:16.5px;margin:12px 0 0}
+@media (max-width:900px){
+  .hero-grid{display:flex;flex-direction:column;gap:16px}
+  .hero-lead{order:1}
+  .power-panel{order:2}
+  .hero .answer-money{order:3;margin-top:0}
+  .hero-grid>.trust-line{order:4}
+  .hero-panel.money{order:5}
+}
+@media (max-width:859px){
+  .wrap{display:flex;flex-direction:column}
+  #map-sec{order:-1}
+  .filter-toggle{display:inline-flex;align-items:center;flex:none}
+  .controls.is-collapsed .filter-rest{display:none}
+}
+
 </style>
 </head>
 <body>
@@ -464,16 +500,15 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
   <div class="wrap">
     <div class="byline"><span class="brand"><span class="rule" aria-hidden="true"></span>National Calling</span><span class="date">Dec 2026</span></div>
     <div class="hero-grid">
-      <div>
+        <div class="hero-lead">
         <div class="kicker">Tracing the money and power behind the media in America · Dec 2026 snapshot · Full research map</div>
-        <h1>Who controls America&rsquo;s biggest political outlets?</h1>
-        <p class="answer"><b>8 of the top 25</b> answer to just <span class="u">3 controlling owners</span> — and <b>~$25.5B</b> in non-voting Gulf sovereign stakes sits behind CNN and CBS News.</p>
-        <p class="qualifier"><strong>Power</strong> is who controls an outlet. <strong>Money</strong> is who funds it, holds its shares, or lends against it — traced separately, because the two do not always travel together. The ~$25.5B (calculated) is the sum of three stakes in Skydance Corporation, CNN and CBS News&rsquo;s parent: $10.0B (Saudi Public Investment Fund) + $8.5B (Abu Dhabi&rsquo;s L&rsquo;IMAD) + $7.0B (Qatar Investment Authority) — each dollar figure calculated from its primary-verified share count in Skydance&rsquo;s Form 424B7 at the $12.00-per-share price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC (Exhibit 99.1 to Form 8-K); no filing states the individual dollar commitments directly. Together they are 42.4% of Skydance&rsquo;s non-voting Class B shares, with no votes attached. Audience bands A&ndash;D combine different measures; &ldquo;controls&rdquo; means voting control, and a plurality (the largest bloc, under 50%) is labeled as one.</p>
-        <p class="qualifier">This is the <strong>full research record</strong> behind that answer: the top 25 U.S. outlets that discuss American government and politics, plus a 10-creator appendix and nine local chains ranked by % of TV households, each measured separately. Each outlet is traced along both trails — to its <strong>ultimate parent</strong> and <strong>controlling owner</strong>, the person, family, trust, or group in charge, and to the <strong>named money</strong> behind it: sovereign funds, foundations, lenders, investors, founders, and platforms — or shown plainly where no single controlling owner exists and no material funder is disclosed.</p>
-        <p class="qualifier"><strong>Funding is not proof of editorial influence.</strong> Every documented link is labeled by what the evidence actually shows &mdash; <em>controls</em>, <em>funds</em>, <em>merely holds shares</em>, or <em>governs</em> &mdash; with its stake or amount, date, confidence level, and source. Audience is ranked in <strong>bands A&ndash;D, not a 1&ndash;25 ranking</strong>: there is no composite influence score, and incompatible audience metrics are shown side by side with their period and source, never averaged.</p>
-      </div>
+        <h1>Who controls &mdash; and who funds &mdash; America&rsquo;s biggest political outlets?</h1>
+        <p class="answer"><b>8 of the top 25</b> answer to just <span class="u">3 controlling owners</span>.</p>
+        </div>
+        <p class="answer-money"><b>~$25.5B</b>, non-voting, behind CNN and CBS.</p>
+        <p class="trust-line"><a href="#how-we-know">157 of 305 links were checked in a filing. The rest say so.</a></p>
       <div class="hero-panels">
-      <aside class="hero-panel" aria-label="Power: the three controlling owners">
+      <aside class="hero-panel power-panel" aria-label="Power: the three controlling owners">
         <h2>Power — the 3 controlling owners</h2>
         <button type="button" class="hero-ctrl" data-hero-q="Murdoch"><span class="hc-num">3</span><span><span class="hc-name">Lachlan Murdoch</span><span class="hc-out">Fox News &middot; Wall Street Journal &middot; New York Post</span></span></button>
         <button type="button" class="hero-ctrl" data-hero-q="Roberts"><span class="hc-num">3</span><span><span class="hc-name">Brian L. Roberts</span><span class="hc-out">NBC News &middot; MS NOW &middot; Telemundo</span></span></button>
@@ -500,6 +535,15 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
 </header>
 
 <div class="wrap">
+<nav class="jumpbar" aria-label="Sections">
+  <a href="#map-sec">Power</a>
+  <a href="#money-sec">Money</a>
+  <a href="#creators">Creators</a>
+  <a href="#local-chains">Stations</a>
+  <a href="#how-we-know">How we know</a>
+  <a href="who-controls-the-news.html">Plain version</a>
+</nav>
+
   <div class="stats" id="statstrip" aria-label="The research record at a glance"></div>
 
   <section aria-labelledby="howto-h">
@@ -507,6 +551,11 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
       <div class="kicker">Start here — two trails</div>
       <h2 id="howto-h">Power and money, traced separately</h2>
       <p>Every record answers two questions in order: <strong>who has power</strong> over this outlet, and <strong>whose money</strong> is behind it. Tap any outlet to open its full record — a control-then-money short answer, control mechanism, audience evidence, and every documented ownership, funding, shareholding, and governance link. Three outlets are flagged <strong>foreign-origin</strong> — BBC News, Reuters, and The Guardian — kept because the criterion is U.S. audience, and labeled wherever they appear.</p>
+    <div class="moved-notes">
+      <p class="qualifier"><strong>Power</strong> is who controls an outlet. <strong>Money</strong> is who funds it, holds its shares, or lends against it — traced separately, because the two do not always travel together. The ~$25.5B (calculated) is the sum of three stakes in Skydance Corporation, CNN and CBS News&rsquo;s parent: $10.0B (Saudi Public Investment Fund) + $8.5B (Abu Dhabi&rsquo;s L&rsquo;IMAD) + $7.0B (Qatar Investment Authority) — each dollar figure calculated from its primary-verified share count in Skydance&rsquo;s Form 424B7 at the $12.00-per-share price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC (Exhibit 99.1 to Form 8-K); no filing states the individual dollar commitments directly. Together they are 42.4% of Skydance&rsquo;s non-voting Class B shares, with no votes attached. Audience bands A&ndash;D combine different measures; &ldquo;controls&rdquo; means voting control, and a plurality (the largest bloc, under 50%) is labeled as one.</p>
+      <p class="qualifier">This is the <strong>full research record</strong> behind that answer: the top 25 U.S. outlets that discuss American government and politics, plus a 10-creator appendix and nine local chains ranked by % of TV households, each measured separately. Each outlet is traced along both trails — to its <strong>ultimate parent</strong> and <strong>controlling owner</strong>, the person, family, trust, or group in charge, and to the <strong>named money</strong> behind it: sovereign funds, foundations, lenders, investors, founders, and platforms — or shown plainly where no single controlling owner exists and no material funder is disclosed.</p>
+      <p class="qualifier"><strong>Funding is not proof of editorial influence.</strong> Every documented link is labeled by what the evidence actually shows &mdash; <em>controls</em>, <em>funds</em>, <em>merely holds shares</em>, or <em>governs</em> &mdash; with its stake or amount, date, confidence level, and source. Audience is ranked in <strong>bands A&ndash;D, not a 1&ndash;25 ranking</strong>: there is no composite influence score, and incompatible audience metrics are shown side by side with their period and source, never averaged.</p>
+    </div>
     </div>
     <div class="legend">
       <div class="card">
@@ -546,12 +595,16 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
       <h2 id="map-h">The power trail: outlet &rarr; parent &rarr; controlling owner</h2>
       <p>Outlet node size follows audience band &mdash; <strong>A is largest</strong> &mdash; and color follows outlet type. The default order puts shared controlling-owner clusters first so concentration of power is visible; switch to band order for a largest-first reading. Each outlet&rsquo;s full record carries its money trail too — or use the relationship filter to pull the money links (FUNDS, HOLDS SHARES) across all 25 outlets at once. The <strong>bias &amp; reliability ratings</strong> layer (toggle in the controls, on by default) adds each outlet’s AllSides bias chip and Ad Fontes reliability chip — two named raters, never blended — and AllSides bias / Ad Fontes reliability filters that compose with the rest.</p>
     </div>
-    <div class="controls" role="search">
+    <div class="controls is-collapsed" role="search">
       <div class="row">
         <div class="field grow">
           <label for="q">Search outlet, parent, controlling owner, or funder</label>
           <input type="search" id="q" placeholder="e.g. Murdoch, Public Investment Fund, Knight Foundation…" autocomplete="off">
         </div>
+        <button class="btn filter-toggle" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-rest">Filter</button>
+      </div>
+      <div class="filter-rest" id="filter-rest">
+      <div class="row" style="margin-top:10px">
         <div class="field">
           <label for="f-band">Audience band</label>
           <select id="f-band"></select>
@@ -599,6 +652,7 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
         </div>
       </div>
       <p class="result-line" id="result-line" aria-live="polite"></p>
+      </div>
     </div>
     <div class="type-legend" id="type-legend"></div>
     <div id="rate-scale"></div>
@@ -637,7 +691,7 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
     <div id="audience"></div>
   </section>
 
-  <section aria-labelledby="creators-h">
+  <section id="creators" aria-labelledby="creators-h">
     <div class="sec-head">
       <div class="kicker">Appendix — power and platform money</div>
       <h2 id="creators-h">The creators</h2>
@@ -646,7 +700,7 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
     <div class="cards" id="creator-cards"></div>
   </section>
 
-  <section aria-labelledby="chains-h">
+  <section id="local-chains" aria-labelledby="chains-h">
     <div class="sec-head">
       <div class="kicker">Separate lens &mdash; % of TV households</div>
       <h2 id="chains-h">Local chains</h2>
@@ -1463,7 +1517,8 @@ function renderChains(){
       '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">'+
         '<h4 style="flex:1">'+esc(c.name)+'</h4>'+
         '<span class="indep indep-founder">'+esc(c.tier)+'</span></div>'+
-      '<p class="sub">'+esc(c.rankNote||('Ranked #'+c.rank+' by % of TV households'))+'</p>'+
+      '<p class="who-line">'+esc(c.controller)+'</p>'+
+      '<p class="chain-scale">'+esc(c.scale)+'</p>'+
       '<p class="kv"><span class="k">Power — who controls it</span>'+esc(c.power)+'</p>'+
       '<p class="kv"><span class="k">Money — scale, debt, stakes</span>'+esc(c.money)+'</p>'+
       '<div class="foot"><button type="button" class="linkbtn" data-open-chain="'+esc(c.id)+'">Documented links ('+recordLinks(c.id).filter(linkVisible).length+') →</button></div>'+
@@ -1568,8 +1623,14 @@ function linksSection(id){
   REL_DISPLAY_ORDER.forEach(function(r){
     var items=shown.filter(function(l){return l.relationship===r;});
     if(!items.length)return;
+    var moreNoun={CONTROLS:"control",FUNDS:"funding",HOLDS_SHARES:"shareholding",GOVERNS:"governance",LICENSES:"license",EMPLOYS:"employment"};
     html+='<div class="link-group"><h5><span class="pillar '+(REL_PILLAR[r]==="Money"?"pillar-money":"pillar-power")+'" style="margin:0">'+REL_PILLAR[r]+'</span><span class="tag tag-'+r.toLowerCase()+'">'+REL_LABEL[r]+'</span> '+items.length+'</h5>'+
-      items.map(linkItem).join("")+'</div>';
+      linkItem(items[0]);
+    if(items.length>1){
+      var n=items.length-1;
+      html+='<details class="more-links"><summary>'+n+' more '+(moreNoun[r]||"related")+' link'+(n===1?"":"s")+'</summary>'+items.slice(1).map(linkItem).join("")+'</details>';
+    }
+    html+='</div>';
   });
   return html;
 }
@@ -1674,6 +1735,15 @@ document.querySelectorAll("[data-hero-q]").forEach(function(b){
   });
 });
 renderAll();
+var filterBtn=document.getElementById("filter-toggle");
+if(filterBtn){
+  filterBtn.addEventListener("click",function(){
+    var box=document.querySelector(".controls");
+    var collapsed=box.classList.toggle("is-collapsed");
+    filterBtn.setAttribute("aria-expanded", collapsed?"false":"true");
+    filterBtn.textContent=collapsed?"Filter":"Hide filters";
+  });
+}
 
 </script>
 </body>

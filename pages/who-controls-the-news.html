@@ -374,6 +374,48 @@ body.hide-ratings .ratings-box .ratings{display:flex}
 .hk-brand .rule{display:inline-block;width:30px;height:4px;background:var(--red);vertical-align:middle;margin-right:11px}
 .hk-byline .hk-date{color:var(--muted);font-size:15px}
 
+
+/* cover: names before the citation; jumps stay one tap away */
+.hero-panels{display:contents}
+.hero-lead{grid-column:1;grid-row:1;min-width:0}
+.hero-grid>.answer-money{grid-column:1;grid-row:2}
+.hero-grid>.trust-line{grid-column:1;grid-row:3}
+.hero-grid>.searchbox{grid-column:1;grid-row:4;margin-top:8px}
+.power-panel{grid-column:2;grid-row:1 / span 2}
+.money-panel{grid-column:2;grid-row:3 / span 2}
+.trust-line{margin:12px 0 0;max-width:42ch;font-size:16.5px;line-height:1.45}
+.trust-line a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.jumpbar{position:sticky;top:0;z-index:45;display:flex;gap:8px;overflow-x:auto;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px;-webkit-overflow-scrolling:touch}
+.jumpbar a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid var(--line-strong);border-radius:999px;color:var(--ink);background:var(--card);font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:14.5px;text-decoration:none;white-space:nowrap}
+.jumpbar a:hover{border-color:var(--gold)}
+#power,#money,#creators,#local-chains,#how-we-know,#big-three{scroll-margin-top:68px}
+.stat-more{color:var(--muted);font-size:16px;line-height:1.4;margin:12px auto 0;max-width:28ch}
+.stats{grid-template-columns:1fr 1fr}
+details.more-links{margin:2px 0 8px}
+details.more-links summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:15.5px;color:var(--red);list-style:none}
+details.more-links summary::-webkit-details-marker{display:none}
+.creator-note.who-line{display:block;color:var(--ink);font-weight:700;font-size:15px;margin-top:2px}
+.creator-note.chain-scale{display:block;margin-top:2px}
+@media (max-width:900px){
+  .hero-grid{display:flex;flex-direction:column;gap:16px}
+  .hero-lead{order:1}
+  .power-panel{order:2}
+  .hero-grid>.answer-money{order:3;margin-top:0}
+  .hero-grid>.trust-line{order:4}
+  .hero-grid>.searchbox{order:5}
+  .money-panel{order:6}
+}
+@media (max-width:640px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0;border-top:0;grid-column:auto}
+}
+@media (max-width:480px){
+  .pair{grid-template-columns:1fr;gap:0}
+  .pair-arrow{transform:rotate(90deg);height:34px}
+  .pair .who-name{font-size:17px}
+  .pair .outlet-name{font-size:18.5px}
+}
+
 </style>
 </head>
 <body class="hide-ratings">
@@ -382,12 +424,13 @@ body.hide-ratings .ratings-box .ratings{display:flex}
   <div class="wrap">
     <div class="byline"><span class="brand"><span class="rule" aria-hidden="true"></span>National Calling</span><span class="date">December 2026</span></div>
     <div class="hero-grid">
-    <div>
+    <div class="hero-lead">
     <p class="framing">Tracing the money and power behind the media in America</p>
     <h1>Who controls &mdash; and who funds &mdash; America&rsquo;s biggest political outlets?</h1>
     <p class="answer"><b>8 of the top 25</b> answer to just <span class="u">3 controlling owners</span>.</p>
-    <p class="answer-money"><span class="arr" aria-hidden="true">&#8674;</span> And <b>~$25.5B</b> from three Gulf sovereign funds &mdash; Saudi PIF, Abu Dhabi&rsquo;s L&rsquo;IMAD, Qatar&rsquo;s QIA &mdash; sits in <b>non-voting</b> Class B shares of Skydance, parent of CNN + CBS, calculated from verified share counts at the $12.00 price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC. Big money, zero votes.</p>
-    <p class="qualifier">December 2026 snapshot of the top 25 U.S. political outlets by audience. Audience bands A&ndash;D combine different measures &mdash; no single ranking measures December 2026 directly. &ldquo;Controls&rdquo; means voting control; a plurality (the largest bloc, under 50%) is labeled as one. Funding is not control.</p>
+    </div>
+    <p class="answer-money"><b>~$25.5B</b>, non-voting, behind CNN and CBS.</p>
+    <p class="trust-line"><a href="#how-we-know">157 of 305 links were checked in a filing. The rest say so.</a></p>
     <div class="searchbox">
       <label for="q">Ask about any outlet, owner, or funder</label>
       <div class="searchrow">
@@ -396,9 +439,8 @@ body.hide-ratings .ratings-box .ratings{display:flex}
       </div>
       <div id="results" role="listbox" aria-label="Search results"></div>
     </div>
-    </div>
     <div class="hero-panels">
-    <aside class="hero-panel" aria-label="Power: the three controlling owners">
+    <aside class="hero-panel power-panel" aria-label="Power: the three controlling owners">
       <h2>Power &mdash; the 3 controlling owners</h2>
       <button type="button" class="hero-ctrl" data-open="controller:murdoch"><span class="hc-num">3</span><span><span class="hc-name">Lachlan Murdoch</span><div class="hc-out">Fox News &middot; Wall Street Journal &middot; New York Post</div></span></button>
       <button type="button" class="hero-ctrl" data-open="controller:roberts"><span class="hc-num">3</span><span><span class="hc-name">Brian L. Roberts</span><div class="hc-out">NBC News &middot; MS NOW &middot; Telemundo</div></span></button>
@@ -410,7 +452,7 @@ body.hide-ratings .ratings-box .ratings{display:flex}
       <button type="button" class="hp-trail" data-open="outlet:cnn"><span class="hp-amt">~$25.5B</span><span><span class="hc-name">Gulf sovereign funds &#8674; Skydance</span><div class="hc-out">Saudi PIF ~$10.0B &middot; Abu Dhabi L&rsquo;IMAD ~$8.5B &middot; Qatar QIA ~$7.0B &mdash; non-voting, CNN + CBS parent</div></span></button>
       <button type="button" class="hp-trail" data-open="outlet:bbc-news"><span class="hp-amt">&pound;3.9B</span><span><span class="hc-name">UK license-fee payers &#8674; BBC</span><div class="hc-out">65.1% of BBC Group income in 2025/26; UK government sets the fee and appoints 5 of 14 board seats</div></span></button>
       <button type="button" class="hp-trail" data-open="outlet:pbs"><span class="hp-amt">$87M</span><span><span class="hc-name">Bridge Fund foundations &#8674; public media</span><div class="hc-out">Raised by Oct 2026 after federal CPB funding ended &mdash; under 8% of the $1.1B rescinded</div></span></button>
-      <p class="hp-foot">Dashed = funds. Every trail below names the actor, the amount, and the outlet &mdash; funding alone is not proof of editorial influence.</p>
+      <p class="hp-foot">Dashed = funds. Funding alone is not proof of editorial influence. The ~$25.5B is calculated from verified share counts at the $12.00 price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC.</p>
     </aside>
     </div>
     </div>
@@ -424,11 +466,19 @@ body.hide-ratings .ratings-box .ratings{display:flex}
   </div>
 </header>
 
+<nav class="jumpbar" aria-label="Sections">
+  <a href="#power">Power</a>
+  <a href="#money">Money</a>
+  <a href="#creators">Creators</a>
+  <a href="#local-chains">Stations</a>
+  <a href="#how-we-know">How we know</a>
+  <a href="dense-research-map.html">Full record</a>
+</nav>
+
 <div class="wrap">
   <div class="stats" aria-label="The top 25 at a glance">
     <div class="stat"><div class="n">25</div><div class="t">biggest political outlets, ranked in audience bands <span class="nowrap">A&ndash;D</span></div></div>
-    <div class="stat"><div class="n red">8</div><div class="t">controlled by just <b>3 people / families</b></div></div>
-    <div class="stat"><div class="n">8</div><div class="t">have no single controlling owner at all</div></div>
+    <div class="stat"><div class="n red">8</div><div class="t">of those 25 are controlled by just <b>3 people / families</b></div><p class="stat-more">8 more have no single controlling owner.</p></div>
   </div>
 
   <div id="power" class="pillar-head">
@@ -477,7 +527,7 @@ body.hide-ratings .ratings-box .ratings{display:flex}
       <p>Dashed = funds. Follow each trail from a named actor &mdash; a sovereign fund, a foundation, a lender, a founding backer, a platform &mdash; to the amount and the outlet it reaches. Money is not the same as control: several of the biggest checks below buy no votes at all. Only material, disclosed funding is shown ($1M+, 5% of revenue, a founding backer, or a governance link).</p>
     </div>
     <div id="moneyGrid"></div>
-    <p class="fine">Funding alone is not proof of editorial influence. Every card above links to the full record of each outlet or creator it names, where each funding link carries its amount, date, source, and confidence &mdash; including the ones flagged <b>reported-unconfirmed</b> or <b>stale</b>, which are never shown as verified.</p>
+    <p class="fine">The ~$25.5B Gulf figure is calculated from verified share counts at the $12.00 price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC. No filing states the individual dollar commitments directly. Funding alone is not proof of editorial influence. Every card above links to the full record of each outlet or creator it names, where each funding link carries its amount, date, source, and confidence &mdash; including the ones flagged <b>reported-unconfirmed</b> or <b>stale</b>, which are never shown as verified.</p>
   </div>
 </section>
 
@@ -523,6 +573,7 @@ body.hide-ratings .ratings-box .ratings{display:flex}
       <div class="hk-item">
         <h3><span class="hk-num" aria-hidden="true">1</span>What we looked at</h3>
         <p>The <b>top 25 U.S. outlets discussing American government and politics by audience</b>, as a <b>December 2026 snapshot</b>. They are grouped in audience bands &mdash; <b>not a composite score and not a 1&ndash;25 ranking</b>:</p>
+        <p>Audience bands A&ndash;D combine different measures &mdash; no single ranking measures December 2026 directly. &ldquo;Controls&rdquo; means voting control; a plurality (the largest bloc, under 50%) is labeled as one. Funding is not control.</p>
         <div class="hk-bands" role="img" aria-label="Audience bands: A has 5 outlets, B has 6, C has 4, D has 10 — 25 outlets in total">
           <span class="hk-band ba">A<small>5 outlets</small></span>
           <span class="hk-band bb">B<small>6 outlets</small></span>
@@ -949,7 +1000,8 @@ $("localChains").innerHTML=(DATA.local_chains||[]).map(function(c){
   return '<button type="button" class="creator-tile" data-open="chain:'+c.id+'" aria-label="'+esc(c.name)+' \u2014 local chain, full record">'
     +'<span class="mono sm" aria-hidden="true">'+esc(d.mono)+'</span>'
     +'<span><span class="creator-name">'+esc(c.name)+'</span>'
-    +'<span class="creator-note">'+esc(d.scale)+'</span></span></button>';
+    +'<span class="creator-note who-line">'+esc(d.who)+'</span>'
+    +'<span class="creator-note chain-scale">'+esc(d.scale)+'</span></span></button>';
 }).join("");
 
 /* ---------- curated plain-language answers (facts from the database; full sourced links below) ---------- */
@@ -1073,12 +1125,18 @@ function linkItem(l){
   else if(l.source_name) h+='<div class="link-src">Source: '+esc(l.source_name)+'</div>';
   return h+'</div>';
 }
+var MORE_NOUN={CONTROLS:"control",FUNDS:"funding",HOLDS_SHARES:"shareholding",GOVERNS:"governance",LICENSES:"license",EMPLOYS:"employment"};
 function linksGrouped(links){
   var h="";
   REL_ORDER.forEach(function(rel){
     var group=links.filter(function(l){return l.relationship===rel;});
     if(!group.length) return;
-    h+='<div class="d-sec"><h3>'+REL_LABEL[rel]+' ('+group.length+')</h3>'+group.map(linkItem).join("")+'</div>';
+    h+='<div class="d-sec"><h3>'+REL_LABEL[rel]+' ('+group.length+')</h3>'+linkItem(group[0]);
+    if(group.length>1){
+      var n=group.length-1, noun=MORE_NOUN[rel]||"related";
+      h+='<details class="more-links"><summary>'+n+' more '+noun+' link'+(n===1?"":"s")+'</summary>'+group.slice(1).map(linkItem).join("")+'</details>';
+    }
+    h+='</div>';
   });
   return h;
 }

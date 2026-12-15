@@ -4,6 +4,14 @@ Purpose: trace the money and power behind the media in America.
 Every data change gets an entry here and a git commit with the same explanation.
 Counts must reconcile: outlets + creators + links + confidence split stated per entry.
 
+## 2026-12-15 — Phone cover (presentation only, no data change)
+- Counts unchanged: 305 links, 157 primary-verified / 121 secondary / 16 reported-unconfirmed / 11 stale-flagged. Hero claim and ~$25.5B Gulf hook unchanged.
+- Both pages: first screen is the claim, then the three controlling owners, then one money line. The SEC citation and the bands/plurality note moved off that screen into the money footnote and How we know.
+- One giant 8. The other 8 is a sentence: “8 more have no single controlling owner.”
+- Sticky jumps: Power, Money, Creators, Stations, How we know.
+- Drawers keep the short answer open and collapse each trail after the first link.
+- Phone: owner/outlet rows stack. Dense map keeps search visible and hides the other filters behind Filter. Local-chain tiles lead with the person, then the station count.
+
 ## 2026-12-14 — Initial commit (project as built Dec 14, 2026)
 - Top 25 outlets (bands A5/B6/C4/D10) + 10-creator appendix, approved by Roland.
 - Database: 25 outlets, 10 creators, 242 links (101 primary-verified / 106 secondary /
