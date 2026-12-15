@@ -1,6 +1,6 @@
 # Sources — U.S. political media ownership map
 
-Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2a–2d), grouped by outlet/creator. Audience-evidence sources (Pew, Reuters Institute, YouGov, Comscore, Nielsen, Edison, Similarweb) are named with metric and period in outlets.json/creators.json and documented in hidden_files/research-1a–1c. A URL's presence here does not upgrade its confidence level — see links.json `confidence` per claim.
+Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2a–2d), grouped by outlet/creator. Named-human leadership sources added Dec 15, 2026 (Guardian/Reuters/NPR + AP/BBC/TelevisaUnivision) are appended under their outlets; the AP leadership URL was already listed. Audience-evidence sources (Pew, Reuters Institute, YouGov, Comscore, Nielsen, Edison, Similarweb) are named with metric and period in outlets.json/creators.json and documented in hidden_files/research-1a–1c. A URL's presence here does not upgrade its confidence level — see links.json `confidence` per claim.
 
 Dec 15, 2026: four URLs added for the weak-control-links pass (House Oversight Mar 20, 2026 Creator Collective letter and Chorus's own About page for Brian Tyler Cohen/Chorus; SEC Form D primary_doc.xml and Barrett Media Robinson-resignation report for Bentkey/Daily Wire). No URLs removed; the Living Library synthesis stays listed as the superseded source preserved in links.json notes.
 
@@ -103,14 +103,15 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://grantable.co/nonprofits/pbs-foundation-morg_c1d8f2b1942b454187fc37b8dcc24727
 - https://www.publicmediabridgefund.org/knight-foundation-renewal-announcement-october-2026
 
-## BBC News (4 URLs)
+## BBC News (5 URLs)
 
 - https://www.gov.uk/government/publications/bbc-charter-and-framework-agreement/bbc-charter
 - https://www.gov.uk/government/publications/review-of-the-bbc-royal-charter-2025-to-2027-terms-of-reference/review-of-the-bbc-royal-charter-2025-to-2027-terms-of-reference
 - https://assets.publishing.service.gov.uk/media/6a55f7fca4890e65cce64ea2/BBC_Annual_Report___Accounts_25_26_accessible__3_.pdf
 - https://www.nao.org.uk/wp-content/uploads/2026/11/BBC-savings-and-reinvestment.pdf
+- https://committees.parliament.uk/oralevidence/18425/html/
 
-## NPR (6 URLs)
+## NPR (9 URLs)
 
 - https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2025cv01674/280953/81/
 - https://www.congress.gov/crs-product/R48545
@@ -118,6 +119,9 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://media.npr.org/documents/about/statements/National%20Public%20Radio,%20Inc.%202025%20Audited%20Consolidated%20Financial%20Statements.pdf
 - https://current.org/2003/11/joan-krocs-200m-gift-to-npr-encourages-big-thinking-about-public-radios-future/
 - https://knightfoundation.org/program-areas/journalism/
+- https://www.niemanlab.org/2026/11/npr-makes-fixing-its-app-a-key-priority-in-its-new-strategic-plan/
+- https://www.editorandpublisher.com/stories/npr-board-welcomes-newly-elected-directors,264448
+- https://www.editorandpublisher.com/stories/npr-names-katherine-maher-president-and-ceo,247823
 
 ## The New York Times (7 URLs)
 
@@ -180,7 +184,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - http://www.sec.gov/Archives/edgar/data/1513030/000151303026000007/xslF345X06/primary_doc.xml
 - https://www.sec.gov/Archives/edgar/data/2026478/000121390025038485/xslSCHEDULE_13G_X01/primary_doc.xml
 
-## Reuters (7 URLs)
+## Reuters (9 URLs)
 
 - https://www.thomsonreuters.com/en/about-us/trust-principles
 - https://www.thomsonreuters.com/en/press-releases/2026/february/thomson-reuters-reports-fourth-quarter-and-full-year-2025-results
@@ -189,8 +193,10 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.thomsonreuters.com/en/press-releases/2026/november/thomson-reuters-announces-500-million-dollar-share-repurchase-program-and-new-normal-course-issuer-bid
 - https://www.sedarplus.ca/csa-party/records/document.html?id=98c1813c5136138392c0c0f4c1430a7a21725315be67c47bdfbe717c2d7e1c6b
 - https://www.filingexplorer.com/cusips/884903881
+- https://www.thomsonreuters.com/en/about-us/board-of-directors
+- https://www.thomsonreuters.com/en/about-us/executive-team
 
-## The Guardian (11 URLs)
+## The Guardian (15 URLs)
 
 - https://uploads.guim.co.uk/2025/09/05/Modern_Slavery_Statement_2025.pdf
 - https://uploads.guim.co.uk/2025/09/11/The_Scott_Trust_Limited_2024_25.pdf
@@ -203,6 +209,10 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://grantable.co/funders/guardianorg-foundation-morg_0b912de57e274464b6cedcb0239b94cd
 - https://www.influencewatch.org/non-profit/guardian-org-foundation/
 - https://whopaysreporters.com/reports/the-gates-foundation-has-committed-17-4-million-to-the-guardian-in-eight-grants
+- https://www.editorandpublisher.com/stories/jane-martinson-joins-the-scott-trust-board,256916
+- https://find-and-update.company-information.service.gov.uk/company/06706464/officers
+- https://www.inpublishing.co.uk/articles/guardian-media-group-publishes-202526-statutory-accounts-26908
+- https://find-and-update.company-information.service.gov.uk/company/00094531/officers
 
 ## Newsweek (4 URLs)
 
@@ -216,7 +226,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://docs.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2013cv00758/160135/4
 - https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm
 
-## Univision (10 URLs)
+## Univision (11 URLs)
 
 - https://efile.fara.gov/docs/7643-Registration-Statement-20250916-1.pdf
 - https://www.sec.gov/Archives/edgar/data/912892/000110465926052976/tv-20251231x20f.htm
@@ -228,6 +238,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://docs.fcc.gov/public/attachments/DA-21-965A1.txt
 - https://stockanalysis.com/stocks/lbtya/transcripts/353694-bank-of-america-c-suite-tmt-conference/
 - https://tradevae.com/news/earnings/TV/grupo-televisa-q1-2026-earnings-call-margins-surge-fiber-build-vix-momentum-offset-legacy-declines/
+- https://corporate.televisaunivision.com/press/2026/12/10/televisaunivision-appoints-juan-pablo-newman-as-chief-executive-officer-to-lead-the-companys-next-phase-of-growth/
 
 ## The Daily Wire (30 URLs)
 

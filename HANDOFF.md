@@ -31,14 +31,19 @@ structures."
 
 - `files/database/` — the documented database (source of truth):
   - `outlets.json/.csv` (25), `creators.json/.csv` (10),
-    `links.json/.csv` (237 links), `sources.md` (294 grouped source URLs),
+    `links.json/.csv` (248 links), `sources.md` (305 grouped source URLs),
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
-  - Link types: CONTROLS 54, FUNDS 71, HOLDS_SHARES 58, GOVERNS 32,
+  - Link types: CONTROLS 54, FUNDS 71, HOLDS_SHARES 58, GOVERNS 43,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 107 primary-verified / 106 secondary /
+  - Confidence tiers: 113 primary-verified / 111 secondary /
     16 reported-unconfirmed / 8 stale-flagged. Reported-unconfirmed and
     stale links stay badged, never published as verified.
-  - These layout counts are current as of the Dec 15, 2026 Cohen/Chorus
+  - These layout counts are current as of the Dec 15, 2026 missing
+    named-humans pass (237 → 248 links, 107/106/16/8 → 113/111/16/8;
+    GOVERNS 32 → 43 — Guardian Sunde/Bateson/Viner, Reuters
+    Thomson/Hasker/Bascobert, NPR Maher/Lambert, plus AP Veerasingham,
+    BBC Brittin, TelevisaUnivision Newman; hero claim unchanged),
+    following the same day's Cohen/Chorus
     relabel (237 links, 107/106/16/8; CONTROLS 54, GOVERNS 32 — Cohen
     founder/president program leadership, primary-verified on Chorus's
     own site, legal-control caveat retained), following the same day's

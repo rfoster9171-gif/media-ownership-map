@@ -246,3 +246,35 @@ Owner decisions after the independent audit. Not published.
   106 secondary / 16 reported-unconfirmed / 8 stale-flagged.
   Page exports in pages/ refreshed. Nothing published; repo
   stays private.
+
+## 2026-12-15 — Missing named humans researched and added (Guardian, Reuters, NPR + 3 secondary gaps)
+- Added 11 GOVERNS person→entity records for the named-human audit's
+  3 MISSING outlets, surfaced text-only inside existing Power lines /
+  RUNS_BY on both pages (no new visual components):
+  - The Guardian: Ole Jacob Sunde, Scott Trust chair; Anna Bateson,
+    Guardian Media Group chief executive; Katharine Viner,
+    editor-in-chief — all secondary (titles read in syndicated Scott
+    Trust / GMG 2025/26 accounts releases; Companies House officers
+    registers confirm active directorships, not titles).
+  - Reuters: David Thomson, Woodbridge + Thomson Reuters chairman;
+    Steve Hasker, Thomson Reuters president/CEO; Paul Bascobert,
+    Reuters president — primary-verified on Thomson Reuters official
+    board/executive pages (read Dec 15, 2026).
+  - NPR: Katherine Maher, president/CEO; Jo Lambert, board chair —
+    secondary (Nov 2026 board-meeting reporting; NPR release read on
+    syndicator).
+  - Secondary gaps filled from primary/official sources: Daisy
+    Veerasingham, AP president/CEO (AP official page); Matt Brittin,
+    BBC Director-General (UK Parliament oral evidence Nov 30, 2026);
+    Juan Pablo Newman, TelevisaUnivision CEO since Dec 10, 2026
+    (company release) — all primary-verified.
+- Counts: 237 → 248 links; GOVERNS 32 → 43 (CONTROLS 54, FUNDS 71,
+  HOLDS_SHARES 58, LICENSES 16, EMPLOYS 6 unchanged); confidence
+  107/106/16/8 → 113 primary-verified / 111 secondary /
+  16 reported-unconfirmed / 8 stale-flagged. links.csv regenerated
+  identical to links.json; sources.md 294 → 305 grouped URLs.
+  Methodology/badge counts updated on both pages; embedded link data
+  replaced with the 248-record database.
+- Hero claim unchanged (8 of 25 under 3 controlling owners); no
+  individual controlling owner added for Guardian/NPR/AP/BBC.
+  Nothing published; repo stays private.

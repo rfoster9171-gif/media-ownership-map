@@ -737,6 +737,17 @@
     "notes": ""
   },
   {
+    "from_entity": "Juan Pablo Newman",
+    "to_entity": "TelevisaUnivision, Inc.",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Chief Executive Officer (appointed 2026-12-10, effective immediately; previously CFO since 2024)",
+    "as_of_date": "2026-12-10",
+    "source_name": "TelevisaUnivision press release 2026-12-10 (company site, read Dec 15, 2026)",
+    "source_url": "https://corporate.televisaunivision.com/press/2026/12/10/televisaunivision-appoints-juan-pablo-newman-as-chief-executive-officer-to-lead-the-companys-next-phase-of-growth/",
+    "confidence": "primary-verified",
+    "notes": "Succeeded Daniel Alegre. Added Dec 15, 2026 named-human pass (audit secondary gap: current TelevisaUnivision CEO was not in database; Wade Davis record is CEO to Sep 2024, now vice chairman). Executive chairman Alfonso de Angoitia Noriega remains the board-level name surfaced on pages."
+  },
+  {
     "from_entity": "Wade Davis (ForgeLight)",
     "to_entity": "TelevisaUnivision, Inc.",
     "relationship": "GOVERNS",
@@ -1177,6 +1188,17 @@
     "to_entity": "Guardian Media Group plc"
   },
   {
+    "from_entity": "Ole Jacob Sunde",
+    "to_entity": "The Scott Trust Limited",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Chair of the Scott Trust board (since 2021; director since 2015)",
+    "as_of_date": "2026-12-15 (checked)",
+    "source_name": "Scott Trust announcement syndicated by Editor and Publisher (Jane Martinson board appointment; Sunde named chair, board listed); Companies House officers register for The Scott Trust Limited (06706464) confirms Sunde active director",
+    "source_url": "https://www.editorandpublisher.com/stories/jane-martinson-joins-the-scott-trust-board,256916",
+    "confidence": "secondary",
+    "notes": "Added Dec 15, 2026 named-human pass: who runs the trust was unanswered. Chair title read in syndicated Scott Trust announcement, not on the Guardian's own site, hence secondary; Companies House register (https://find-and-update.company-information.service.gov.uk/company/06706464/officers) confirms active directorship but does not state the chair title. No individual controlling owner — trust structure unchanged."
+  },
+  {
     "as_of_date": "2026-03-31",
     "confidence": "secondary",
     "from_entity": "Guardian readers / recurring supporters (aggregate)",
@@ -1188,6 +1210,17 @@
     "to_entity": "The Guardian"
   },
   {
+    "from_entity": "Anna Bateson",
+    "to_entity": "Guardian Media Group plc",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Chief executive of Guardian Media Group (since Sep 2022)",
+    "as_of_date": "2026-09-11",
+    "source_name": "Guardian Media Group 2025/26 statutory accounts release as reported by InPublishing 2026-09-11 (Bateson named GMG chief executive); Companies House officers register for Guardian Media Group plc (00094531) confirms active director since 2022-09-21",
+    "source_url": "https://www.inpublishing.co.uk/articles/guardian-media-group-publishes-202526-statutory-accounts-26908",
+    "confidence": "secondary",
+    "notes": "Added Dec 15, 2026 named-human pass. Title read in syndicated accounts release, hence secondary; Companies House register (https://find-and-update.company-information.service.gov.uk/company/00094531/officers) read Dec 15, 2026 confirms Bateson, Viner and chair Charles Gurassa as active GMG directors but does not state executive titles."
+  },
+  {
     "as_of_date": "2025-03-31",
     "confidence": "secondary",
     "from_entity": "Guardianorg Foundation / theguardian.org",
@@ -1197,6 +1230,17 @@
     "source_url": "https://grantable.co/funders/guardianorg-foundation-morg_0b912de57e274464b6cedcb0239b94cd",
     "stake_or_amount": "$1,940,000 grant in filing year 2025 ($3,055,000 in 2024); total revenue $5,961,068 in 2025",
     "to_entity": "Guardian News and Media LLC"
+  },
+  {
+    "from_entity": "Katharine Viner",
+    "to_entity": "The Guardian",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Editor-in-chief (since Jun 2015)",
+    "as_of_date": "2026-09-11",
+    "source_name": "Guardian Media Group 2025/26 statutory accounts release as reported by InPublishing 2026-09-11 (Viner named Guardian editor-in-chief); Companies House officers register confirms active GMG director since 2015-06-01",
+    "source_url": "https://www.inpublishing.co.uk/articles/guardian-media-group-publishes-202526-statutory-accounts-26908",
+    "confidence": "secondary",
+    "notes": "Added Dec 15, 2026 named-human pass. Also a Scott Trust board member per the syndicated Scott Trust announcement. Secondary for the same syndication reason as the Bateson record."
   },
   {
     "as_of_date": "2023-08",
@@ -1551,6 +1595,17 @@
     "to_entity": "Associated Press"
   },
   {
+    "from_entity": "Daisy Veerasingham",
+    "to_entity": "Associated Press",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "President and Chief Executive Officer",
+    "as_of_date": "2026-12-15 (checked)",
+    "source_name": "AP official leadership page (ap.org/about/our-people, read Dec 15, 2026)",
+    "source_url": "https://www.ap.org/about/our-people",
+    "confidence": "primary-verified",
+    "notes": "Added Dec 15, 2026 named-human pass (audit secondary gap: AP president/CEO was not in database; board chair Gracia C. Martore already recorded)."
+  },
+  {
     "as_of_date": "2025",
     "confidence": "primary-verified",
     "from_entity": "Associated Press customers/members (collectively, 126 countries)",
@@ -1804,6 +1859,17 @@
     "to_entity": "BBC News"
   },
   {
+    "from_entity": "Matt Brittin",
+    "to_entity": "BBC News",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Director-General of the BBC (joined May 2026)",
+    "as_of_date": "2026-11-30",
+    "source_name": "UK Parliament Public Accounts Committee oral evidence 2026-11-30 (Brittin listed and testifying as Director-General, BBC)",
+    "source_url": "https://committees.parliament.uk/oralevidence/18425/html/",
+    "confidence": "primary-verified",
+    "notes": "Added Dec 15, 2026 named-human pass (audit secondary gap: Director-General was not in database; board chair Samir Shah already recorded). Succeeded Tim Davie (resigned Nov 2025)."
+  },
+  {
     "as_of_date": "2026-03-31",
     "confidence": "primary-verified",
     "from_entity": "Foreign, Commonwealth and Development Office (FCDO)",
@@ -1859,6 +1925,17 @@
     "to_entity": "NPR"
   },
   {
+    "from_entity": "Katherine Maher",
+    "to_entity": "NPR",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "President and CEO (since Mar 2024)",
+    "as_of_date": "2026-11-12",
+    "source_name": "NPR board-meeting reporting by Current via Nieman Lab 2026-11-16 (Maher as NPR CEO presenting 2027-2029 strategic plan 2026-11-12); NPR appointment announcement Jan 2024 (term began 2024-03-25)",
+    "source_url": "https://www.niemanlab.org/2026/11/npr-makes-fixing-its-app-a-key-priority-in-its-new-strategic-plan/",
+    "confidence": "secondary",
+    "notes": "Added Dec 15, 2026 named-human pass: no NPR president/CEO was named in database. Current-role confirmation read in secondary reporting of the Nov 2026 board meeting, hence secondary; appointment announcement syndicated at https://www.editorandpublisher.com/stories/npr-names-katherine-maher-president-and-ceo,247823."
+  },
+  {
     "as_of_date": "2025-09-30",
     "confidence": "secondary",
     "from_entity": "NPR member stations (collectively)",
@@ -1868,6 +1945,17 @@
     "source_url": "https://media.npr.org/documents/about/statements/National%20Public%20Radio,%20Inc.%202025%20Audited%20Consolidated%20Financial%20Statements.pdf",
     "stake_or_amount": "station programming fees $100,992,810 FY2025, 27.8% of $363,081,080 total",
     "to_entity": "NPR"
+  },
+  {
+    "from_entity": "Jo Lambert",
+    "to_entity": "NPR",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Chair of the NPR Board of Directors (first elected Nov 2025; reelected Nov 2026)",
+    "as_of_date": "2026-11-11",
+    "source_name": "NPR press release syndicated by Editor and Publisher 2026-11-11 (board reelected Jo Lambert as chair)",
+    "source_url": "https://www.editorandpublisher.com/stories/npr-board-welcomes-newly-elected-directors,264448",
+    "confidence": "secondary",
+    "notes": "Added Dec 15, 2026 named-human pass: no board chair was named in database. Official release text read on syndicator's site, not npr.org, hence secondary. Public director since 2022; COO of Olo per trade reporting."
   },
   {
     "as_of_date": "2025-09-30",
@@ -1980,6 +2068,17 @@
     "to_entity": "Reuters"
   },
   {
+    "from_entity": "David Thomson",
+    "to_entity": "Thomson Reuters Corporation",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Chairman, Thomson Reuters; Chairman, The Woodbridge Company Limited (Thomson family investment company)",
+    "as_of_date": "2026-12-15 (checked)",
+    "source_name": "Thomson Reuters official board of directors page (read Dec 15, 2026)",
+    "source_url": "https://www.thomsonreuters.com/en/about-us/board-of-directors",
+    "confidence": "primary-verified",
+    "notes": "Added Dec 15, 2026 named-human pass: Woodbridge/Thomson family was named only as family/vehicle. David Thomson chairs both the controlling shareholder and Thomson Reuters; brother Peter J. Thomson is also a Woodbridge chairman and Thomson Reuters director per same page. Family control claim unchanged (~70% Woodbridge + affiliates)."
+  },
+  {
     "as_of_date": "2025-12-31",
     "confidence": "primary-verified",
     "from_entity": "LSEG Data & Analytics (London Stock Exchange Group)",
@@ -1991,6 +2090,17 @@
     "to_entity": "Reuters"
   },
   {
+    "from_entity": "Steve Hasker",
+    "to_entity": "Thomson Reuters Corporation",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "President and Chief Executive Officer (since Mar 2020)",
+    "as_of_date": "2026-12-15 (checked)",
+    "source_name": "Thomson Reuters official executive team and board pages (read Dec 15, 2026)",
+    "source_url": "https://www.thomsonreuters.com/en/about-us/executive-team",
+    "confidence": "primary-verified",
+    "notes": "Added Dec 15, 2026 named-human pass. Day-to-day chief executive of the parent; Reuters division president recorded separately."
+  },
+  {
     "as_of_date": "2026-09-30",
     "confidence": "reported-unconfirmed",
     "from_entity": "Invesco Ltd.",
@@ -2000,6 +2110,17 @@
     "source_url": "https://www.filingexplorer.com/cusips/884903881",
     "stake_or_amount": "~10.25M shares, ~2.3% of shares outstanding, Q3 2026 13F",
     "to_entity": "Thomson Reuters Corporation"
+  },
+  {
+    "from_entity": "Paul Bascobert",
+    "to_entity": "Reuters",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "President, Reuters (leads the media business and operations; joined Sep 2022)",
+    "as_of_date": "2026-12-15 (checked)",
+    "source_name": "Thomson Reuters official executive team page (read Dec 15, 2026)",
+    "source_url": "https://www.thomsonreuters.com/en/about-us/executive-team",
+    "confidence": "primary-verified",
+    "notes": "Added Dec 15, 2026 named-human pass. Editor-in-chief Alessandra Galloni (since Apr 2021) named on same official page; not added as a separate link to avoid crowding."
   },
   {
     "as_of_date": "2026-09-30",
