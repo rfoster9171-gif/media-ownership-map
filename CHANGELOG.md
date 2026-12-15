@@ -461,3 +461,8 @@ cutoff; private chains carry more secondary/company-reported badges.
 - PR #3 merged on GitHub (827ca6f); DESIGN-UX-REVIEW.md added locally. Roland approved implementing all proposals.
 - Both pages: hero claim → trust line ("157 of 305 links were checked in a filing. The rest say so.") → three name rows → one money line → search; SEC citation/qualifiers moved to money footnote + How we know; second 8 demoted to sentence; sticky text jump row (Power · Money · Creators · Stations · How we know); drawer trails collapsed behind "N more … links" expand rows, no links dropped; phone rows stack full-width; dense filters behind one Filter control; local tiles lead with controller/name; ratings row 44px target; no red type on navy; dense h1 adds "— and who funds".
 - No data/claim/count change: 305 links, 157/121/16/11. Exports refreshed; mobile overflow 0 both pages; copy-link retained.
+
+## 2026-12-15 — Hero trust line removed
+
+- Roland directed removing "157 of 305 links were checked in a filing. The rest say so." from both pages; methodology ("How we know") already carries the sourcing picture. Confirmed intact on both pages: 305 links, 157 primary-verified / 121 secondary / 16 reported-unconfirmed / 11 stale-flagged, with badge meanings.
+- Hero now claim → three name rows → money line → search on both pages; sticky jump row and copy-link retained. No data/count change (305 links, 157/121/16/11). Exports refreshed; mobile overflow 0 both pages.
