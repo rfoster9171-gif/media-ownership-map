@@ -451,3 +451,7 @@ cutoff; private chains carry more secondary/company-reported badges.
 - Counts: 305 links unchanged; confidence 160/118/16/11 →
   157 primary-verified / 121 secondary / 16 reported-unconfirmed /
   11 stale-flagged, reconciled in database, both pages, README, HANDOFF.
+
+## 2026-12-15 — Grok design/UX assignment
+
+- HANDOFF.md: design/UX review assignment added (hierarchy, scanning, drawers, cohesion, accessibility, trust surface; proposals only). Lobbying/PAC line explored and held by Roland same day. No data change (305 links, 157/121/16/11).

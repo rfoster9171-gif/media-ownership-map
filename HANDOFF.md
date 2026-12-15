@@ -221,3 +221,34 @@ Sinclair tile date split shown, dense-map FCC figures drawer-only,
 Nexstar BlackRock 10.5% dated Mar 31, 2025 13G, three Hearst links
 downgraded to secondary. Current split: 305 links, 157 primary-verified /
 121 secondary / 16 reported-unconfirmed / 11 stale-flagged.
+
+## Design/UX review assignment (Dec 15, 2026)
+
+State at handoff: 305 links, 157 primary-verified / 121 secondary /
+16 reported-unconfirmed / 11 stale-flagged; 25 outlets + 10 creators +
+9 local chains. Data audited twice (PR #1, PR #2 merged). This round is
+design and UX only — no data changes, no claim changes.
+
+Review both pages (pages/who-controls-the-news.html companion,
+pages/dense-research-map.html dense map) as a first-time visitor on a
+phone would meet them:
+1. Hierarchy: does the hero claim (8 of 25, 3 controlling owners) land
+   in seconds? Is the money hook findable? What competes with them?
+2. Scanning: tile grid readability, section order (outlets, creators,
+   local chains, methodology), whether a visitor can compare two
+   outlets quickly.
+3. Drawers: readability at phone width, Power/Money structure, badge
+   legibility, source links, length — where does attention die?
+4. Cohesion: visual elements must stay cohesive and never crowd the
+   field (owner's standing constraint). Flag anything that complicates;
+   proposals should simplify or clarify, not decorate.
+5. Accessibility: contrast, tap targets, text sizes, reduced motion.
+6. Trust surface: methodology section placement and clarity; whether
+   badges read as honesty or clutter to a newcomer.
+
+Deliverable: DESIGN-UX-REVIEW.md on your branch, findings ranked by
+impact with concrete proposals (what changes, where, why). Mockups or
+screenshots welcome. Do not edit the pages themselves — proposals come
+back for the owner to approve; Muse implements approved changes and
+reconciles. Same coordination rules: branch only, PR back, nothing
+public.
