@@ -2,6 +2,8 @@
 
 Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2aâ€“2d), grouped by outlet/creator. Audience-evidence sources (Pew, Reuters Institute, YouGov, Comscore, Nielsen, Edison, Similarweb) are named with metric and period in outlets.json/creators.json and documented in hidden_files/research-1aâ€“1c. A URL's presence here does not upgrade its confidence level â€” see links.json `confidence` per claim.
 
+Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confirmed at an official URL, this list now uses the official URL. The hidden research files still show the earlier address. Bentkey advocacy pages and stackyear.com holder pages were left (no official filing was found that states the same claim). The Apollo/USA TODAY link points at the SEC Schedule 13G/A primary document (accession 0001104659-26-127307), where 13,945,182 shares = 9.4% was read.
+
 ## Fox News (6 URLs)
 
 - https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm
@@ -28,7 +30,7 @@ Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2aâ€
 
 - https://materials.proxyvote.com/Approved/20030N/20260408/NPS_632373/PDF/comcast_corp-proxy2026_0061.pdf
 - https://www.holder.top/en/stock/cmcsa/
-- https://origin.rootz.global/static/filing/0001628280-26-004994.html
+- https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm
 
 ## CNN (10 URLs)
 
@@ -104,7 +106,7 @@ Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2aâ€
 - https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2025cv01674/280953/81/
 - https://www.congress.gov/crs-product/R48545
 - https://kvcr.org/news/npr-top-stories/2026-04-16/npr-113-million-charitable-gifts-connie-ballmer
-- https://unmasked.goodfriends.workers.dev/paula-https-media.npr.org/documents/about/statements/National%20Public%20Radio,%20Inc.%202025%20Audited%20Consolidated%20Financial%20Statements.pdf
+- https://media.npr.org/documents/about/statements/National%20Public%20Radio,%20Inc.%202025%20Audited%20Consolidated%20Financial%20Statements.pdf
 - https://current.org/2003/11/joan-krocs-200m-gift-to-npr-encourages-big-thinking-about-public-radios-future/
 - https://knightfoundation.org/program-areas/journalism/
 
@@ -119,7 +121,7 @@ Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2aâ€
 
 - https://www.businesswire.com/news/home/20260226543774/en/USA-TODAY-Co.-Announces-Fourth-Quarter-Results-2026-Business-Outlook
 - https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm
-- https://app.edgar.tools/filing/1579684/0001104659-26-127307
+- https://www.sec.gov/Archives/edgar/data/1579684/000110465926127307/xslSCHEDULE_13G_X02/primary_doc.xml
 - https://www.secform4.com/13dg-history/1579684.html
 - https://www.tamtam.ai/c/usa-today-co-inc/account-plan
 - https://legalclarity.org/who-owns-usa-today-from-gannett-to-usa-today-co/
@@ -155,7 +157,7 @@ Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2aâ€
 
 ## Newsmax (6 URLs)
 
-- https://app.edgar.tools/filing/2026478/0002026478-26-000026/nmax-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/2026478/000202647826000026/nmax-20251231.htm
 - https://www.sec.gov/Archives/edgar/data/2026478/000121390025018833/ea0232205-1aa1_newsmax.htm
 - https://www.sec.gov/Archives/edgar/data/2026478/000121390025026305/xslSCHEDULE_13D_X01/primary_doc.xml
 - https://d18rn0p25nwr6d.cloudfront.net/CIK-0002026478/58d97ed3-6757-4b3a-b5d3-354e09238ad9.pdf
@@ -174,7 +176,7 @@ Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2aâ€
 
 ## The Guardian (11 URLs)
 
-- https://archive.transitionblackisle.org/uploads.guim.co.uk/2025/09/05/Modern_Slavery_Statement_2025.pdf
+- https://uploads.guim.co.uk/2025/09/05/Modern_Slavery_Statement_2025.pdf
 - https://uploads.guim.co.uk/2025/09/11/The_Scott_Trust_Limited_2024_25.pdf
 - https://en.wikipedia.org/wiki/Scott_Trust_Limited
 - https://EditorAndPublisher.com/stories/guardian-us-welcomes-new-scott-trust-fellows,252019
@@ -196,12 +198,12 @@ Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2aâ€
 ## Telemundo (2 URLs)
 
 - https://docs.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2013cv00758/160135/4
-- https://origin.rootz.global/static/filing/0001628280-26-004994.html
+- https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm
 
 ## Univision (10 URLs)
 
 - https://efile.fara.gov/docs/7643-Registration-Statement-20250916-1.pdf
-- https://app.edgar.tools/filing/912892/0001104659-26-052976/tv-20251231x20f.htm
+- https://www.sec.gov/Archives/edgar/data/912892/000110465926052976/tv-20251231x20f.htm
 - https://www.sec.gov/Archives/edgar/data/912892/000119312526003219/xslSCHEDULE_13D_X01/primary_doc.xml
 - https://digitalmedianet.com/searchlight-capital-partners-and-forgelight-complete-acquisition-of-majority-stake-in-univision/
 - https://investors.televisaunivision.com/About-us/board-of-directors/default.aspx

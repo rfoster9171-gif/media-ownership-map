@@ -361,7 +361,7 @@
         "source": "Nielsen Audio Nationwide via National Public Media (sponsor arm, self-reported)"
       }
     ],
-    "notes": "FY2025 audited consolidated total revenues/gains/support $363,081,080 (includes $34.8M releases from donor restrictions — not new money): station programming fees $100,992,810 (27.8%), corporate sponsorship $95,691,773 (26.4%), contributions cash $99,169,724 total, PRSS contract $4,576,362 (1.3%). Audited statements retrieved via proxy of media.npr.org PDF — re-pull from NPR before publication. Direct federal was ~1% pre-cut; CPB stream ended (P.L. 119-28 rescission, CPB dissolved Jan 2026, EO 14290 held unconstitutional 31 Mar 2026 without restoring money). No audited donor/sponsor dollar list located; Schedule B names redacted; most individual giving sits at station level. Funding is not proof of editorial influence."
+    "notes": "FY2025 audited consolidated total revenues/gains/support $363,081,080 (includes $34.8M releases from donor restrictions — not new money): station programming fees $100,992,810 (27.8%), corporate sponsorship $95,691,773 (26.4%), contributions cash $99,169,724 total, PRSS contract $4,576,362 (1.3%). Audited statements are the publisher PDF on media.npr.org; the PDF text was not re-extracted in this pass. Direct federal was ~1% pre-cut; CPB stream ended (P.L. 119-28 rescission, CPB dissolved Jan 2026, EO 14290 held unconstitutional 31 Mar 2026 without restoring money). No audited donor/sponsor dollar list located; Schedule B names redacted; most individual giving sits at station level. Funding is not proof of editorial influence."
   },
   {
     "id": "new-york-times",
@@ -660,7 +660,7 @@
     "type": "newspaper / digital news (Guardian US operation)",
     "foreign_origin": true,
     "ultimate_parent": "Guardian Media Group plc, owned by The Scott Trust Limited",
-    "controller": "The Scott Trust Limited — purpose-locked, no individual controller",
+    "controller": "The Scott Trust Limited — purpose-locked, no individual controlling owner",
     "control_mechanism": "Scott Trust is sole shareholder (100%) of Guardian Media Group plc; constitution purpose is to secure financial and editorial independence in perpetuity; dividend ban; Trust appoints editor-in-chief and GMG board chair but does not manage GMG",
     "audience_evidence": [
       {
@@ -747,7 +747,7 @@
     "type": "broadcast network",
     "foreign_origin": false,
     "ultimate_parent": "TelevisaUnivision, Inc.",
-    "controller": "none — no single controller",
+    "controller": "none — no single controlling owner",
     "control_mechanism": "Shared governance; largest holder Grupo Televisa 44.3% as-converted (31 Mar 2026), explicitly non-controlling, 5-of-11 director designation right (3 currently designated)",
     "audience_evidence": [
       {

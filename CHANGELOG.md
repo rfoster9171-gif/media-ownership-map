@@ -42,3 +42,16 @@ Counts must reconcile: outlets + creators + links + confidence split stated per 
 
 - Text snapshot (76 files) pushed to private repo https://github.com/rfoster9171-gif/media-ownership-map for Grok Build review. 35 binary influence-series/chart images stay local (connector is text-only).
 - No data changed: 242 links, confidence 101/106/17/18.
+
+## 2026-12-14 — Audit fixes (branch audit-fixes, not merged)
+
+Owner decisions after the independent audit. Not published.
+
+- Merged two primary-verified CONTROLS links, Lachlan Murdoch → LGC Holdco, LLC, into one record on the Fox FWP (https://www.sec.gov/Archives/edgar/data/1754301/000119312525198381/d931996dfwp.htm). The News Corp Sep 8, 2025 announcement and the 44% cap-agreement PDF stay in the notes.
+- Counts now: 25 outlets, 10 creators, 241 links (CONTROLS 56, FUNDS 74, HOLDS_SHARES 58, GOVERNS 31, LICENSES 16, EMPLOYS 6). Confidence: 101 primary-verified / 105 secondary / 17 reported-unconfirmed / 18 stale-flagged. Grouped source URLs still 270 (254 unique).
+- Apollo/USA TODAY Schedule 13G/A: replaced the edgar.tools index with the SEC primary document (accession 0001104659-26-127307, https://www.sec.gov/Archives/edgar/data/1579684/000110465926127307/xslSCHEDULE_13G_X02/primary_doc.xml). 13,945,182 shares = 9.4% and Apollo Credit Strategies Master Fund Ltd. 11,084,969 = 7.5% were read in that filing. That one link moved secondary → primary-verified. The joint-filing exhibit at the old index does not state the share count, so it was not used.
+- Other URL swaps, same document, confidence not raised: Comcast 2025 10-K to SEC EDGAR (still secondary; the filing does not say NBCUniversal is wholly owned); Newsmax FY2025 10-K and Grupo Televisa FY2025 20-F to SEC EDGAR (bodies not re-read); Guardian Modern Slavery Statement to uploads.guim.co.uk; NPR FY2025 audited PDF to media.npr.org (PDF text not re-extracted). Bentkey advocacy URLs and stackyear.com holder pages were left.
+- Database wording aligned to "controlling owner" on the Guardian and Univision controller fields and on four link notes (Apollo lender, Guardian readers, Perry Sook, CPB). Pages already said this.
+- Companion page: dropped the claim that 9 outlets have one single-outlet controlling owner. No new count was substituted. Chart captions that would republish that claim were changed. Plurality copy, hero caveats, Gulf page notes, and the ~$25.5B tildes were not changed. The $12.00 per-share price was not added as a citation.
+- Deleted Ground News data files. They are not a ratings source. Historical mentions that Ground News was removed stay.
+

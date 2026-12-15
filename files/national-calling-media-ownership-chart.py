@@ -70,7 +70,8 @@ band_a_multi = [o for o in band_a if o["name"] in grouped[:multi_n]]
 assert (multi_n, len(SINGLE), 25 - multi_n - len(SINGLE)) == (8, 9, 8)
 assert len(band_a) == 5 and len(band_a_multi) == 4, (len(band_a), len(band_a_multi))
 print(f"Verified: 25 outlets = {multi_n} under 3 multi-outlet controllers "
-      f"+ {len(SINGLE)} single-outlet + {25-multi_n-len(SINGLE)} no-controller; "
+      f"+ {len(SINGLE)} outside that group (not a sole-owner count) "
+      f"+ {25-multi_n-len(SINGLE)} with no single controlling owner; "
       f"Band A {len(band_a_multi)} of {len(band_a)} under multi-outlet controllers; "
       f"bands " + ", ".join(f"{b}{sum(1 for o in OUTLETS if o['band']==b)}" for b in "ABCD"))
 
@@ -140,8 +141,8 @@ for name, vehicle, names, note in MULTI:
     y += h + 12
 assert y - 12 <= 796, y
 
-# Middle: single-outlet controllers (outlet first, controller beneath)
-col_header(1, "SINGLE-OUTLET CONTROLLERS", "9 controllers  •  9 outlets")
+# Middle column: outlets outside the big three. Not a claim that each has one sole owner.
+col_header(1, "OUTSIDE THE BIG THREE", "9 outlets, not nine sole owners")
 y = 230
 for label, desc, outlet in SINGLE:
     card(COLS[1][0], y, COLS[1][1], y + 52, GOLD)
@@ -171,8 +172,8 @@ for title, rows in NO_CONTROLLER:
     y += h + 12
 # Right column takeaway
 card(COLS[2][0], y, COLS[2][1], y + 58, GOLD)
-text(COLS[2][0] + 24, y + 10, "The other 17 outlets answer to 9 single", font(sans, 18), MUTED)
-text(COLS[2][0] + 24, y + 36, "controllers — or to no one at all.", font(sans_b, 19), NAVY)
+text(COLS[2][0] + 24, y + 10, "The other 17 sit outside the big three.", font(sans, 18), MUTED)
+text(COLS[2][0] + 24, y + 36, "Not a count of nine sole owners.", font(sans_b, 19), NAVY)
 assert y + 58 <= 796, y
 
 # Footer method line

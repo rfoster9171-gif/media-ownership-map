@@ -31,13 +31,20 @@ structures."
 
 - `files/database/` — the documented database (source of truth):
   - `outlets.json/.csv` (25), `creators.json/.csv` (10),
-    `links.json/.csv` (242 links), `sources.md` (270 grouped source URLs),
+    `links.json/.csv` (241 links), `sources.md` (270 grouped source URLs),
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
-  - Link types: CONTROLS 57, FUNDS 74, HOLDS_SHARES 58, GOVERNS 31,
+  - Link types: CONTROLS 56, FUNDS 74, HOLDS_SHARES 58, GOVERNS 31,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 101 primary-verified / 106 secondary /
+  - Confidence tiers: 101 primary-verified / 105 secondary /
     17 reported-unconfirmed / 18 stale-flagged. Reported-unconfirmed and
     stale links stay badged, never published as verified.
+  - These layout counts are current as of the audit-fixes branch
+    (Dec 14, 2026). One duplicate Lachlan Murdoch → LGC Holdco CONTROLS
+    link was merged, and the Apollo/USA TODAY Schedule 13G/A was re-read
+    in the SEC primary document and moved from secondary to
+    primary-verified. The assignment list below still states the counts
+    as handed off (242 links, CONTROLS 57, 101/106/17/18). Do not rewrite
+    that assignment as if the audit started from 241.
 - `files/influence-series/` — 5-image series (solid=controls, dashed=funds,
   dotted=licenses). Some photo/logo licenses unknown — see
   `credits-and-sources.md` before any commercial use.
@@ -50,6 +57,9 @@ structures."
   against the database. Database changes must be reflected on both
   pages, and vice versa — page edits land through the owner/Muse, not
   by hand-editing the exports.
+  Exception the owner accepted Dec 14, 2026: Gulf HOLDS_SHARES notes,
+  as-of dates, and source names on both pages stay shorter than the
+  database. Do not copy the longer database notes onto the pages.
 - Limitation: this GitHub copy carries text files only. Binary assets
   (influence-series images and other .png/.jpg files) are not in the
   GitHub repo — the push route used cannot carry binaries. They remain
@@ -84,6 +94,16 @@ was removed entirely Dec 14, 2026 — do not reintroduce.
   touching the big three.
 - Board/observer rights for PIF/L'Imad/QIA unverified.
 - Owner wants more sources and element tweaks before going public.
+
+## Owner decisions on the Dec 14 audit
+
+Do not undo these without the owner:
+
+- Plurality copy stays. "Labeled as one" on the companion and "plurality, not majority" in the database can both be true: Murdoch is counted as one controlling owner, and the News Corp bloc is still described as a plurality. No extra hero-card caveats.
+- The published claim that 9 outlets have one single-outlet controlling owner is dropped. Do not put that count back. Newsweek is 50/50, Daily Wire percentages are undisclosed, and the Scott Trust has no individual controlling owner.
+- Gulf page notes stay shorter than the database, as noted above.
+- Do not add a $12.00-per-share citation on the three Gulf HOLDS_SHARES links unless the owner asks. $12.00 is the per-share syndication price behind the ~$25.5B hook (share count × $12), not a $12 transaction. Do not change the dollar figures or the tildes (~$25.5B, ~$10.0B).
+- Ground News data files are deleted. Do not reintroduce Ground News as a rating. Historical notes that it was removed stay.
 
 ## Assignment for Grok Build (owner-approved Dec 14, 2026)
 

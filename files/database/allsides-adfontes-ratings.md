@@ -56,7 +56,9 @@ Creator notes: Ad Fontes direct scores for 7/10 (Rogan, MeidasTouch Podcast, Tuc
 - **Telemundo/Univision**: weakest records. AllSides Lean Left secondary-only, no meter. Ad Fontes: no Telemundo score/profile found; Univision only May 2025 green-box chart listing (minimally biased/reliable), no numeric score.
 - **Ad Fontes paywall**: individual profile scores are free and direct; full interactive chart/app data is paid, and most rated sources have no individual page (hence creator chart-only cases). No scores borrowed from secondary summaries.
 
-## Vs Ground News composite (ground-news-ratings.json)
+## Vs the removed Ground News composite
+
+Ground News rating files were deleted and are not a ratings source. The bullets below are a historical diff against that composite, kept so the switch to AllSides and Ad Fontes stays explainable. Do not reintroduce Ground News as a live rating.
 
 - **CBS News**: Ground News Center → AllSides Lean Left (-1.69). Composite masked AllSides' retained Lean Left after Dec 2025/Jan 2026 reviews.
 - **New York Post**: Ground News Lean Right → AllSides Right (+3.13, moved June 2026). Composite lagged the move.
