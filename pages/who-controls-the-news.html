@@ -37,7 +37,7 @@
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --navy:#071633; --navy2:#0d2450; --red:#e0525a; --gold:#e0b84a; --gold-soft:#4a3d16;
+    --navy:#071633; --navy2:#0d2450; --red:#e0525a; --gold:#e0b84a; --gold-soft:#f3e3b3;
     --bg:#0b1220; --surface:#101a2e; --card:#131f36; --ink:#eef2f9; --muted:#a9b7cc;
     --line:#263650; --line-strong:#3d5578; --chip:#1a2a47;
     --ok:#5fd598; --ok-bg:#123324; --sec:#9dbdea; --sec-bg:#1a2c4d;
@@ -374,6 +374,57 @@ body.hide-ratings .ratings-box .ratings{display:flex}
 .hk-brand .rule{display:inline-block;width:30px;height:4px;background:var(--red);vertical-align:middle;margin-right:11px}
 .hk-byline .hk-date{color:var(--muted);font-size:15px}
 
+/* ---------- design/UX review: sequence, jump row, collapsed trails ---------- */
+.hero-grid{grid-template-areas:"main panel" "after after";gap:24px 56px}
+.hero-main{grid-area:main;min-width:0}
+.hero-grid>.hero-panel{grid-area:panel;align-self:start}
+.hero-after{grid-area:after;min-width:0}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"main" "panel" "after";gap:22px}
+}
+.hero .trust-line{margin:10px 0 0;font-size:15.5px;line-height:1.45}
+.hero .trust-line a{display:inline-block;padding:7px 0;color:var(--gold-soft);font-weight:700;text-decoration:underline;text-decoration-color:rgba(243,227,179,.65);text-decoration-thickness:2px;text-underline-offset:3px}
+.hero .trust-line a:hover{text-decoration-color:var(--gold)}
+.hero-after .answer-money{margin-top:0}
+.hero-after .searchbox{margin-top:22px}
+#results{z-index:55}
+.hero .kicker,.money .kicker{color:var(--gold-soft)}
+.ratings-toggle{min-height:44px;cursor:pointer}
+
+.jump-row{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.jump-row .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 6px}
+.jump-row a{display:inline-flex;align-items:center;min-height:44px;padding:8px 6px;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:15px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.jump-row a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:3px}
+.jump-row .sep{color:var(--muted);flex:none}
+@media (max-width:480px){
+  .jump-row .wrap{gap:0;padding-left:10px;padding-right:10px}
+  .jump-row a{font-size:13px;letter-spacing:-.01em;padding:8px 2px}
+}
+@media (max-width:340px){
+  #power,#money,#creators,#local-chains,#how-we-know{scroll-margin-top:104px}
+}
+#power,#money,#creators,#local-chains,#how-we-know{scroll-margin-top:56px}
+
+.stats{grid-template-columns:1fr}
+.stat{padding:28px 18px 26px}
+.stat-more{margin:10px 0 0;color:var(--muted);font-size:16px;line-height:1.4}
+
+@media (max-width:480px){
+  .pair{grid-template-columns:1fr;gap:2px}
+  .pair .who,.pair .outlet-tile{width:100%}
+  .pair-arrow{min-height:30px}
+  .pair-arrow svg{transform:rotate(90deg)}
+}
+
+.creator-note{display:block}
+.local-lead{color:var(--ink);font-weight:700;font-size:14.5px}
+
+.trail-more[hidden]{display:none}
+.trail-expand{display:flex;width:100%;min-height:44px;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;margin-bottom:10px;background:var(--surface);border:1.5px dashed var(--line-strong);border-radius:13px;color:var(--sec);font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:15px}
+.trail-expand:hover{border-color:var(--gold)}
+.trail-expand .chev{margin-left:0;color:var(--muted);transition:transform .15s}
+.trail-expand[aria-expanded="true"] .chev{transform:rotate(90deg)}
+
 </style>
 </head>
 <body class="hide-ratings">
@@ -382,12 +433,21 @@ body.hide-ratings .ratings-box .ratings{display:flex}
   <div class="wrap">
     <div class="byline"><span class="brand"><span class="rule" aria-hidden="true"></span>National Calling</span><span class="date">December 2026</span></div>
     <div class="hero-grid">
-    <div>
+    <div class="hero-main">
     <p class="framing">Tracing the money and power behind the media in America</p>
     <h1>Who controls &mdash; and who funds &mdash; America&rsquo;s biggest political outlets?</h1>
     <p class="answer"><b>8 of the top 25</b> answer to just <span class="u">3 controlling owners</span>.</p>
-    <p class="answer-money"><span class="arr" aria-hidden="true">&#8674;</span> And <b>~$25.5B</b> from three Gulf sovereign funds &mdash; Saudi PIF, Abu Dhabi&rsquo;s L&rsquo;IMAD, Qatar&rsquo;s QIA &mdash; sits in <b>non-voting</b> Class B shares of Skydance, parent of CNN + CBS, calculated from verified share counts at the $12.00 price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC. Big money, zero votes.</p>
-    <p class="qualifier">December 2026 snapshot of the top 25 U.S. political outlets by audience. Audience bands A&ndash;D combine different measures &mdash; no single ranking measures December 2026 directly. &ldquo;Controls&rdquo; means voting control; a plurality (the largest bloc, under 50%) is labeled as one. Funding is not control.</p>
+    <p class="trust-line"><a href="#how-we-know">157 of 305 links were checked in a filing. The rest say so.</a></p>
+    </div>
+    <aside class="hero-panel" aria-label="Power: the three controlling owners">
+      <h2>Power &mdash; the 3 controlling owners</h2>
+      <button type="button" class="hero-ctrl" data-open="controller:murdoch"><span class="hc-num">3</span><span><span class="hc-name">Lachlan Murdoch</span><div class="hc-out">Fox News &middot; Wall Street Journal &middot; New York Post</div></span></button>
+      <button type="button" class="hero-ctrl" data-open="controller:roberts"><span class="hc-num">3</span><span><span class="hc-name">Brian L. Roberts</span><div class="hc-out">NBC News &middot; MS NOW &middot; Telemundo</div></span></button>
+      <button type="button" class="hero-ctrl" data-open="controller:ellison"><span class="hc-num">2</span><span><span class="hc-name">The Ellison family</span><div class="hc-out">CNN &middot; CBS News</div></span></button>
+      <p class="hp-foot">Tap a name for the full sourced record. The other 17 outlets are below.</p>
+    </aside>
+    <div class="hero-after">
+    <p class="answer-money"><span class="arr" aria-hidden="true">&#8674;</span> <b>~$25.5B</b>, non-voting, behind CNN and CBS.</p>
     <div class="searchbox">
       <label for="q">Ask about any outlet, owner, or funder</label>
       <div class="searchrow">
@@ -397,38 +457,25 @@ body.hide-ratings .ratings-box .ratings{display:flex}
       <div id="results" role="listbox" aria-label="Search results"></div>
     </div>
     </div>
-    <div class="hero-panels">
-    <aside class="hero-panel" aria-label="Power: the three controlling owners">
-      <h2>Power &mdash; the 3 controlling owners</h2>
-      <button type="button" class="hero-ctrl" data-open="controller:murdoch"><span class="hc-num">3</span><span><span class="hc-name">Lachlan Murdoch</span><div class="hc-out">Fox News &middot; Wall Street Journal &middot; New York Post</div></span></button>
-      <button type="button" class="hero-ctrl" data-open="controller:roberts"><span class="hc-num">3</span><span><span class="hc-name">Brian L. Roberts</span><div class="hc-out">NBC News &middot; MS NOW &middot; Telemundo</div></span></button>
-      <button type="button" class="hero-ctrl" data-open="controller:ellison"><span class="hc-num">2</span><span><span class="hc-name">The Ellison family</span><div class="hc-out">CNN &middot; CBS News</div></span></button>
-      <p class="hp-foot">Tap a name for the full sourced record. The other 17 outlets are below.</p>
-    </aside>
-    <aside class="hero-panel money-panel" aria-label="Money: three money trails">
-      <h2>Money &mdash; follow three trails</h2>
-      <button type="button" class="hp-trail" data-open="outlet:cnn"><span class="hp-amt">~$25.5B</span><span><span class="hc-name">Gulf sovereign funds &#8674; Skydance</span><div class="hc-out">Saudi PIF ~$10.0B &middot; Abu Dhabi L&rsquo;IMAD ~$8.5B &middot; Qatar QIA ~$7.0B &mdash; non-voting, CNN + CBS parent</div></span></button>
-      <button type="button" class="hp-trail" data-open="outlet:bbc-news"><span class="hp-amt">&pound;3.9B</span><span><span class="hc-name">UK license-fee payers &#8674; BBC</span><div class="hc-out">65.1% of BBC Group income in 2025/26; UK government sets the fee and appoints 5 of 14 board seats</div></span></button>
-      <button type="button" class="hp-trail" data-open="outlet:pbs"><span class="hp-amt">$87M</span><span><span class="hc-name">Bridge Fund foundations &#8674; public media</span><div class="hc-out">Raised by Oct 2026 after federal CPB funding ended &mdash; under 8% of the $1.1B rescinded</div></span></button>
-      <p class="hp-foot">Dashed = funds. Every trail below names the actor, the amount, and the outlet &mdash; funding alone is not proof of editorial influence.</p>
-    </aside>
-    </div>
     </div>
     <div class="legend" aria-label="How to read the arrows">
       <span class="li"><span class="arrow-solid"></span> controls</span>
       <span class="li"><span class="arrow-dashed"></span> funds</span>
       <span class="li"><span class="arrow-dotted"></span> licenses</span>
-      <span class="pillar-links"><a href="#power">Power &darr;</a><a class="money-link" href="#money">Follow the money &darr;</a></span>
       <label class="ratings-toggle"><input type="checkbox" id="ratingsToggle"><span>Show bias &amp; reliability ratings</span></label>
     </div>
   </div>
 </header>
 
+<nav class="jump-row" aria-label="Jump to a section">
+  <div class="wrap">
+    <a href="#power">Power</a><span class="sep" aria-hidden="true">&middot;</span><a href="#money">Money</a><span class="sep" aria-hidden="true">&middot;</span><a href="#creators">Creators</a><span class="sep" aria-hidden="true">&middot;</span><a href="#local-chains">Stations</a><span class="sep" aria-hidden="true">&middot;</span><a href="#how-we-know">How we know</a>
+  </div>
+</nav>
+
 <div class="wrap">
   <div class="stats" aria-label="The top 25 at a glance">
-    <div class="stat"><div class="n">25</div><div class="t">biggest political outlets, ranked in audience bands <span class="nowrap">A&ndash;D</span></div></div>
-    <div class="stat"><div class="n red">8</div><div class="t">controlled by just <b>3 people / families</b></div></div>
-    <div class="stat"><div class="n">8</div><div class="t">have no single controlling owner at all</div></div>
+    <div class="stat"><div class="n red">8</div><div class="t">of the top 25 controlled by just <b>3 people / families</b></div><p class="stat-more">8 more have no single controlling owner.</p></div>
   </div>
 
   <div id="power" class="pillar-head">
@@ -477,7 +524,7 @@ body.hide-ratings .ratings-box .ratings{display:flex}
       <p>Dashed = funds. Follow each trail from a named actor &mdash; a sovereign fund, a foundation, a lender, a founding backer, a platform &mdash; to the amount and the outlet it reaches. Money is not the same as control: several of the biggest checks below buy no votes at all. Only material, disclosed funding is shown ($1M+, 5% of revenue, a founding backer, or a governance link).</p>
     </div>
     <div id="moneyGrid"></div>
-    <p class="fine">Funding alone is not proof of editorial influence. Every card above links to the full record of each outlet or creator it names, where each funding link carries its amount, date, source, and confidence &mdash; including the ones flagged <b>reported-unconfirmed</b> or <b>stale</b>, which are never shown as verified.</p>
+    <p class="fine">The ~$25.5B Gulf sovereign total is calculated from verified share counts at the $12.00 price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC. Funding alone is not proof of editorial influence. Every card above links to the full record of each outlet or creator it names, where each funding link carries its amount, date, source, and confidence &mdash; including the ones flagged <b>reported-unconfirmed</b> or <b>stale</b>, which are never shown as verified.</p>
   </div>
 </section>
 
@@ -529,6 +576,7 @@ body.hide-ratings .ratings-box .ratings{display:flex}
           <span class="hk-band bc">C<small>4 outlets</small></span>
           <span class="hk-band bd">D<small>10 outlets</small></span>
         </div>
+        <p>Audience bands A&ndash;D combine different measures &mdash; no single ranking measures December 2026 directly. &ldquo;Controls&rdquo; means voting control; a plurality (the largest bloc, under 50%) is labeled as one. Funding is not control.</p>
         <p>A separate <b>10-creator appendix</b> is measured separately, on its own terms.</p>
         <p>A separate <b>9-chain local appendix</b> (Tier 1 and Tier 2) is ranked by households reached, not part of the top-25 audience bands; Alden/MediaNews sits last on a newspaper metric. Smaller groups such as Morgan Murphy and Lilly are excluded by a scale cutoff.</p>
         <p>A funder counts as material only where it is <b>disclosed and material</b>:</p>
@@ -896,47 +944,47 @@ $("creatorsOutside").innerHTML=outside.map(creatorTile).join("");
 /* Local chains: tiles + drawer reuse the creator-tile / answer-box pattern.
    Power/Money lines are curated from the database; sourced links below each drawer. */
 var CHAINS={
- "nexstar":{mono:"NX",scale:"265 stations, 132 markets, ~80% of TV households",
+ "nexstar":{lead:"Perry A. Sook, founder, chairman and CEO \u2014 no single controlling owner",mono:"NX",scale:"265 stations, 132 markets, ~80% of TV households",
   who:"No single controlling owner",
   power:"Run by Perry A. Sook, founder, chairman and CEO. Widely held \u2014 Largest holder: BlackRock, 10.5% (Mar 31, 2025 13G). Owns TEGNA (64 stations) since Mar 2026, held separate under court injunction; trial Jul 2027. Also controls The Hill (in the top 25 above), NewsNation and 82% of The CW.",
   money:"265 stations in 132 markets, reaching ~80% of TV households (54.5% under the FCC discount). Debt $11.4B, 4.04x leverage; Bank of America is administrative agent and a lead lender on the TEGNA deal financing.",
   entities:["Nexstar Media Group, Inc."]},
- "sinclair":{mono:"SI",scale:"178 stations, 79 markets (Nov 4, 2026), ~38% of TV households (Dec 31, 2025)",
+ "sinclair":{lead:"Controlled by the Smith brothers",mono:"SI",scale:"178 stations, 79 markets (Nov 4, 2026), ~38% of TV households (Dec 31, 2025)",
   who:"the Smith brothers",
   power:"Controlled by the Smith brothers \u2014 79.8% of voting power through 10-vote Class B shares. Run by David D. Smith, executive chairman, and Christopher S. Ripley, CEO.",
   money:"178 stations in 79 markets (Nov 4, 2026), reaching ~38% of TV households (Dec 31, 2025, when it was 179 stations in 81 markets; ~23% under the FCC discount, Dec 31, 2025). Debt $4.0B, 5.1x leverage. Holds 9.9% of Scripps' limited-voting Class A (share count Sep 2025, filed Jan 2026, stale-flagged; its $7.00/share bid was rejected Dec 2025).",
   entities:["Sinclair, Inc."]},
- "gray-media":{mono:"GR",scale:"117 markets, ~37% of TV households",
+ "gray-media":{lead:"Controlled by the Howell-Robinson family",mono:"GR",scale:"117 markets, ~37% of TV households",
   who:"the Howell-Robinson family",
   power:"The Howell-Robinson family holds in excess of 48.5% combined voting power through 10-vote Class A shares. Run by Hilton H. Howell Jr., executive chairman and CEO, and Pat LaPlatney, president and co-CEO.",
   money:"117 markets, reaching ~37% of TV households (~25% under the FCC discount, the FY2025 figure at 114 markets). Debt principal $5.8B, 5.7x net leverage; the $600M Series A preferred holder is not named in current filings. Bought Allen Media stations in 10 markets for $171M in 2026.",
   entities:["Gray Media, Inc."]},
- "ew-scripps":{mono:"EW",scale:"~60 stations, 40 markets, ~25% of TV households (Local Media)",
+ "ew-scripps":{lead:"Controlled by Scripps Family Agreement signatories",mono:"EW",scale:"~60 stations, 40 markets, ~25% of TV households (Local Media)",
   who:"the Scripps family (Family Agreement signatories)",
   power:"Scripps Family Agreement signatories hold 93.3% of the Common Voting class, electing 9 of 12 directors (14.8% of limited-voting Class A). Run by Adam P. Symson, president/CEO, with Kim Williams as independent board chair. Sinclair holds 9.9% of Class A \u2014 stale-flagged, Jan 2026 filing.",
   money:"~60 local stations in 40 markets; Local Media: ~25% of TV households (basis unlabeled in the 10-K; whole-company figure ~38% under the FCC discount including ION \u2014 not a matched pair). Debt $2.5B plus a $150M paydown in Nov 2026; Berkshire/Columbia $600M preferred compounding at 9%, with $166M unpaid dividends.",
   entities:["The E.W. Scripps Company"]},
- "hearst":{mono:"HE",scale:"35 stations, 27 markets, 19.3% of TV households",
+ "hearst":{lead:"Controlled by the Hearst Family Trust",mono:"HE",scale:"35 stations, 27 markets, 19.3% of TV households",
   who:"the Hearst Family Trust",
   power:"The Hearst Family Trust is sole common shareholder; its 13 trustees elect the 26-member board. Run by William R. Hearst III, chairman, Steven R. Swartz, president/CEO, and Michael J. Hayes, Hearst Television president.",
   money:"35 stations in 27 markets, 19.3% of TV households (13.6% under the FCC discount, BIA Aug 2025), plus 30 daily + 50 weekly newspapers, company-reported. No net debt; 2025 revenue $13.5B. Business Media including Fitch is 60% of profit \u2014 Fitch alone the biggest source, its share undisclosed; ESPN 18%; A+E wholly owned since Sep 2026.",
   entities:["Hearst"]},
- "cox-media-group":{mono:"CX",scale:"17 TV brands, 9 markets, 10.8% of TV households",
+ "cox-media-group":{lead:"Majority-owned by Apollo-managed funds",mono:"CX",scale:"17 TV brands, 9 markets, 10.8% of TV households",
   who:"Apollo-managed funds (majority owner)",
   power:"Majority-owned by private-equity funds managed by Apollo affiliates since Dec 2019; the exact current percentage is not primary-verified \u2014 the widely reported 71/29 split is unverified against the FCC's 2019 structure (AP IX Titan 77%, Cox and Northwest principals splitting 23%), with Cox Enterprises a minority holder. Run by Tom Cox, president/CEO from Dec 9, 2026; Steve Pruett is executive chairman.",
   money:"17 TV brands in 9 markets plus 45 radio stations, 10.8% of TV households (5.4% under the FCC discount, BIA). 2024 debt exchanges: the $2.1B term loan due 2026 was swapped to $1.8B due 2029 after a $233M paydown \u2014 S&P rated it Selective Default \u2014 and $574M of 8.875% notes were exchanged into second-priority secured notes due 2029. The same Apollo complex holds 9.4% of USA TODAY Co. and is its senior lender.",
   entities:["Cox Media Group"]},
- "graham-media":{mono:"GM",scale:"7 stations, 6 markets, 7.2% of TV households",
+ "graham-media":{lead:"Controlled by Katharine Graham descendants and trusts",mono:"GM",scale:"7 stations, 6 markets, 7.2% of TV households",
   who:"Katharine Graham descendants and trusts (via Graham Holdings)",
   power:"Descendants of Katharine Graham and trusts for their benefit hold a majority of Graham Holdings Class A, which elects 7 of 10 directors \u2014 70% of the board, not 70% of total voting power (Class A is 22.1% of total shares, calculated). Graham Media is run by Catherine Badalamente, president/CEO; Timothy O'Shaughnessy is Graham Holdings president/CEO and Anne Mulcahy its independent chair.",
   money:"7 stations in 6 markets, 7.2% of TV households (4.0% under the FCC discount, BIA; the company says just under 7%). TV segment revenue $425M in FY2025. Borrowings $853M against cash $154M \u2014 net cash only counting $1.2B of cash, marketable securities and other investments ($393M over borrowings, calculated).",
   entities:["Graham Holdings Company","Graham Media Group, Inc."]},
- "allen-media-group":{mono:"AM",scale:"13 stations, 11 markets, 2.7% of TV households",
+ "allen-media-group":{lead:"Controlled by Byron Allen",mono:"AM",scale:"13 stations, 11 markets, 2.7% of TV households",
   who:"Byron Allen",
   power:"Founded and controlled by Byron Allen, founder, chairman and CEO; his exact current percentage is secondary \u2014 \u201c100% owned\u201d is a 2018\u201319 company statement, not a current primary filing. Owns The Weather Channel. Allen Family Digital, the family office (not Allen Media Group), controls ~51% of BuzzFeed.",
   money:"13 stations in 11 markets after the Gray sale, 2.7% of TV households (1.8% under the FCC discount, BIA). Sold stations in 10 markets to Gray for $171M, closed Mar/May 2026. S&P in Feb 2026, before those closings, put debt at ~$928M maturing Feb 2027; how the Gray proceeds were applied to debt is not documented.",
   entities:["Allen Media Group","Allen Media LLC","Allen Family Digital, LLC","Allen Media Group stations (10 markets)"]},
- "alden-medianews-group":{mono:"AG",scale:"77 daily + 150+ weekly newspapers (company-claimed; counts conflict)",
+ "alden-medianews-group":{lead:"Controlled by Alden Global Capital funds",mono:"AG",scale:"77 daily + 150+ weekly newspapers (company-claimed; counts conflict)",
   who:"Alden Global Capital funds",
   power:"Alden Global Capital funds hold a majority voting interest in MNG Enterprises; the exact percentage is undisclosed. Heath Freeman is Alden's president/control person; R. Joseph Fuchs chairs MediaNews Group and Guy Gilmore is its COO.",
   money:"Newspaper scale beside broadcast reach \u2014 not comparable to TV-household percentages, so it is listed last. Title counts conflict (77 daily + 150+ weekly newspapers, company-claimed, vs. Medill's 170 total in 2024). Tribune Publishing was taken private in 2021 with $278M of acquisition debt: a $218M Cerberus first lien that matured May 2026 (refinancing unverified) plus a $60M loan from MediaNews to itself at 13%; current debt is undisclosed.",
@@ -949,6 +997,7 @@ $("localChains").innerHTML=(DATA.local_chains||[]).map(function(c){
   return '<button type="button" class="creator-tile" data-open="chain:'+c.id+'" aria-label="'+esc(c.name)+' \u2014 local chain, full record">'
     +'<span class="mono sm" aria-hidden="true">'+esc(d.mono)+'</span>'
     +'<span><span class="creator-name">'+esc(c.name)+'</span>'
+    +'<span class="creator-note local-lead">'+esc(d.lead)+'</span>'
     +'<span class="creator-note">'+esc(d.scale)+'</span></span></button>';
 }).join("");
 
@@ -1073,12 +1122,20 @@ function linkItem(l){
   else if(l.source_name) h+='<div class="link-src">Source: '+esc(l.source_name)+'</div>';
   return h+'</div>';
 }
+var REL_MORE={CONTROLS:"control",FUNDS:"funding",HOLDS_SHARES:"shareholding",GOVERNS:"governance",LICENSES:"licensing",EMPLOYS:"employment"};
+var trailSeq=0;
 function linksGrouped(links){
   var h="";
   REL_ORDER.forEach(function(rel){
     var group=links.filter(function(l){return l.relationship===rel;});
     if(!group.length) return;
-    h+='<div class="d-sec"><h3>'+REL_LABEL[rel]+' ('+group.length+')</h3>'+group.map(linkItem).join("")+'</div>';
+    h+='<div class="d-sec"><h3>'+REL_LABEL[rel]+' ('+group.length+')</h3>'+linkItem(group[0]);
+    if(group.length>1){
+      var rest=group.length-1, noun=REL_MORE[rel]+" link"+(rest===1?"":"s"), tid="trail-more-"+(++trailSeq);
+      h+='<button type="button" class="trail-expand" aria-expanded="false" aria-controls="'+tid+'" data-more="'+rest+' more '+noun+'" data-less="Show fewer '+REL_MORE[rel]+' links"><span class="trail-expand-label">'+rest+' more '+noun+'</span><span class="chev" aria-hidden="true">&rsaquo;</span></button>'
+        +'<div class="trail-more" id="'+tid+'" hidden>'+group.slice(1).map(linkItem).join("")+'</div>';
+    }
+    h+='</div>';
   });
   return h;
 }
@@ -1359,6 +1416,15 @@ window.addEventListener("popstate",syncFromHash);
 window.addEventListener("hashchange",syncFromHash);
 syncFromHash();
 document.addEventListener("click",function(e){
+  var ex=e.target.closest?e.target.closest(".trail-expand"):null;
+  if(ex){
+    var panel=$(ex.getAttribute("aria-controls")), open=ex.getAttribute("aria-expanded")==="true";
+    if(panel) panel.hidden=open;
+    ex.setAttribute("aria-expanded",open?"false":"true");
+    var lbl=ex.querySelector(".trail-expand-label");
+    if(lbl) lbl.textContent=open?ex.getAttribute("data-more"):ex.getAttribute("data-less");
+    return;
+  }
   var el=e.target.closest?e.target.closest("[data-open]"):null;
   if(el){openTarget(el.getAttribute("data-open"));}
 });

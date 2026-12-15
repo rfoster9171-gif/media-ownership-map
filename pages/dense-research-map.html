@@ -76,7 +76,7 @@ section{padding:52px 0 8px}
 .hero .answer{font-family:"Libre Franklin",sans-serif;font-size:clamp(24px,4.6vw,38px);
   font-weight:800;line-height:1.18;margin:22px 0 0;max-width:26ch}
 .hero .answer b{color:var(--gold-soft)}
-.hero .answer .u{box-shadow:inset 0 -0.32em 0 rgba(179,35,42,.85)}
+.hero .answer .u{box-shadow:inset 0 -0.32em 0 rgba(201,151,28,.9)}
 .hero .qualifier{color:#c9d6ee;font-size:15.5px;line-height:1.55;margin:16px 0 0;max-width:60ch}
 .hero .qualifier strong{color:#fff}
 .hero-panel{background:rgba(255,255,255,.06);border:1.5px solid rgba(243,227,179,.45);
@@ -186,7 +186,7 @@ section{padding:52px 0 8px}
   padding:11px 22px;cursor:pointer;font-family:"Libre Franklin",sans-serif;font-weight:800;
   min-height:48px}
 .btn:hover{filter:brightness(1.08)}
-@media(min-width:860px){.controls{position:sticky;top:12px}}
+@media(min-width:860px){.controls{position:sticky;top:64px}}
 .result-line{margin:14px 2px 0;color:var(--muted);font-size:15.5px}
 .result-line strong{color:var(--ink)}
 
@@ -452,6 +452,52 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
   letter-spacing:.12em;text-transform:uppercase;margin-right:10px}
 .short-answer .sa-power{color:var(--red-ink)}
 .short-answer .sa-money{color:var(--gold-ink)}
+
+/* ---------- hero sequence, jump row, collapsed trails (design review) ---------- */
+.hero-trust{margin:16px 0 0;font-size:16px;color:#dbe5f5}
+.hero-trust a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:4px}
+.hero-trust a:hover{text-decoration-color:var(--gold-soft)}
+.hero-money{margin:2px 2px 0;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:19px;line-height:1.35}
+.hero-money a{color:var(--gold-soft);text-decoration:underline;text-decoration-color:rgba(243,227,179,.55);text-decoration-thickness:2px;text-underline-offset:4px}
+.hero-money a:hover{text-decoration-color:var(--gold-soft)}
+.hero-search{display:grid;gap:7px;margin-top:4px}
+.hero-search label{font-family:"Libre Franklin",sans-serif;font-size:13px;font-weight:800;letter-spacing:.04em;color:#c9d6ee}
+.hero-search input[type=search]{padding:11px 14px;border:1.5px solid rgba(243,227,179,.55);border-radius:12px;background:rgba(255,255,255,.08);min-height:50px;width:100%;color:#fff}
+.hero-search input[type=search]::placeholder{color:#c9d6ee}
+.hero-search input[type=search]:hover{border-color:var(--gold-soft)}
+.jump-row{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:2px solid var(--gold)}
+.jump-in{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;flex-wrap:wrap;align-items:center;gap:0 12px}
+.jump-in a{display:inline-flex;align-items:center;min-height:48px;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:15.5px;color:var(--ink);text-decoration:none}
+.jump-in a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:4px}
+.jump-in .sep{color:var(--muted)}
+section[id],h2[id]{scroll-margin-top:72px}
+.hero-notes{max-width:78ch;margin:0 0 26px;display:grid;gap:12px}
+.hero-notes p{margin:0;color:var(--muted);font-size:16.5px;line-height:1.55}
+.hero-notes p strong{color:var(--ink)}
+details.more-links{margin:2px 0 10px}
+details.more-links>summary{cursor:pointer;display:flex;align-items:center;min-height:44px;padding:8px 2px;font-family:"Libre Franklin",sans-serif;font-weight:800;color:var(--sec)}
+details.more-links>summary:hover{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px}
+.chain-controller{font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:16px;line-height:1.35;margin:10px 0 3px;overflow-wrap:anywhere}
+.chain-scale{color:var(--muted);font-size:15.5px;line-height:1.4;margin:0 0 10px;overflow-wrap:anywhere}
+.filter-btn{display:none;appearance:none;border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:999px;padding:11px 20px;cursor:pointer;font-family:"Libre Franklin",sans-serif;font-weight:800;min-height:48px;flex:none}
+.filter-btn:hover{border-color:var(--gold)}
+label.toggle[for="f-ratings"]{min-height:48px}
+@media (max-width:760px){
+  .filter-btn{display:inline-flex;align-items:center}
+  .controls .row:first-child{flex-wrap:wrap;align-items:end}
+  .controls .row:first-child .field.grow{flex:1 1 calc(100% - 118px)}
+  .controls.filters-open .row:first-child .field:not(.grow){flex:1 1 140px}
+  .controls:not(.filters-open) .row .field:not(.grow),
+  .controls:not(.filters-open) .toggle,
+  .controls:not(.filters-open) #f-reset{display:none}
+  .controls:not(.filters-open) .filter-row{display:none}
+  .controls .field.grow{flex:1 1 auto}
+}
+@media (max-width:480px){
+  .chain,.trail-row{grid-template-columns:minmax(0,1fr)}
+  .jump-in{gap:0 6px;padding:0 12px;flex-wrap:nowrap}
+  .jump-in a{font-size:14px;min-height:44px;white-space:nowrap}
+}
 @media print{
   .controls,.open-hint,.linkbtn{display:none!important}
   body{background:#fff}
@@ -466,11 +512,9 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
     <div class="hero-grid">
       <div>
         <div class="kicker">Tracing the money and power behind the media in America · Dec 2026 snapshot · Full research map</div>
-        <h1>Who controls America&rsquo;s biggest political outlets?</h1>
-        <p class="answer"><b>8 of the top 25</b> answer to just <span class="u">3 controlling owners</span> — and <b>~$25.5B</b> in non-voting Gulf sovereign stakes sits behind CNN and CBS News.</p>
-        <p class="qualifier"><strong>Power</strong> is who controls an outlet. <strong>Money</strong> is who funds it, holds its shares, or lends against it — traced separately, because the two do not always travel together. The ~$25.5B (calculated) is the sum of three stakes in Skydance Corporation, CNN and CBS News&rsquo;s parent: $10.0B (Saudi Public Investment Fund) + $8.5B (Abu Dhabi&rsquo;s L&rsquo;IMAD) + $7.0B (Qatar Investment Authority) — each dollar figure calculated from its primary-verified share count in Skydance&rsquo;s Form 424B7 at the $12.00-per-share price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC (Exhibit 99.1 to Form 8-K); no filing states the individual dollar commitments directly. Together they are 42.4% of Skydance&rsquo;s non-voting Class B shares, with no votes attached. Audience bands A&ndash;D combine different measures; &ldquo;controls&rdquo; means voting control, and a plurality (the largest bloc, under 50%) is labeled as one.</p>
-        <p class="qualifier">This is the <strong>full research record</strong> behind that answer: the top 25 U.S. outlets that discuss American government and politics, plus a 10-creator appendix and nine local chains ranked by % of TV households, each measured separately. Each outlet is traced along both trails — to its <strong>ultimate parent</strong> and <strong>controlling owner</strong>, the person, family, trust, or group in charge, and to the <strong>named money</strong> behind it: sovereign funds, foundations, lenders, investors, founders, and platforms — or shown plainly where no single controlling owner exists and no material funder is disclosed.</p>
-        <p class="qualifier"><strong>Funding is not proof of editorial influence.</strong> Every documented link is labeled by what the evidence actually shows &mdash; <em>controls</em>, <em>funds</em>, <em>merely holds shares</em>, or <em>governs</em> &mdash; with its stake or amount, date, confidence level, and source. Audience is ranked in <strong>bands A&ndash;D, not a 1&ndash;25 ranking</strong>: there is no composite influence score, and incompatible audience metrics are shown side by side with their period and source, never averaged.</p>
+        <h1>Who controls &mdash; and who funds &mdash; America&rsquo;s biggest political outlets?</h1>
+        <p class="answer"><b>8 of the top 25</b> answer to just <span class="u">3 controlling owners</span>.</p>
+        <p class="hero-trust"><a href="#how-we-know">157 of 305 links were checked in a filing. The rest say so.</a></p>
       </div>
       <div class="hero-panels">
       <aside class="hero-panel" aria-label="Power: the three controlling owners">
@@ -478,8 +522,13 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
         <button type="button" class="hero-ctrl" data-hero-q="Murdoch"><span class="hc-num">3</span><span><span class="hc-name">Lachlan Murdoch</span><span class="hc-out">Fox News &middot; Wall Street Journal &middot; New York Post</span></span></button>
         <button type="button" class="hero-ctrl" data-hero-q="Roberts"><span class="hc-num">3</span><span><span class="hc-name">Brian L. Roberts</span><span class="hc-out">NBC News &middot; MS NOW &middot; Telemundo</span></span></button>
         <button type="button" class="hero-ctrl" data-hero-q="Ellison"><span class="hc-num">2</span><span><span class="hc-name">The Ellison family</span><span class="hc-out">CNN &middot; CBS News</span></span></button>
-        <p class="hp-foot">Tap a name to filter the map to their outlets. The other 17 outlets are below.</p>
+        <p class="hp-foot">Tap a name to filter the map to their outlets. 8 more have no single controlling owner; the other 17 outlets are below.</p>
       </aside>
+      <p class="hero-money"><a href="#money-sec">~$25.5B, non-voting, behind CNN and CBS.</a></p>
+      <form class="hero-search" id="hero-search-form" role="search">
+        <label for="hero-q">Search the map</label>
+        <input type="search" id="hero-q" placeholder="Outlet, parent, controlling owner, or funder…" autocomplete="off">
+      </form>
       <aside class="hero-panel money" aria-label="Money: Gulf sovereign stakes in Skydance">
         <h2>Money — sovereign stakes, no votes</h2>
         <p class="hp-total">~$25.5B into Skydance (CNN · CBS News)</p>
@@ -498,6 +547,7 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
     <div class="findings" id="findings"></div>
   </div>
 </header>
+<nav class="jump-row" aria-label="Jump to section"><div class="jump-in"><a href="#map-h">Power</a><span class="sep" aria-hidden="true">·</span><a href="#money-h">Money</a><span class="sep" aria-hidden="true">·</span><a href="#creators-h">Creators</a><span class="sep" aria-hidden="true">·</span><a href="#chains-h">Stations</a><span class="sep" aria-hidden="true">·</span><a href="#how-we-know">How we know</a></div></nav>
 
 <div class="wrap">
   <div class="stats" id="statstrip" aria-label="The research record at a glance"></div>
@@ -507,6 +557,11 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
       <div class="kicker">Start here — two trails</div>
       <h2 id="howto-h">Power and money, traced separately</h2>
       <p>Every record answers two questions in order: <strong>who has power</strong> over this outlet, and <strong>whose money</strong> is behind it. Tap any outlet to open its full record — a control-then-money short answer, control mechanism, audience evidence, and every documented ownership, funding, shareholding, and governance link. Three outlets are flagged <strong>foreign-origin</strong> — BBC News, Reuters, and The Guardian — kept because the criterion is U.S. audience, and labeled wherever they appear.</p>
+    </div>
+    <div class="hero-notes">
+      <p class="note-p"><strong>Power</strong> is who controls an outlet. <strong>Money</strong> is who funds it, holds its shares, or lends against it — traced separately, because the two do not always travel together. The ~$25.5B (calculated) is the sum of three stakes in Skydance Corporation, CNN and CBS News&rsquo;s parent: $10.0B (Saudi Public Investment Fund) + $8.5B (Abu Dhabi&rsquo;s L&rsquo;IMAD) + $7.0B (Qatar Investment Authority) — each dollar figure calculated from its primary-verified share count in Skydance&rsquo;s Form 424B7 at the $12.00-per-share price stated in Skydance&rsquo;s Oct 6, 2026 closing release filed with the SEC (Exhibit 99.1 to Form 8-K); no filing states the individual dollar commitments directly. Together they are 42.4% of Skydance&rsquo;s non-voting Class B shares, with no votes attached. Audience bands A&ndash;D combine different measures; &ldquo;controls&rdquo; means voting control, and a plurality (the largest bloc, under 50%) is labeled as one.</p>
+      <p class="note-p">This is the <strong>full research record</strong> behind that answer: the top 25 U.S. outlets that discuss American government and politics, plus a 10-creator appendix and nine local chains ranked by % of TV households, each measured separately. Each outlet is traced along both trails — to its <strong>ultimate parent</strong> and <strong>controlling owner</strong>, the person, family, trust, or group in charge, and to the <strong>named money</strong> behind it: sovereign funds, foundations, lenders, investors, founders, and platforms — or shown plainly where no single controlling owner exists and no material funder is disclosed.</p>
+      <p class="note-p"><strong>Funding is not proof of editorial influence.</strong> Every documented link is labeled by what the evidence actually shows &mdash; <em>controls</em>, <em>funds</em>, <em>merely holds shares</em>, or <em>governs</em> &mdash; with its stake or amount, date, confidence level, and source. Audience is ranked in <strong>bands A&ndash;D, not a 1&ndash;25 ranking</strong>: there is no composite influence score, and incompatible audience metrics are shown side by side with their period and source, never averaged.</p>
     </div>
     <div class="legend">
       <div class="card">
@@ -552,6 +607,7 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
           <label for="q">Search outlet, parent, controlling owner, or funder</label>
           <input type="search" id="q" placeholder="e.g. Murdoch, Public Investment Fund, Knight Foundation…" autocomplete="off">
         </div>
+        <button class="filter-btn" id="f-filter-toggle" type="button" aria-expanded="false">Filter</button>
         <div class="field">
           <label for="f-band">Audience band</label>
           <select id="f-band"></select>
@@ -561,7 +617,7 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
           <select id="f-type"></select>
         </div>
       </div>
-      <div class="row" style="margin-top:10px">
+      <div class="row filter-row" style="margin-top:10px">
         <div class="field">
           <label for="f-rel">Relationship — power or money</label>
           <select id="f-rel"></select>
@@ -584,7 +640,7 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
         </label>
         <button class="btn" id="f-reset" type="button">Reset</button>
       </div>
-      <div class="row" style="margin-top:10px">
+      <div class="row filter-row" style="margin-top:10px">
         <label class="toggle" for="f-ratings">
           <input type="checkbox" id="f-ratings" checked aria-label="Show bias and reliability ratings">
           <span><strong>Show bias &amp; reliability ratings</strong> — AllSides + Ad Fontes</span>
@@ -1161,7 +1217,7 @@ document.getElementById("findings").innerHTML =
   '<div class="finding"><span class="pillar pillar-money">Money</span><h3>~$25.5B of sovereign money, zero votes</h3>'+
   '<p>CBS News and CNN are sister networks under Skydance Corporation, controlled by the Ellison family through a voting vehicle. Behind them, three Gulf sovereign funds hold $10.0B + $8.5B + $7.0B of <em>non-voting</em> Class B — 42.4% of that class, labeled HOLDS SHARES, not control. Money and power, on separate trails.</p>'+
   chipsFor([byName("CBS News"),byName("CNN")])+'</div>'+
-  '<div class="finding"><span class="pillar pillar-power">Power</span><h3>'+noController.length+' of '+outlets.length+' outlets have no single controlling owner</h3>'+
+  '<div class="finding"><span class="pillar pillar-power">Power</span><h3>'+noController.length+' more have no single controlling owner</h3>'+
   '<p>Widely held companies (ABC News, USA Today, The Hill, Univision) and member-governed nonprofits (Associated Press, PBS, NPR) plus the chartered BBC. Where power is dispersed, the money trail — member dues, licence fees, foundations, lenders — is the story, and their records show it.</p>'+
   chipsFor(noController.slice(0,4))+'</div>'+
   '<div class="finding"><span class="pillar pillar-money">Money</span><h3>Creators: power at home, platform money</h3>'+
@@ -1281,7 +1337,7 @@ function renderMap(){
 
 /* ---------- concentration ---------- */
 function concCard(big,title,desc,items){
-  return '<div class="card conc-card"><div class="big">'+esc(big)+'</div><h3>'+esc(title)+'</h3><p>'+desc+'</p>'+
+  return '<div class="card conc-card">'+(big?'<div class="big">'+esc(big)+'</div>':'')+'<h3>'+esc(title)+'</h3><p>'+desc+'</p>'+
     '<div class="chiprow">'+items.map(function(o){
       return '<button type="button" class="pchip" data-open-outlet="'+esc(o.id)+'">'+esc(o.name)+'<span class="b">Band '+o.band+'</span></button>';
     }).join("")+'</div></div>';
@@ -1300,7 +1356,7 @@ function concCard(big,title,desc,items){
     cards.push(concCard(g.items.length+" outlets","Under "+g.key,
       ctrls.length?"Controlling owner: "+ctrls.map(esc).join(", ")+".":"No single controlling owner at parent level.",g.items));
   });
-  cards.push(concCard(noController.length+" outlets","No single controlling owner",
+  cards.push(concCard("",noController.length+" more have no single controlling owner",
     "Widely held, member-governed, or chartered. Governance and funding links replace an owner in these records.",noController));
   document.getElementById("conc-grid").innerHTML=cards.join("");
   document.getElementById("conc-intro").innerHTML=
@@ -1463,6 +1519,8 @@ function renderChains(){
       '<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">'+
         '<h4 style="flex:1">'+esc(c.name)+'</h4>'+
         '<span class="indep indep-founder">'+esc(c.tier)+'</span></div>'+
+      '<p class="chain-controller">'+esc(c.controller)+'</p>'+
+      '<p class="chain-scale">'+esc(c.scale)+'</p>'+
       '<p class="sub">'+esc(c.rankNote||('Ranked #'+c.rank+' by % of TV households'))+'</p>'+
       '<p class="kv"><span class="k">Power — who controls it</span>'+esc(c.power)+'</p>'+
       '<p class="kv"><span class="k">Money — scale, debt, stakes</span>'+esc(c.money)+'</p>'+
@@ -1568,8 +1626,11 @@ function linksSection(id){
   REL_DISPLAY_ORDER.forEach(function(r){
     var items=shown.filter(function(l){return l.relationship===r;});
     if(!items.length)return;
+    var MORE_LABEL={CONTROLS:"control",GOVERNS:"governance",FUNDS:"funding",HOLDS_SHARES:"shareholding",LICENSES:"licensing",EMPLOYS:"employment"};
     html+='<div class="link-group"><h5><span class="pillar '+(REL_PILLAR[r]==="Money"?"pillar-money":"pillar-power")+'" style="margin:0">'+REL_PILLAR[r]+'</span><span class="tag tag-'+r.toLowerCase()+'">'+REL_LABEL[r]+'</span> '+items.length+'</h5>'+
-      items.map(linkItem).join("")+'</div>';
+      linkItem(items[0])+
+      (items.length>1?'<details class="more-links"><summary>'+(items.length-1)+' more '+MORE_LABEL[r]+' link'+(items.length-1===1?"":"s")+'</summary>'+
+        items.slice(1).map(linkItem).join("")+'</details>':"")+'</div>';
   });
   return html;
 }
@@ -1633,12 +1694,26 @@ function renderAll(){renderMap();renderAudience();renderCreators();renderChains(
 function resetFilters(){
   state={q:"",band:"",type:"",rel:"",conf:"",hide:false,sort:state.sort,ratings:state.ratings,bias:"",relcat:""};
   document.getElementById("q").value="";
+  var hq=document.getElementById("hero-q");if(hq)hq.value="";
   ["f-band","f-type","f-rel","f-conf","f-bias","f-relcat"].forEach(function(id){document.getElementById(id).value="";});
   document.getElementById("f-hide").checked=false;
   renderAll();
 }
 document.getElementById("q").addEventListener("input",function(e){
-  state.q=e.target.value.trim().toLowerCase();renderAll();});
+  state.q=e.target.value.trim().toLowerCase();
+  var hq=document.getElementById("hero-q");if(hq&&hq.value!==e.target.value)hq.value=e.target.value;
+  renderAll();});
+document.getElementById("hero-q").addEventListener("input",function(e){
+  state.q=e.target.value.trim().toLowerCase();
+  document.getElementById("q").value=e.target.value;
+  renderAll();});
+document.getElementById("hero-search-form").addEventListener("submit",function(e){
+  e.preventDefault();
+  document.getElementById("map-sec").scrollIntoView({behavior:"smooth"});});
+document.getElementById("f-filter-toggle").addEventListener("click",function(){
+  var box=document.querySelector(".controls");
+  var open=box.classList.toggle("filters-open");
+  this.setAttribute("aria-expanded",open?"true":"false");});
 document.getElementById("f-band").addEventListener("change",function(e){state.band=e.target.value;renderAll();});
 document.getElementById("f-type").addEventListener("change",function(e){state.type=e.target.value;renderAll();});
 document.getElementById("f-rel").addEventListener("change",function(e){state.rel=e.target.value;renderAll();});
@@ -1669,6 +1744,7 @@ document.querySelectorAll("[data-hero-q]").forEach(function(b){
     var q=b.getAttribute("data-hero-q");
     state.q=q.toLowerCase();
     document.getElementById("q").value=q;
+    document.getElementById("hero-q").value=q;
     renderAll();
     document.getElementById("map-sec").scrollIntoView({behavior:"smooth"});
   });
