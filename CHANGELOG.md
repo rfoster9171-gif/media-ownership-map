@@ -72,3 +72,29 @@ Owner decisions after the independent audit. Not published.
   owners").
 - Both live pages updated to 241-link totals and new tier counts.
   Nothing published; repo stays private.
+
+## 2026-12-15 — Stale shareholdings refresh (Roland-approved)
+
+- 10 stale HOLDS_SHARES checked against latest Schedule 13G/13G/A primary
+  filings on EDGAR. Five refreshed to primary-verified: Vanguard Capital
+  Management → NYT 7,722,718 = 4.79% at 2026-06-30 (below 5%; The
+  Vanguard Group 0% after 2026-01-12 disaggregation realignment);
+  T. Rowe Price IM → NYT 7,514,477 = 4.7% at 2026-09-30 (below 5%);
+  The Vanguard Group → USA TODAY Co. and → Nexstar 0 shares / 0% as
+  reporting person (13G/A filed 2026-03-27; old 5.8%/11.0% single-holder
+  figures retired — reporting change, not a sale); Naples → Newsmax
+  19,737,553 Class B = 22.2% confirmed latest 13G (event 2025-03-28).
+- Five have no newer 13G on file and stay stale-flagged, filing
+  percentages/dates corrected and source URLs pointed at the primary
+  filings: BlackRock → Comcast 7.4% at 2023-12-31; BlackRock → NYT 8.6%
+  (proxy 8.8%); BlackRock → USA TODAY Co. 7.2% (proxy 7.3%); Miller
+  Trust → USA TODAY Co. 5.18% at 2022-12-31; SOF Ltd → News Corp 5.1%
+  (5.4% on Aug 2026 denominator).
+- Counts: 241 links unchanged (CONTROLS 56, FUNDS 74, HOLDS_SHARES 58,
+  GOVERNS 31, LICENSES 16, EMPLOYS 6); confidence 101/105/17/18 →
+  106 primary-verified / 105 secondary / 17 reported-unconfirmed /
+  13 stale-flagged. sources.md 270 → 279 grouped URLs. links.json and
+  links.csv identical on all fields.
+- Both live pages updated to match; page exports in pages/ refreshed.
+  Chart image carries none of the affected figures — not regenerated.
+  Hero claim and ~$25.5B Gulf hook unchanged. Nothing published.

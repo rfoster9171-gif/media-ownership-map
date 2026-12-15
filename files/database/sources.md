@@ -2,6 +2,8 @@
 
 Exact URLs as recorded in the Phase 2 research files (hidden_files/research-2a–2d), grouped by outlet/creator. Audience-evidence sources (Pew, Reuters Institute, YouGov, Comscore, Nielsen, Edison, Similarweb) are named with metric and period in outlets.json/creators.json and documented in hidden_files/research-1a–1c. A URL's presence here does not upgrade its confidence level — see links.json `confidence` per claim.
 
+Dec 15, 2026: nine Schedule 13G/13G/A primary documents added for the stale-shareholding refresh (BlackRock Comcast/NYT/USA TODAY Co., Vanguard Capital Management NYT, T. Rowe Price NYT, Vanguard Group USA TODAY Co./Nexstar disaggregation, Miller USA TODAY Co., SOF Ltd News Corp).
+
 Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confirmed at an official URL, this list now uses the official URL. The hidden research files still show the earlier address. Bentkey advocacy pages and stackyear.com holder pages were left (no official filing was found that states the same claim). The Apollo/USA TODAY link points at the SEC Schedule 13G/A primary document (accession 0001104659-26-127307), where 13,945,182 shares = 9.4% was read.
 
 ## Fox News (6 URLs)
@@ -26,11 +28,12 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.sec.gov/Archives/edgar/data/1744489/000210011926001267/xslSCHEDULE_13G_X02/primary_doc.xml
 - https://www.TipRanks.com/stocks/dis/ownership?hash=mutualFund
 
-## NBC News (3 URLs)
+## NBC News (4 URLs)
 
 - https://materials.proxyvote.com/Approved/20030N/20260408/NPS_632373/PDF/comcast_corp-proxy2026_0061.pdf
 - https://www.holder.top/en/stock/cmcsa/
 - https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/1166691/000108636424006983/0001086364-24-006983.txt
 
 ## CNN (10 URLs)
 
@@ -110,14 +113,17 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://current.org/2003/11/joan-krocs-200m-gift-to-npr-encourages-big-thinking-about-public-radios-future/
 - https://knightfoundation.org/program-areas/journalism/
 
-## The New York Times (4 URLs)
+## The New York Times (7 URLs)
 
 - https://www.sec.gov/Archives/edgar/data/71691/000007169126000016/nyt-20260313.htm
 - https://www.sec.gov/Archives/edgar/data/71691/000119312526227126/0001193125-26-227126-index-headers.html
 - http://stackyear.com/stocks/nyt/owners/
 - https://www.nytco.com/press/the-new-york-times-announces-philanthropic-support-for-the-headway-initiative/
+- https://www.sec.gov/Archives/edgar/data/71691/000210011926001431/xslSCHEDULE_13G_X02/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/71691/000189761226000710/xslSCHEDULE_13G_X02/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/1364742/000108636424003219/us6501111073_012524.txt
 
-## USA Today (6 URLs)
+## USA Today (9 URLs)
 
 - https://www.businesswire.com/news/home/20260226543774/en/USA-TODAY-Co.-Announces-Fourth-Quarter-Results-2026-Business-Outlook
 - https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm
@@ -125,8 +131,11 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.secform4.com/13dg-history/1579684.html
 - https://www.tamtam.ai/c/usa-today-co-inc/account-plan
 - https://legalclarity.org/who-owns-usa-today-from-gannett-to-usa-today-co/
+- https://www.sec.gov/Archives/edgar/data/1364742/000108636424004670/us36472t1097_012624.txt
+- https://www.sec.gov/Archives/edgar/data/102909/000010290926002596/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/1579684/000108514623001257/gcia2_21423.htm
 
-## The Wall Street Journal (6 URLs)
+## The Wall Street Journal (7 URLs)
 
 - https://www.sec.gov/Archives/edgar/data/1564708/000156470826000175/nws-20260630.htm
 - https://www.sec.gov/Archives/edgar/data/1564708/000110465926109969/tm2624691-1_def14a.htm
@@ -134,6 +143,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://newscorp.com/2025/09/08/news-corp-announces-resolution-of-murdoch-family-trust-matter/
 - https://newscorp.com/wp-content/uploads/2025/11/10-Q-Q1-FY-2026-Q1-FY26-AS-FILED.pdf
 - https://stackyear.com/stocks/nwsa/owners/
+- https://www.sec.gov/Archives/edgar/data/1564708/000090266423001641/p23-0645sc13g.htm
 
 ## The Washington Post (4 URLs)
 
@@ -244,7 +254,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://apps.apple.com/us/app/daily-wire/id1477317200?platform=mac
 - https://recurdash.com/subscription-pricing/daily-wire-plus
 
-## The Hill (7 URLs)
+## The Hill (8 URLs)
 
 - https://www.sec.gov/Archives/edgar/data/1142417/000156459021045394/nxst-8k_20210820.htm
 - https://www.sec.gov/Archives/edgar/data/1142417/000156459021045394/nxst-ex991_7.htm
@@ -253,6 +263,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.sec.gov/Archives/edgar/data/1142417/000119312526212539/R12.htm
 - https://iclg.com/news/us-appeals-court-keeps-brakes-on-nexstars-6-2bn-acquisition/
 - https://www.ainvest.com/news/nexstar-owns-tegna-it-just-can-not-run-it-2612/
+- https://www.sec.gov/Archives/edgar/data/1142417/000010290926001965/primary_doc.xml
 
 ## The Atlantic (5 URLs)
 

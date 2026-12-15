@@ -31,15 +31,17 @@ structures."
 
 - `files/database/` — the documented database (source of truth):
   - `outlets.json/.csv` (25), `creators.json/.csv` (10),
-    `links.json/.csv` (241 links), `sources.md` (270 grouped source URLs),
+    `links.json/.csv` (241 links), `sources.md` (279 grouped source URLs),
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
   - Link types: CONTROLS 56, FUNDS 74, HOLDS_SHARES 58, GOVERNS 31,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 101 primary-verified / 105 secondary /
-    17 reported-unconfirmed / 18 stale-flagged. Reported-unconfirmed and
+  - Confidence tiers: 106 primary-verified / 105 secondary /
+    17 reported-unconfirmed / 13 stale-flagged. Reported-unconfirmed and
     stale links stay badged, never published as verified.
-  - These layout counts are current as of the audit-fixes branch
-    (Dec 14, 2026). One duplicate Lachlan Murdoch → LGC Holdco CONTROLS
+  - These layout counts are current as of the Dec 15, 2026
+    stale-shareholding refresh (106/105/17/13; five stale shareholdings
+    refreshed to primary-verified, five confirmed no newer 13G on file
+    and left stale-flagged). Audit-fixes branch state (Dec 14, 2026): One duplicate Lachlan Murdoch → LGC Holdco CONTROLS
     link was merged, and the Apollo/USA TODAY Schedule 13G/A was re-read
     in the SEC primary document and moved from secondary to
     primary-verified. The assignment list below still states the counts

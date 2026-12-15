@@ -9,9 +9,9 @@ Snapshot: December 2026. Scope approved by Roland Dec 14, 2026: Top 25 U.S. outl
 | outlets.json / outlets.csv | 25 | Bands A5 + B6 + C4 + D10 = 25 |
 | creators.json / creators.csv | 10 | Bands A2 + B6 + C2 = 10 |
 | links.json / links.csv | 241 | CONTROLS 56, FUNDS 74, HOLDS_SHARES 58, GOVERNS 31, LICENSES 16, EMPLOYS 6 (sum 241) |
-| sources.md | 270 grouped URLs | Every outlet/creator has ≥1 source URL |
+| sources.md | 279 grouped URLs | Every outlet/creator has ≥1 source URL |
 
-Link confidence: primary-verified 101, secondary 105, reported-unconfirmed 17, stale-flagged 18 (sum 241). CSV row counts match JSON (validated programmatically; audience_evidence is flattened to text in CSV, structured in JSON).
+Link confidence: primary-verified 106, secondary 105, reported-unconfirmed 17, stale-flagged 13 (sum 241). CSV row counts match JSON (validated programmatically; audience_evidence is flattened to text in CSV, structured in JSON).
 
 ## Schema
 
@@ -37,6 +37,7 @@ Link confidence: primary-verified 101, secondary 105, reported-unconfirmed 17, s
 - **LGC Holdco News Corp stake** 33.2% (Sep 2025) vs 34.8% (Aug 2026): same share count, denominator change — explained, not a conflict. Fox LGC 36.2%→38.76% likewise.
 - **Lachlan Murdoch → LGC Holdco** (Dec 14, 2026): two primary-verified CONTROLS links stated the same voting-control fact (Fox FWP and the News Corp Sep 8, 2025 announcement). Merged into one record on the Fox FWP. The announcement URL and the 44% cap agreement PDF stay in the notes. 242 → 241 links; CONTROLS 57 → 56. Net confidence after this merge and the Apollo re-read: 101 primary-verified / 105 secondary / 17 reported-unconfirmed / 18 stale-flagged.
 - **Apollo/USA TODAY Co.** 8.3% (Apr 2026 proxy) vs 9.4% (Nov 2026 13G/A): later figure used, superseded noted. On Dec 14, 2026 the edgar.tools index was replaced with the SEC Schedule 13G/A primary document (accession 0001104659-26-127307). 13,945,182 shares = 9.4%, and Apollo Credit Strategies Master Fund Ltd. 11,084,969 = 7.5%, were read in that filing. Confidence raised from secondary to primary-verified.
+- **Stale shareholdings refresh** (Dec 15, 2026): 10 stale HOLDS_SHARES checked against latest Schedule 13G/13G/A primaries. Five refreshed to primary-verified: Vanguard Capital Management → NYT 7,722,718 = 4.79% at 2026-06-30 (below 5%; The Vanguard Group 0% after 2026-01-12 disaggregation realignment); T. Rowe Price IM → NYT 7,514,477 = 4.7% at 2026-09-30 (below 5%); The Vanguard Group → USA TODAY Co. and → Nexstar both 0% as reporting person (13G/A filed 2026-03-27, subsidiaries disaggregated each below 5% — old 5.8%/11.0% single-holder figures retired, reporting change not a sale); Naples → Newsmax 19,737,553 Class B = 22.2% confirmed latest 13G (event 2025-03-28; Newsmax proxy printed 18.0% irreconcilable, not used). Five have no newer 13G on file and stay stale-flagged with filing percentages corrected (BlackRock → Comcast 7.4% at 2023-12-31; BlackRock → NYT 8.6% filing % vs proxy 8.8%; BlackRock → USA TODAY Co. 7.2% filing % vs proxy 7.3%; Miller Trust → USA TODAY Co. 5.18% at 2022-12-31; SOF Ltd → News Corp 5.1% filing % vs 5.4% on Aug 2026 denominator). Net: 101/105/17/18 → 106/105/17/13; total unchanged at 241.
 - **Gates Foundation → theguardian.org**: $4.3M committed vs $3.6M in theguardian.org database — both kept, flagged.
 - **Dan/Farris Wilks → Daily Wire**: joint credit disputed; NewsGuard/company version used (Farris only, $4.7M 2015); Dan Wilks seed role `reported-unconfirmed`, explicitly not an owner.
 - **Thomson Reuters Vanguard**: main research "<1% each" vs part-file aggregate >1% — part-file figures coded `reported-unconfirmed` with explanation. All four institutional holders there are 13F-aggregator only.
