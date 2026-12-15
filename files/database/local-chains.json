@@ -1,0 +1,34 @@
+[
+  {
+    "id": "nexstar",
+    "name": "Nexstar Media Group",
+    "section": "local-chains-sample",
+    "rank_basis": "U.S. TV households reached",
+    "stations": "265 full-power TV stations owned/operated/programmed/serviced (37 third-party-owned under local service agreements)",
+    "markets": 132,
+    "reach_undiscounted": "~80% of U.S. TV households (no FCC UHF discount)",
+    "reach_fcc_discounted": "54.5% of national audience (FCC UHF discount; applicants' figure)",
+    "scale_as_of": "2026-09-30",
+    "controller": "none — widely held; founder-led",
+    "named_human": "Perry A. Sook, founder, chairman and CEO (6.1% holder)",
+    "money": "Total debt $11,409M carrying at 2026-09-30, total net leverage 4.04x; TEGNA acquired 2026-03-19, held separate under injunction, trial 2027-07-06",
+    "cross_reference": "The Hill is in the top 25 under Nexstar; NewsNation 100% owned; The CW 82.0% at 2026-09-30 — cross-referenced, not duplicated",
+    "notes": "Sample chain for Local chains section, added Dec 15, 2026. Hero claim (top 25) unaffected."
+  },
+  {
+    "id": "sinclair",
+    "name": "Sinclair, Inc.",
+    "section": "local-chains-sample",
+    "rank_basis": "U.S. TV households reached",
+    "stations": "178 television stations owned/operated/serviced",
+    "markets": 79,
+    "reach_undiscounted": "~38% of the country (2025-12-31, 179 stations/81 markets)",
+    "reach_fcc_discounted": "~23% of U.S. households for FCC purposes (UHF discount, 2025-12-31)",
+    "scale_as_of": "2026-11-04 (stations/markets); reach 2025-12-31",
+    "controller": "Smith brothers, 79.8% voting power at 2026-11-10 (dual-class)",
+    "named_human": "David D. Smith, executive chairman; Christopher S. Ripley, president and CEO",
+    "money": "Total debt $4,035M at 2026-09-30, total leverage 5.1x; Diamond Sports equity terminated 2025-01-02",
+    "cross_reference": "Holds 9.9% of Scripps non-voting Class A at 2026-01-16 (stale-flagged); $7.00/share bid rejected 2025-12-16",
+    "notes": "Sample chain for Local chains section, added Dec 15, 2026. Hero claim (top 25) unaffected."
+  }
+]

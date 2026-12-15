@@ -31,14 +31,17 @@ structures."
 
 - `files/database/` — the documented database (source of truth):
   - `outlets.json/.csv` (25), `creators.json/.csv` (10),
-    `links.json/.csv` (248 links), `sources.md` (305 grouped source URLs),
+    `links.json/.csv` (256 links), `local-chains.json/.csv` (2 sample chains), `sources.md` (311 grouped source URLs),
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
-  - Link types: CONTROLS 54, FUNDS 71, HOLDS_SHARES 58, GOVERNS 43,
+  - Link types: CONTROLS 56, FUNDS 72, HOLDS_SHARES 61, GOVERNS 45,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 113 primary-verified / 111 secondary /
-    16 reported-unconfirmed / 8 stale-flagged. Reported-unconfirmed and
+  - Confidence tiers: 120 primary-verified / 111 secondary /
+    16 reported-unconfirmed / 9 stale-flagged. Reported-unconfirmed and
     stale links stay badged, never published as verified.
-  - These layout counts are current as of the Dec 15, 2026 missing
+  - These layout counts are current as of the Dec 15, 2026 Local chains
+    sample (Nexstar + Sinclair; 248 → 256 links, 113/111/16/8 →
+    120/111/16/9; separate section, hero claim untouched), following
+    the same day's missing
     named-humans pass (237 → 248 links, 107/106/16/8 → 113/111/16/8;
     GOVERNS 32 → 43 — Guardian Sunde/Bateson/Viner, Reuters
     Thomson/Hasker/Bascobert, NPR Maher/Lambert, plus AP Veerasingham,

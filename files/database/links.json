@@ -2726,5 +2726,93 @@
     "source_url": "https://barrettmedia.com/2026/05/14/is-the-daily-wire-missing-news-talk-radio-now/",
     "stake_or_amount": "Historical/ended: Westwood One national radio syndication Apr 2018 to 2024-12-31 (final episode 2024-12-31; also covered Michael Knowles and Matt Walsh one-hour shows); deal not renewed; no successor terrestrial deal found as of Dec 2026",
     "to_entity": "Westwood One (Cumulus Media)"
+  },
+  {
+    "from_entity": "Nexstar Media Group, Inc.",
+    "to_entity": "TEGNA Inc.",
+    "relationship": "CONTROLS",
+    "stake_or_amount": "Wholly owned subsidiary since 2026-03-19 ($6.2B transaction value incl. TEGNA net debt and fees; $22.00/share cash; equity purchase price $3.657B); court-ordered hold-separate — integration frozen by preliminary injunction, merits trial 2027-07-06",
+    "as_of_date": "2026-09-30 (Q3 2026 10-Q, filed 2026-11-05)",
+    "source_name": "Nexstar Q3 2026 Form 10-Q (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526449939/nxst-20260930.htm",
+    "confidence": "primary-verified",
+    "notes": "Local chains sample, added Dec 15, 2026. Acquired 64 full-power TV + 2 radio stations in 51 markets. FCC waived 39% national cap and local rule in 23 DMAs; 6 divestitures committed within two years if waiver still needed, no buyer agreement by Q3 2026. DIRECTV + 13 state AGs sued Mar 2026 (E.D. Cal.); preliminary injunction Apr 17, 2026 (effective Apr 21) bars integration; Ninth Circuit affirmed nationwide scope Dec 11, 2026 (No. 26-2490, unpublished; merits not decided). TEGNA reported as separate segment, own CEO Patrick Paolini. Possible remedy includes divestiture. Scale: Nexstar 265 full-power stations, 132 markets, ~80% of U.S. TV households undiscounted / 54.5% FCC UHF-discounted (applicants' figure, FCC order DA 26-267) at Sep 30, 2026; 37 stations owned by third parties under local service agreements. Total debt $11,409M carrying at Sep 30, 2026, total net leverage 4.04x. Cross-reference, not duplicated: Nexstar also controls The Hill (in top 25), NewsNation (100%) and 82.0% of The CW at Sep 30, 2026."
+  },
+  {
+    "from_entity": "Bank of America, N.A.",
+    "to_entity": "Nexstar Media Group, Inc.",
+    "relationship": "FUNDS",
+    "stake_or_amount": "Administrative agent under credit agreement; sole named Term B-7 lender, $1.75B Term Loan B due 2033 funded 2026-03-25 ($1,200M remaining at 2026-09-30)",
+    "as_of_date": "2026-03-25",
+    "source_name": "Credit Agreement Amendment No. 9, Ex-10.1 (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1142417/000119312526129955/nxst-ex10_1.htm",
+    "confidence": "primary-verified",
+    "notes": "Local chains sample, added Dec 15, 2026. Lender, not owner; no inference of editorial influence from lending alone. TEGNA deal committed financing from BofA Securities, J.P. Morgan Chase N.A. and Goldman Sachs & Co. LLC (up to $5.725B commitment); wider syndicate composition and noteholder identities unverified. Nexstar total debt $11,409M carrying at Sep 30, 2026."
+  },
+  {
+    "from_entity": "Smith brothers (David D., Frederick G., J. Duncan and Robert E. Smith)",
+    "to_entity": "Sinclair, Inc.",
+    "relationship": "CONTROLS",
+    "stake_or_amount": "79.8% of total voting power (Class B = 10 votes/share; group holds 95.1% of Class B; ~36.8% of Class A on as-converted basis)",
+    "as_of_date": "2026-11-10 (Schedule 13D/A Amendment No. 33, filed 2026-11-13)",
+    "source_name": "Smith group Schedule 13D/A (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1016817/000101681726000013/xslSCHEDULE_13D_X01/primary_doc.xml",
+    "confidence": "primary-verified",
+    "notes": "Local chains sample, added Dec 15, 2026. Down from 80.6% voting at 2026-03-16 proxy record date (Robert converted/sold shares Nov 2026; December insider filings not read, further trim unverified). Brothers vote together under stockholders' agreement to Dec 31, 2036; each disclaims beneficial ownership of others' shares. Material trust holdings inside the figures. Scale: 178 TV stations owned/operated/serviced in 79 markets at Nov 4, 2026; reach ~38% of the country undiscounted / ~23% FCC UHF-discounted at Dec 31, 2025 (179 stations/81 markets then — do not pair reach with Nov 2026 count undated). Cunningham Broadcasting sidecar: 17 stations serviced under LMAs/JSAs/SSAs, non-voting stock held by trusts for controlling shareholders' children. Total debt $4,035M at Sep 30, 2026, total leverage 5.1x. Diamond Sports equity terminated Jan 2, 2025 on bankruptcy emergence; no residual RSN equity."
+  },
+  {
+    "from_entity": "David D. Smith",
+    "to_entity": "Sinclair, Inc.",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "Executive Chairman and Chairman of the Board",
+    "as_of_date": "2026-04-23 (DEF 14A filed)",
+    "source_name": "Sinclair 2026 proxy DEF 14A (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1971213/000197121326000017/sbgi-20260422.htm",
+    "confidence": "primary-verified",
+    "notes": "Local chains sample, added Dec 15, 2026. Chairman since 1990, executive chairman since Jan 2017. Largest individual voting holder of the four brothers (26.0% voting at Nov 10, 2026 per 13D/A)."
+  },
+  {
+    "from_entity": "Christopher S. Ripley",
+    "to_entity": "Sinclair, Inc.",
+    "relationship": "GOVERNS",
+    "stake_or_amount": "President and Chief Executive Officer",
+    "as_of_date": "2026-04-23 (DEF 14A filed)",
+    "source_name": "Sinclair 2026 proxy DEF 14A (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1971213/000197121326000017/sbgi-20260422.htm",
+    "confidence": "primary-verified",
+    "notes": "Local chains sample, added Dec 15, 2026. CEO since Jan 2017. Jason R. Smith is executive vice chairman."
+  },
+  {
+    "from_entity": "GAMCO Investors, Inc. / Gabelli entities",
+    "to_entity": "Sinclair, Inc.",
+    "relationship": "HOLDS_SHARES",
+    "stake_or_amount": "5,280,944 Class A shares = 10.9% of Class A, 1.8% of total voting power",
+    "as_of_date": "2026-03-16 (proxy record date; GAMCO 13D/A filed 2026-04-02)",
+    "source_name": "Sinclair 2026 proxy DEF 14A beneficial ownership table (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/1971213/000197121326000017/sbgi-20260422.htm",
+    "confidence": "primary-verified",
+    "notes": "Local chains sample, added Dec 15, 2026. Read via proxy table/footnote, not GAMCO's own filing. Denominator warning: % is of Class A only; voting power is 1.8% because Smith brothers hold the 10-vote Class B."
+  },
+  {
+    "from_entity": "BlackRock, Inc.",
+    "to_entity": "Sinclair, Inc.",
+    "relationship": "HOLDS_SHARES",
+    "stake_or_amount": "2,815,632 Class A shares = 5.9% of Class A; sole voting 2,755,641",
+    "as_of_date": "2026-03-31 (13G/A filed 2026-04-27)",
+    "source_name": "BlackRock Schedule 13G/A (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1971213/000201238326001760/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "confidence": "primary-verified",
+    "notes": "Local chains sample, added Dec 15, 2026. Denominator warning: % is of Class A only; voting power ~1% under dual-class structure. Vanguard reportedly exited to 0% Mar 2026 — seen only in secondary summaries, unverified, not recorded."
+  },
+  {
+    "from_entity": "Sinclair, Inc.",
+    "to_entity": "The E.W. Scripps Company",
+    "relationship": "HOLDS_SHARES",
+    "stake_or_amount": "7,625,401 Class A shares = 9.9% of Class A (non-voting class; economic stake, not voting control)",
+    "as_of_date": "2026-01-16 (13D/A Amendment No. 4 filed); currency since unverified",
+    "source_name": "Sinclair Schedule 13D/A on Scripps (SEC EDGAR)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/832428/000197121326000004/xslSCHEDULE_13D_X01/primary_doc.xml",
+    "confidence": "stale-flagged",
+    "notes": "Local chains sample, added Dec 15, 2026. Cross-reference for the local-chains section (Scripps is a Tier 1 chain not yet built). Stake rose from ~8.2% (Nov 17, 2025) to 9.9% by Sinclair's unsolicited $7.00/share cash-and-stock proposal dated Nov 24, 2025, unanimously rejected by Scripps board Dec 16, 2025. No later 13D/A found after Jan 16, 2026; whether stake still held at Dec 15, 2026 is unverified — hence stale-flagged."
   }
 ]

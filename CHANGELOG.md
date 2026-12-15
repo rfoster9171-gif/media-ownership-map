@@ -278,3 +278,34 @@ Owner decisions after the independent audit. Not published.
 - Hero claim unchanged (8 of 25 under 3 controlling owners); no
   individual controlling owner added for Guardian/NPR/AP/BBC.
   Nothing published; repo stays private.
+
+## 2026-12-15 — Local chains sample: Nexstar + Sinclair
+
+- Owner-approved sample for a separate "Local chains" section (creators
+  kept; hero claim and top-25 bands untouched). Nexstar and Sinclair
+  built from primary filings read Dec 15, 2026; draft section added to
+  both pages after creators, before "How we know", reusing existing
+  tile/card + drawer patterns, labeled in-progress/sample, ranked by
+  TV households reached with reach basis labeled.
+- Nexstar: TEGNA wholly owned since 2026-03-19 ($6.2B transaction value
+  incl. net debt/fees; equity price $3.657B), court-ordered
+  hold-separate, injunction scope affirmed Dec 11, 2026, trial
+  2027-07-06; 265 stations/132 markets, ~80% households undiscounted /
+  54.5% FCC-discounted at 2026-09-30; debt $11,409M, 4.04x; Bank of
+  America admin agent/Term B-7 lender. The Hill/CW/NewsNation
+  cross-referenced, not duplicated.
+- Sinclair: Smith brothers 79.8% voting at 2026-11-10 (80.6% at Mar
+  2026 proxy); David D. Smith executive chairman, Christopher S.
+  Ripley CEO; 178 stations/79 markets Nov 2026, reach ~38%
+  undiscounted / ~23% FCC at 2025-12-31 (dates kept separate); debt
+  $4,035M, 5.1x; GAMCO 10.9% of Class A (1.8% voting), BlackRock 5.9%
+  of Class A; Sinclair → Scripps 9.9% non-voting Class A stale-flagged
+  (last verified 2026-01-16).
+- Counts: 248 → 256 links; CONTROLS 54 → 56, FUNDS 71 → 72,
+  HOLDS_SHARES 58 → 61, GOVERNS 43 → 45 (LICENSES 16, EMPLOYS 6
+  unchanged); confidence 113/111/16/8 → 120 primary-verified /
+  111 secondary / 16 reported-unconfirmed / 9 stale-flagged.
+  links.csv regenerated identical to links.json; sources.md 305 → 311
+  grouped URLs; new local-chains.json/.csv (2 sample chains).
+  Embedded page data replaced with the 256-record database; page
+  exports refreshed. Nothing published; repo stays private.

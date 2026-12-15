@@ -421,3 +421,14 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://barrettmedia.com/2026/05/14/is-the-daily-wire-missing-news-talk-radio-now/
 - https://barrettmedia.com/2024/11/21/the-daily-wire-westwood-one-wont-renew-deal-to-distribute-shows-from-ben-shapiro-michael-knowles-matt-walsh/
 - https://talkers.com/2024/11/25/talkers-news-notes-250/
+
+## Local chains sample — Nexstar + Sinclair (6 URLs)
+
+Added Dec 15, 2026 for the Local chains sample section (Nexstar + Sinclair records; TEGNA held-separate, Smith brothers voting control).
+
+- https://www.sec.gov/Archives/edgar/data/1142417/000119312526449939/nxst-20260930.htm
+- https://www.sec.gov/Archives/edgar/data/1142417/000119312526129955/nxst-ex10_1.htm
+- https://www.sec.gov/Archives/edgar/data/1016817/000101681726000013/xslSCHEDULE_13D_X01/primary_doc.xml
+- https://www.sec.gov/ix?doc=/Archives/edgar/data/1971213/000197121326000017/sbgi-20260422.htm
+- https://www.sec.gov/Archives/edgar/data/1971213/000201238326001760/xslSCHEDULE_13G_X02/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/832428/000197121326000004/xslSCHEDULE_13D_X01/primary_doc.xml
