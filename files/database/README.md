@@ -9,9 +9,9 @@ Snapshot: December 2026. Scope approved by Roland Dec 14, 2026: Top 25 U.S. outl
 | outlets.json / outlets.csv | 25 | Bands A5 + B6 + C4 + D10 = 25 |
 | creators.json / creators.csv | 10 | Bands A2 + B6 + C2 = 10 |
 | links.json / links.csv | 237 | CONTROLS 54, FUNDS 71, HOLDS_SHARES 58, GOVERNS 32, LICENSES 16, EMPLOYS 6 (sum 237) |
-| sources.md | 290 grouped URLs | Every outlet/creator has ≥1 source URL |
+| sources.md | 294 grouped URLs | Every outlet/creator has ≥1 source URL |
 
-Link confidence: primary-verified 106, secondary 107, reported-unconfirmed 16, stale-flagged 8 (sum 237). CSV row counts match JSON (validated programmatically; audience_evidence is flattened to text in CSV, structured in JSON).
+Link confidence: primary-verified 107, secondary 106, reported-unconfirmed 16, stale-flagged 8 (sum 237). CSV row counts match JSON (validated programmatically; audience_evidence is flattened to text in CSV, structured in JSON).
 
 ## Schema
 
@@ -52,6 +52,6 @@ Link confidence: primary-verified 106, secondary 107, reported-unconfirmed 16, s
 ## Limitations / must not be published as verified
 
 - No audience source measures Dec 2026 directly (Pew Mar 2025, Reuters Jan–Feb 2026, YouGov May 2026; measured data Oct–Nov 2026). Survey spines measure general news, not politics news specifically, from pre-selected brand lists — absence ≠ zero (e.g. MeidasTouch/Bulwark absent from spines).
-- All 17 `reported-unconfirmed` and 8 `stale-flagged` links, plus secondary-only figures flagged in notes (Versant 13G holders, Ellison/RedBird economic splits, Televisa 20-F renderings, PBS Foundation aggregator extractions, NPR audited statements at media.npr.org whose PDF text was not re-extracted this pass, Bank of America 6.0% USA TODAY Co., Emerson Atlantic price, Highmount/Daily Wire talks, Spotify→Rogan $250M earnout, Tenet→Benny Johnson amount, Joan Kroc 2003 gift as current funding).
+- All 16 `reported-unconfirmed` and 8 `stale-flagged` links, plus secondary-only figures flagged in notes (Versant 13G holders, Ellison/RedBird economic splits, Televisa 20-F renderings, PBS Foundation aggregator extractions, NPR audited statements at media.npr.org whose PDF text was not re-extracted this pass, Bank of America 6.0% USA TODAY Co., Emerson Atlantic price, Highmount/Daily Wire talks, Spotify→Rogan $250M earnout, Tenet→Benny Johnson amount, Joan Kroc 2003 gift as current funding).
 - Undisclosed by design: creator cap tables/deal values/investor stakes (modal finding), Daily Wire founder percentages and current majority after 2025–26 Form D sales, AP parent revenue/member count, BBC U.S. revenue and total News budget, PBS NewsHour underwriter amounts, NPR per-sponsor amounts, MacArthur/Google AP Fund for Journalism amounts, WaPo subscriber count (~2.0M unverified), Newsmax Nielsen total-day (127,000 unverified), Telemundo typical-month average (only World Cup-inflated week verified).
 - Deliberate omissions: IBT Media→Newsweek (contested claimant), KKR/CPP→Axel Springer (exited Apr 2025), government→Politico subscriptions (customer revenue), Soros→Audacy and other no-exact-URL/no-deal items listed in research-2d.

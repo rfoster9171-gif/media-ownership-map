@@ -210,3 +210,21 @@ Owner decisions after the independent audit. Not published.
   and ~$25.5B Gulf hook unchanged; no claim presents Cohen as a
   controller of Chorus. Chart carries neither record — not regenerated.
   Nothing published.
+
+## 2026-12-15 — "How we know" methodology/trust section added to both pages
+- At Roland's direction, a visible "How we know" section added to the
+  companion page (who-controls-the-news) before its footer method
+  details, and mirrored on the dense map
+  (u-s-political-media-ownership-map) before "How this was built".
+  Covers scope/bands and material-funder thresholds, primary-sources-
+  first discipline, confidence badges in plain words, unblended
+  AllSides/Ad Fontes ratings with gaps shown, calculated figures
+  labeled (Gulf ~$25.5B at the $12.00 SEC-filed price), dated-snapshot
+  visible-corrections policy, and no editorial-influence claims beyond
+  documented links. Existing method text and Copy link button retained.
+- No data change: 237 links; confidence 107 primary-verified /
+  106 secondary / 16 reported-unconfirmed / 8 stale-flagged, verified
+  against links.json and on both pages. Hero claim and Gulf hook
+  unchanged. Page exports in pages/ refreshed. Database README count
+  lines corrected to match (294 grouped source URLs; 107/106/16/8).
+  Nothing published; repo stays private.

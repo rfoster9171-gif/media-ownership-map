@@ -298,6 +298,46 @@ details.more{margin-top:4px}
 details.more summary{cursor:pointer;font-family:"Libre Franklin",sans-serif;font-weight:800;
   color:var(--sec);padding:8px 0}
 
+/* ---------- how we know (methodology / trust) ---------- */
+.howknow{scroll-margin-top:16px}
+.hk-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px}
+@media (max-width:820px){.hk-grid{grid-template-columns:minmax(0,1fr)}}
+.hk-item{padding:24px 0 6px;border-top:2px solid var(--line);min-width:0}
+.hk-item h3{font-size:22px;font-weight:900;letter-spacing:-.01em;margin-bottom:9px}
+.hk-item h3 .hk-num{color:var(--red);margin-right:9px}
+.hk-item p{color:var(--muted);margin:0 0 14px;font-size:16.5px}
+.hk-item p b{color:var(--ink)}
+.hk-bands{display:flex;border:1.5px solid var(--line-strong);border-radius:12px;overflow:hidden;margin:4px 0 12px}
+.hk-band{padding:10px 4px;text-align:center;font-family:"Libre Franklin",sans-serif;font-weight:800;font-size:14.5px;line-height:1.25;min-width:0;color:#fff}
+.hk-band small{display:block;font-weight:700;font-size:12px;opacity:.85}
+.hk-band.ba{flex:5;background:#0a1f44}
+.hk-band.bb{flex:6;background:#24457c}
+.hk-band.bc{flex:4;background:var(--gold);color:#101828}
+.hk-band.bd{flex:10;background:var(--chip);color:var(--ink)}
+.hk-chips{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 14px;padding:0;list-style:none}
+.hk-chips li{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:14.5px;font-weight:700;color:var(--ink)}
+.hk-conf-wrap{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:24px 24px 20px;margin:28px 0 8px}
+.hk-conf-wrap h3{font-size:22px;font-weight:900;letter-spacing:-.01em}
+.hk-conf-wrap .hk-conf-intro{color:var(--muted);margin:8px 0 20px;font-size:16.5px;max-width:72ch}
+.hk-conf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+@media (max-width:900px){.hk-conf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:540px){.hk-conf{grid-template-columns:minmax(0,1fr);gap:18px}.hk-conf-wrap{padding:20px 18px 18px}}
+.hk-conf-item{border-top:4px solid var(--line-strong);padding-top:13px;min-width:0}
+.hk-conf-item.c-ok{border-top-color:var(--ok)}
+.hk-conf-item.c-sec{border-top-color:var(--sec)}
+.hk-conf-item.c-warn{border-top-color:var(--warn)}
+.hk-conf-item.c-stale{border-top-color:var(--stale)}
+.hk-conf-item .conf{display:inline-block;white-space:normal}
+.hk-count{font-family:"Libre Franklin",sans-serif;font-size:38px;font-weight:900;line-height:1.05;margin:10px 0 2px}
+.hk-count small{font-size:15px;font-weight:800;color:var(--muted)}
+.hk-conf-item p{color:var(--muted);margin:4px 0 0;font-size:15.5px}
+.hk-conf-note{font-weight:700;margin:20px 0 0;font-size:16px}
+.hk-amt{font-family:"Libre Franklin",sans-serif;font-weight:900;color:var(--red);white-space:nowrap}
+.hk-byline{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-top:30px;padding-top:18px;border-top:3px solid var(--gold)}
+.hk-brand{font-family:"Libre Franklin",sans-serif;font-weight:900;letter-spacing:.22em;text-transform:uppercase;font-size:15px}
+.hk-brand .rule{display:inline-block;width:30px;height:4px;background:var(--red);vertical-align:middle;margin-right:11px}
+.hk-byline .hk-date{color:var(--muted);font-size:15px}
+
 /* ---------- methodology / footer ---------- */
 .method{display:grid;gap:16px}
 @media(min-width:860px){.method{grid-template-columns:1fr 1fr}}
@@ -604,6 +644,97 @@ dialog::backdrop{background:rgba(5,15,35,.55)}
       <p id="creator-intro"></p>
     </div>
     <div class="cards" id="creator-cards"></div>
+  </section>
+
+  <section class="howknow" id="how-we-know" aria-labelledby="howWeKnowTitle">
+    <div class="sec-head">
+      <div class="kicker">Methodology &middot; trust</div>
+      <h2 id="howWeKnowTitle">How we know</h2>
+      <p>A page about hidden money and power should show its own work. In plain terms: what was counted, where it came from, how sure we are &mdash; and what we are not claiming.</p>
+    </div>
+
+    <div class="hk-grid">
+      <div class="hk-item">
+        <h3><span class="hk-num" aria-hidden="true">1</span>What we looked at</h3>
+        <p>The <b>top 25 U.S. outlets discussing American government and politics by audience</b>, as a <b>December 2026 snapshot</b>. They are grouped in audience bands &mdash; <b>not a composite score and not a 1&ndash;25 ranking</b>:</p>
+        <div class="hk-bands" role="img" aria-label="Audience bands: A has 5 outlets, B has 6, C has 4, D has 10 — 25 outlets in total">
+          <span class="hk-band ba">A<small>5 outlets</small></span>
+          <span class="hk-band bb">B<small>6 outlets</small></span>
+          <span class="hk-band bc">C<small>4 outlets</small></span>
+          <span class="hk-band bd">D<small>10 outlets</small></span>
+        </div>
+        <p>A separate <b>10-creator appendix</b> is measured separately, on its own terms.</p>
+        <p>A funder counts as material only where it is <b>disclosed and material</b>:</p>
+        <ul class="hk-chips">
+          <li>$1M+ in the latest reported year</li>
+          <li>5%+ of revenue</li>
+          <li>a founding backer</li>
+          <li>a governance / board link</li>
+        </ul>
+      </div>
+
+      <div class="hk-item">
+        <h3><span class="hk-num" aria-hidden="true">2</span>Primary sources first</h3>
+        <p>We start from the original record &mdash; <b>SEC filings, corporate records, and official announcements</b> &mdash; before turning to anyone&rsquo;s summary of it.</p>
+        <p>Every one of the <b>237 documented links</b> on this page carries its source, so any claim can be checked at the original filing or article rather than taken on our word.</p>
+      </div>
+    </div>
+
+    <div class="hk-conf-wrap">
+      <h3>How sure are we? The badges, in plain words</h3>
+      <p class="hk-conf-intro">Each of the 237 links carries one of four confidence badges. Here is what each badge means, and how many links carry it:</p>
+      <div class="hk-conf">
+        <div class="hk-conf-item c-ok">
+          <span class="conf conf-primary-verified">Primary-verified</span>
+          <div class="hk-count">107 <small>links</small></div>
+          <p>Checked in a primary filing or document.</p>
+        </div>
+        <div class="hk-conf-item c-sec">
+          <span class="conf conf-secondary">Secondary</span>
+          <div class="hk-count">106 <small>links</small></div>
+          <p>From a reputable secondary rendering or index of the underlying record.</p>
+        </div>
+        <div class="hk-conf-item c-warn">
+          <span class="conf conf-reported-unconfirmed">Reported-unconfirmed</span>
+          <div class="hk-count">16 <small>links</small></div>
+          <p>Reported, but not verified against a primary source.</p>
+        </div>
+        <div class="hk-conf-item c-stale">
+          <span class="conf conf-stale-flagged">Stale-flagged</span>
+          <div class="hk-count">8 <small>links</small></div>
+          <p>Superseded, or its currency is unverified.</p>
+        </div>
+      </div>
+      <p class="hk-conf-note">Reported-unconfirmed and stale-flagged links are badged wherever they appear &mdash; and are never presented as verified.</p>
+    </div>
+
+    <div class="hk-grid">
+      <div class="hk-item">
+        <h3><span class="hk-num" aria-hidden="true">3</span>Ratings are the raters&rsquo;, not ours</h3>
+        <p>Bias and reliability ratings come from two named raters: <b>AllSides</b> for bias and <b>Ad Fontes</b> for reliability. They are shown <b>side by side and never blended into a composite</b>.</p>
+        <p>These are the raters&rsquo; judgments, <b>not National Calling ratings</b>. Where a rater has no score for an outlet, the gap is shown as a gap &mdash; never estimated.</p>
+      </div>
+
+      <div class="hk-item">
+        <h3><span class="hk-num" aria-hidden="true">4</span>Calculated figures say so</h3>
+        <p>When a figure is worked out rather than stated in a source, it is <b>labeled calculated</b>.</p>
+        <p>For example, the <span class="hk-amt">~$25.5B</span> Gulf sovereign total is calculated from primary-verified share counts at the <b>$12.00-per-share</b> price stated in Skydance&rsquo;s <b>October 6, 2026</b> closing release filed with the SEC. No filing states the individual dollar commitments directly.</p>
+      </div>
+
+      <div class="hk-item">
+        <h3><span class="hk-num" aria-hidden="true">5</span>A dated snapshot, corrected in the open</h3>
+        <p>This is a <b>December 2026 snapshot</b>, and ownership and funding change over time &mdash; so <b>check the date on each link before citing it</b>.</p>
+        <p>When we get something wrong, <b>errors are corrected visibly, never silently</b>.</p>
+      </div>
+
+      <div class="hk-item">
+        <h3><span class="hk-num" aria-hidden="true">6</span>What this doesn&rsquo;t claim</h3>
+        <p><b>Funding alone is not proof of editorial influence.</b></p>
+        <p>This page documents control and funding links. It makes <b>no editorial-influence claims beyond those documented links</b>.</p>
+      </div>
+    </div>
+
+    <p class="hk-byline"><span class="hk-brand"><span class="rule" aria-hidden="true"></span>National Calling</span><span class="hk-date">December 2026 snapshot</span></p>
   </section>
 
   <section aria-labelledby="method-h">
