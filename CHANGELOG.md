@@ -119,3 +119,26 @@ Owner decisions after the independent audit. Not published.
 - Both live pages updated to match; page exports in pages/ refreshed.
   Chart image carries no link counts — not regenerated. Hero claim and
   ~$25.5B Gulf hook unchanged. Nothing published.
+
+## 2026-12-15 — $12.00 Gulf PIPE price primary-cited
+
+- Found and read the primary citation Grok's audit flagged as missing:
+  Skydance closing release, Exhibit 99.1 to Form 8-K, Oct 6, 2026
+  (EDGAR accession 0001104659-26-113913): "the transaction included
+  $47 billion of new equity investment in Class B Common Stock, led by
+  the Ellison Family, RedBird, Public Investment Fund (PIF), L'IMAD,
+  Qatar Investment Authority (QIA) and LionTree, which was priced at
+  $12.00 per share." Supporting: Apr 2026 Form 8-K (accession
+  0001104659-26-040178) set the syndication price at 20-day VWAP with a
+  $12.00 floor / $16.02 ceiling; final price landed at the floor.
+- Citation appended to the notes of the three Gulf HOLDS_SHARES records
+  (PIF, L'Imad, QIA → Skydance). Individual dollar figures
+  ($10.0B/$8.5B/$7.0B, ~$25.5B total) remain calculated from the
+  primary-verified share counts (424B7) × $12.00; no filing read states
+  the individual dollar commitments directly. sources.md already listed
+  the Exhibit 99.1 URL (279 grouped URLs, unchanged).
+- Counts unchanged: 237 links; confidence 106 primary-verified /
+  101 secondary / 17 reported-unconfirmed / 13 stale-flagged.
+  links.json/links.csv identical. Both live pages' money-hook sourcing
+  updated; page exports in pages/ refreshed. Hero claim unchanged.
+  Nothing published.
