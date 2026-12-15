@@ -228,3 +228,21 @@ Owner decisions after the independent audit. Not published.
   unchanged. Page exports in pages/ refreshed. Database README count
   lines corrected to match (294 grouped source URLs; 107/106/16/8).
   Nothing published; repo stays private.
+
+## 2026-12-15 — Buried named humans surfaced in drawer Power lines; Apollo wording corrected
+- Surfaced 8 buried named humans in existing drawer Power lines on
+  both pages (no new visual components): USA Today — Michael E. Reed
+  (chair and CEO), largest holder Two Seas Capital 9.7%; ABC News —
+  Debra OConnell; The Hill — Perry A. Sook, with BlackRock 10.5%
+  (tile named too); Univision — Alfonso de Angoitia Noriega; AP —
+  Gracia C. Martore; PBS — Paula Kerger; BBC — Samir Shah; NYT —
+  A.G. Sulzberger and Meredith Kopit Levien.
+- Apollo correction: Apollo-managed funds are a 9.4% holder and
+  senior lender, not the largest holder — Two Seas Capital at 9.7%
+  is. No "largest shareholder"/"top shareholder" claim for Apollo
+  remains on either page; the 7.5% largest-component line (Apollo
+  Credit Strategies Master Fund Ltd.) stays.
+- No data change: 237 links; confidence 107 primary-verified /
+  106 secondary / 16 reported-unconfirmed / 8 stale-flagged.
+  Page exports in pages/ refreshed. Nothing published; repo
+  stays private.
