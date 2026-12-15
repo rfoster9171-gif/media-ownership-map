@@ -31,14 +31,19 @@ structures."
 
 - `files/database/` — the documented database (source of truth):
   - `outlets.json/.csv` (25), `creators.json/.csv` (10),
-    `links.json/.csv` (285 links), `local-chains.json/.csv` (6 Tier 1 chains), `sources.md` (329 grouped source URLs),
+    `links.json/.csv` (305 links), `local-chains.json/.csv` (9 chains, Tier 1 + Tier 2), `sources.md` (343 grouped source URLs),
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
-  - Link types: CONTROLS 61, FUNDS 78, HOLDS_SHARES 68, GOVERNS 56,
+  - Link types: CONTROLS 69, FUNDS 82, HOLDS_SHARES 70, GOVERNS 62,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 147 primary-verified / 112 secondary /
-    16 reported-unconfirmed / 10 stale-flagged. Reported-unconfirmed and
+  - Confidence tiers: 160 primary-verified / 118 secondary /
+    16 reported-unconfirmed / 11 stale-flagged. Reported-unconfirmed and
     stale links stay badged, never published as verified.
   - These layout counts are current as of the Dec 15, 2026 Local chains
+    Tier 2 completion (Cox + Graham + Allen added; 285 → 305 links,
+    147/112/16/10 → 160/118/16/11; 9 chains ranked by households
+    reached, Alden last; Cox 71/29 split unverified vs FCC 77/23,
+    Graham 70% is board-election right not voting power, Allen debt
+    pre-Gray-closing), following the same day's Local chains
     Tier 1 completion (Gray + Scripps + Hearst + Alden/MediaNews added to
     the Nexstar/Sinclair sample; 256 → 285 links, 120/111/16/9 →
     147/112/16/10; 6 chains ranked by households reached, Alden last on a
@@ -119,7 +124,7 @@ was removed entirely Dec 14, 2026 — do not reintroduce.
   touching the big three.
 - Board/observer rights for PIF/L'Imad/QIA unverified.
 - Owner wants more sources and element tweaks before going public.
-- Local chains Tier 1 complete Dec 15, 2026 (6 chains). Tier 2 Cox/Graham/Allen held for a second pass; smaller groups (Morgan Murphy, Lilly) excluded by scale cutoff. Private chains (Hearst/Alden) carry more secondary/company-reported badges.
+- Local chains Tier 1 + Tier 2 complete Dec 15, 2026 (9 chains). Smaller groups (Morgan Murphy, Lilly) excluded by scale cutoff. Private chains (Hearst/Alden/Cox/Allen) carry more secondary/company-reported badges.
 
 ## Owner decisions on the Dec 14 audit
 

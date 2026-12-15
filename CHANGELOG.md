@@ -370,3 +370,39 @@ Owner decisions after the independent audit. Not published.
   grouped URLs; local-chains.json/.csv 2 → 6 records. Embedded page
   data replaced with the 285-record database; page exports refreshed.
   Nothing published; repo stays private.
+
+## 2026-12-15 — Local chains Tier 2 complete: Cox, Graham, Allen
+
+Owner-approved. Tier 2 chains added to the Local chains section, ranked by
+households reached between Hearst and Alden: Cox 10.8% BIA actual / 5.4% FCC,
+Graham 7.2% / 4.0%, Allen 2.7% / 1.8%; Alden last, newspaper metric labeled.
+Methodology updated: Tier 2 included; Morgan Murphy/Lilly excluded by scale
+cutoff; private chains carry more secondary/company-reported badges.
+- Cox Media Group: Apollo-managed funds majority owner, exact % not
+  primary-verified (71/29 widely reported, unverified, unreconciled with FCC
+  2019 77/23 structure); Cox Enterprises minority; Tom Cox president/CEO
+  from 2026-12-09, Steve Pruett executive chairman; 17 TV brands/9 markets +
+  45 radio/9 markets; 2024 debt exchanges (notes primary-verified, term loan
+  secondary, S&P Selective Default); reported ~$4B sale exploration
+  unconfirmed. Apollo cross-referenced to USA TODAY holder/lender records.
+- Graham Media: Katharine Graham descendants/trusts majority of Class A
+  electing 7 of 10 directors — 70% of board, not 70% of total voting power;
+  Catherine Badalamente, Timothy J. O'Shaughnessy, Anne M. Mulcahy named;
+  7 stations/6 markets; net cash only counting securities; BlackRock 11.7%
+  Class B stale-flagged (Apr 2025 13G/A); Slate cross-reference.
+- Allen Media Group: Byron Allen founder/chairman/CEO, controlling owner
+  (current % secondary; 100% company-stated 2018-19 only); 13 stations/11
+  markets post-Gray (station-count bases conflict, flagged); $171M Gray sale
+  primary-verified; ~$928M S&P debt Feb 2026 pre-closing, Gray-proceeds
+  application undocumented; Weather Channel owner; BuzzFeed ~51% via Allen
+  Family Digital cross-referenced, Starz stake sold.
+- Counts: 285 -> 305 links; CONTROLS 61 -> 69, FUNDS 78 -> 82,
+  HOLDS_SHARES 68 -> 70, GOVERNS 56 -> 62 (LICENSES 16, EMPLOYS 6
+  unchanged); confidence 147/112/16/10 -> 160 primary-verified /
+  118 secondary / 16 reported-unconfirmed / 11 stale-flagged.
+  links.csv regenerated identical to links.json; sources.md 329 -> 343
+  grouped URLs; local-chains.json/.csv 6 -> 9 records. Embedded page data
+  replaced with the 305-record database; page exports refreshed. Both pages
+  had still been at the 2-chain sample stage — Gray/Scripps/Hearst/Alden
+  brought in alongside Tier 2 to match the database. Nothing published;
+  repo stays private.

@@ -470,3 +470,32 @@ Added Dec 15, 2026 (Tier 1 completion; newspaper scale not comparable to TV-hous
 - https://www.sec.gov/Archives/edgar/data/1593195/000114036121013417/nt10023211x1_defm14a.htm
 - https://www.sec.gov/Archives/edgar/data/1413898/000090514825002790/enhancedproposalletter.htm
 - https://www.sec.gov/Archives/edgar/data/1593195/000119312521173983/d187846dsc13da.htm
+
+## Local chains — Cox Media Group (5 URLs)
+
+Added Dec 15, 2026 (Tier 2; Apollo majority/minority primary-verified, exact split not — 71/29 unverified vs FCC 77/23 structure; BIA reach estimates).
+
+- https://www.prnewswire.com/news-releases/cox-enterprises-announces-close-of-cox-media-group-sale-to-affiliates-of-apollo-global-management-300976507.html
+- https://docs.fcc.gov/public/attachments/DA-19-643A1.pdf
+- https://www.globenewswire.com/news-release/2026/12/09/3418606/0/en/tom-cox-named-cox-media-group-s-next-president-ceo.html
+- https://www.globenewswire.com/news-release/2024/10/30/2971627/0/en/Cox-Media-Group-Announces-Early-Tender-Results-and-Amendment-of-the-Exchange-Offer-and-Consent-Solicitation-for-its-8-875-Senior-Notes-due-2027.html
+- https://pitchbook.com/news/articles/us-leveraged-loan-default-rate-rises-after-three-november-bankruptcy-filings
+
+## Local chains — Graham Media (5 URLs)
+
+Added Dec 15, 2026 (Tier 2; Graham family Class A board-election control, not 70% of total voting power; BlackRock Class B stale-flagged).
+
+- https://www.sec.gov/Archives/edgar/data/104889/000119312526120813/d89230ddef14a.htm
+- https://www.sec.gov/Archives/edgar/data/104889/000162828026011405/ghc-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/104889/000162828026068026/ghc-20260930.htm
+- https://www.grahammedia.com/catherine-badalamente
+- https://tvnewscheck.com/business/article/nexstar-again-tops-station-groups-as-consolidation-prospects-grow/
+
+## Local chains — Allen Media Group (4 URLs)
+
+Added Dec 15, 2026 (Tier 2; Byron Allen control secondary on current %; S&P debt pre-Gray closings, proceeds application undocumented).
+
+- https://www.sec.gov/Archives/edgar/data/1828972/000182897226000078/ex991-pressreleasedated527.htm
+- https://tvnewscheck.com/business/article/allen-media-renews-abc-affiliations-in-seven-markets/
+- https://www.sec.gov/Archives/edgar/data/43196/000143774926015616/ex_957285.htm
+- https://bankrupt.com/TCR_Public/260220.mbx
