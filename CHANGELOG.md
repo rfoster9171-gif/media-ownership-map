@@ -495,3 +495,22 @@ cutoff; private chains carry more secondary/company-reported badges.
   Ellison 2).
 - Counts unchanged: 305 links, 157 primary-verified / 121 secondary /
   16 reported-unconfirmed / 11 stale-flagged. Mobile overflow 0.
+
+## 2026-12-15 — Controlling-owner standard defined in methodology
+
+- Roland chose amending the methodology wording over relabeling blocs.
+  The old sentence ("a plurality (the largest bloc, under 50%) is labeled
+  as one") appeared on both pages but only Murdoch's 34.8% News Corp bloc
+  carried the "(plurality, not majority)" label; Fox 38.76% and Roberts'
+  33 1/3% Comcast/Versant blocs did not.
+- "How we know" on both pages (plus companion footer method list and
+  dense hero note) now defines the standard: "“Controls” means voting
+  control. A controlling owner need not hold a majority: the standard is
+  the largest voting bloc, plus blocking or separate approval rights
+  where they exist. The voting percentage is stated for each such bloc,
+  and a bloc under 50% is never presented as a majority. Among the big
+  three, only the Ellison family holds majority voting control; the
+  Murdoch and Roberts blocs are each under 50%."
+- No bloc relabeled; no data/claim/count change: 305 links, 157
+  primary-verified / 121 secondary / 16 reported-unconfirmed /
+  11 stale-flagged. Exports refreshed.
