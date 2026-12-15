@@ -406,3 +406,25 @@ cutoff; private chains carry more secondary/company-reported badges.
   had still been at the 2-chain sample stage — Gray/Scripps/Hearst/Alden
   brought in alongside Tier 2 to match the database. Nothing published;
   repo stays private.
+
+## 2026-12-15 — Verbiage/number conventions standardized
+
+- Roland flagged inconsistent Local chains tile wording. Convention adopted
+  across all tiles/cards/drawer headlines on both pages: local tiles
+  "<stations> stations, <markets> markets, <X>% of TV households"
+  (actual/undiscounted basis; FCC figure in drawer only, "(<X>% under the
+  FCC discount)"); "~" only where source is approximate; money $X.XB /
+  whole $XXXM in summary copy; stake % one decimal or whole per source;
+  dates "Dec 9, 2026" style; "No single controlling owner" for widely held.
+  Examples: Sinclair "~38% of the country" -> "~38% of TV households";
+  Hearst "19.3% actual coverage" -> "19.3% of TV households"; Scripps
+  "About 60 stations... ~25% Local Media reach" -> "~60 stations, 40
+  markets, ~25% of TV households (Local Media)"; Alden -> "77 daily +
+  150+ weekly newspapers (company-claimed; counts conflict)".
+- Wording/formatting only: no figure contradicted links.json; summary-copy
+  roundings to convention (e.g. $573.9M -> $574M, $4.7M -> $5M, 38.76% ->
+  38.8%); database records keep exact figures. local-chains.json/.csv
+  reach/rank_basis wording standardized to match.
+- Counts unchanged: 305 links; confidence 160 primary-verified /
+  118 secondary / 16 reported-unconfirmed / 11 stale-flagged. Page
+  exports refreshed; mobile overflow 0. Nothing published; repo private.
