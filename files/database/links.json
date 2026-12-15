@@ -2454,12 +2454,12 @@
   },
   {
     "as_of_date": "2026-12",
-    "confidence": "secondary",
+    "confidence": "primary-verified",
     "from_entity": "Brian Tyler Cohen",
-    "notes": "Co-founded late 2024 (launched Dec 2024) with Stuart Perelmuter per Daily Signal 2025-08-31; Chorus's own site (read Dec 15, 2026: https://www.wearechorus.com/about , https://www.wearechorus.com/brian-tyler-cohen , https://www.wearechorus.com/team) names Cohen founder and President and sole listed Leadership. Fiscally sponsored by Sixteen Thirty Fund from Apr 2025; Chorus registered as trade name of Creator Collective 2025-12-17, inactive as a Sixteen Thirty Fund project 2026-01-01. House Oversight (2026-03-20, partisan committee characterization, records-based filing facts) said D.C. records show Graham Wilson as legal founder with directors Greg Speed, Kim Rogers, Eric Ming, and that it had seen no evidence creators held legal role/control — affirmative evidence against Cohen holding legal-director control. No Form 990 naming Cohen as officer located. Reported Dec 2026 shutdown unverified; site live Dec 15, 2026. Upgraded reported-unconfirmed → secondary Dec 15, 2026; primary-verified would require relabeling to founder/president program leadership, not control.",
-    "relationship": "CONTROLS",
-    "source_name": "Chorus own site (founder/President); House Oversight letter 2026-03-20 citing D.C. registration records",
-    "source_url": "https://oversight.house.gov/wp-content/uploads/2026/03/Creator-Collective-Inquiry.pdf",
+    "notes": "Co-founded late 2024 (launched Dec 2024) with Stuart Perelmuter per Daily Signal 2025-08-31; Chorus's own site (read Dec 15, 2026: https://www.wearechorus.com/about , https://www.wearechorus.com/brian-tyler-cohen , https://www.wearechorus.com/team) names Cohen founder and President and sole listed Leadership. Fiscally sponsored by Sixteen Thirty Fund from Apr 2025; Chorus registered as trade name of Creator Collective 2025-12-17, inactive as a Sixteen Thirty Fund project 2026-01-01. House Oversight (2026-03-20, partisan committee characterization, records-based filing facts) said D.C. records show Graham Wilson as legal founder with directors Greg Speed, Kim Rogers, Eric Ming, and that it had seen no evidence creators held legal role/control — affirmative evidence against Cohen holding legal-director control. No Form 990 naming Cohen as officer located. Reported Dec 2026 shutdown unverified; site live Dec 15, 2026. Upgraded reported-unconfirmed → secondary Dec 15, 2026; relabeled CONTROLS → GOVERNS (founder/president program leadership) Dec 15, 2026 at owner direction and upgraded to primary-verified on Chorus’s own site. Legal control caveat above stands: Cohen is not a director of Creator Collective. Oversight letter: https://oversight.house.gov/wp-content/uploads/2026/03/Creator-Collective-Inquiry.pdf",
+    "relationship": "GOVERNS",
+    "source_name": "Chorus own site (founder/President, read Dec 15, 2026); House Oversight letter 2026-03-20 citing D.C. registration records (legal-control caveat)",
+    "source_url": "https://www.wearechorus.com/about",
     "stake_or_amount": "Founder / President (program leadership); no equity stake — nonprofit. Legal control of Creator Collective (Chorus trade name) held by founder Graham Wilson and directors Greg Speed, Kim Rogers, Eric Ming per D.C. records cited by House Oversight 2026-03-20; Cohen not listed as a director",
     "to_entity": "Chorus Creator Incubator"
   },

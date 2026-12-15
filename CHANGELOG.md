@@ -189,3 +189,24 @@ Owner decisions after the independent audit. Not published.
   290 → 294 grouped URLs. Both live pages updated to match; page
   exports in pages/ refreshed. Hero claim and ~$25.5B Gulf hook
   unchanged. Nothing published.
+
+## 2026-12-15 — Cohen/Chorus relabel: CONTROLS → GOVERNS, primary-verified
+- At Roland's direction, Brian Tyler Cohen → Chorus Creator Incubator
+  relabeled from CONTROLS to GOVERNS (founder/president program
+  leadership; GOVERNS is the schema's person→entity leadership type) and
+  upgraded secondary → primary-verified on Chorus's own site
+  (wearechorus.com/about, read Dec 15, 2026).
+- Legal-control caveat retained in notes: Graham Wilson is legal founder
+  of Creator Collective (Chorus trade name), Cohen not a director
+  (House Oversight Mar 20, 2026, citing D.C. records).
+- Counts: 237 links unchanged; CONTROLS 55 → 54, GOVERNS 31 → 32
+  (FUNDS 71, HOLDS_SHARES 58, LICENSES 16, EMPLOYS 6); confidence
+  106/107/16/8 → 107 primary-verified / 106 secondary /
+  16 reported-unconfirmed / 8 stale-flagged. links.json/links.csv
+  identical. sources.md unchanged at 294 grouped URLs.
+- Both live pages updated to match (dense map embedded links equal
+  links.json exactly; companion Cohen record verbatim + methodology
+  counts 107/106/16/8); page exports in pages/ refreshed. Hero claim
+  and ~$25.5B Gulf hook unchanged; no claim presents Cohen as a
+  controller of Chorus. Chart carries neither record — not regenerated.
+  Nothing published.
