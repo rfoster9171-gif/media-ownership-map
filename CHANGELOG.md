@@ -514,3 +514,35 @@ cutoff; private chains carry more secondary/company-reported badges.
 - No bloc relabeled; no data/claim/count change: 305 links, 157
   primary-verified / 121 secondary / 16 reported-unconfirmed /
   11 stale-flagged. Exports refreshed.
+
+## 2026-12-16 — Five aggregator-only shareholdings verified in primary SEC filings
+
+- Roland approved verifying all five reported-unconfirmed HOLDS_SHARES
+  links whose figures were aggregator-only. All five read in the primary
+  filings on EDGAR and upgraded reported-unconfirmed → primary-verified:
+  - Bank of America → USA TODAY Co.: 8,821,725 shares = 6.0%
+    beneficially owned (Schedule 13G filed Oct 28, 2026, accession
+    0000070858-26-000539; shared voting 8,821,338, shared dispositive
+    all, no sole power). 13F aggregator figure 8,449,815 is a narrower
+    investment-discretion scope; difference unattributed.
+  - Invesco → Thomson Reuters: 10,254,324 shares = 2.37% (Q3 2026
+    13F-HR filed Nov 12, 2026, accession 0000914208-26-000462).
+  - FMR → Thomson Reuters: 4,304,476 = 0.99% (13F-HR filed Nov 10,
+    2026, accession 0000315066-26-002964).
+  - Vanguard entities → Thomson Reuters: 5,916,457 across 7 entities
+    = 1.36%, largest Vanguard Capital Management 3,718,330 = 0.86%
+    (per-entity 13F-HR tables filed Nov 13-16, 2026; aggregate is a
+    derived sum; Vanguard Portfolio Management/Advisers/Marketing
+    reported none). Resolves the <1% vs aggregate discrepancy.
+  - BlackRock → Thomson Reuters: 1,173,102 = 0.27% (13F-HR filed
+    Nov 13, 2026, accession 0002012383-26-003985; settles a 205-share
+    aggregator discrepancy).
+  Thomson Reuters percentages computed on 433,458,865 shares
+  outstanding at Oct 31, 2026; 13F figures are quarter-end (Sep 30,
+  2026) investment-discretion snapshots, labeled as such.
+- USA Today outlet note updated to match (BofA 6.0% verified in 13G).
+- Counts: 305 links, 157/121/16/11 → 162 primary-verified /
+  121 secondary / 11 reported-unconfirmed / 11 stale-flagged.
+  sources.md 343 → 346 grouped URLs (aggregator URLs replaced with
+  EDGAR primaries). Database, both pages, exports, README, HANDOFF
+  reconciled. Hero claim untouched. Nothing public.

@@ -138,7 +138,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.businesswire.com/news/home/20260226543774/en/USA-TODAY-Co.-Announces-Fourth-Quarter-Results-2026-Business-Outlook
 - https://www.sec.gov/Archives/edgar/data/1579684/000157968426000022/gci-20260417.htm
 - https://www.sec.gov/Archives/edgar/data/1579684/000110465926127307/xslSCHEDULE_13G_X02/primary_doc.xml
-- https://www.secform4.com/13dg-history/1579684.html
+- https://www.sec.gov/Archives/edgar/data/70858/000007085826000539/xslSCHEDULE_13G_X02/primary_doc.xml
 - https://www.tamtam.ai/c/usa-today-co-inc/account-plan
 - https://legalclarity.org/who-owns-usa-today-from-gannett-to-usa-today-co/
 - https://www.sec.gov/Archives/edgar/data/1364742/000108636424004670/us36472t1097_012624.txt
@@ -184,7 +184,7 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - http://www.sec.gov/Archives/edgar/data/1513030/000151303026000007/xslF345X06/primary_doc.xml
 - https://www.sec.gov/Archives/edgar/data/2026478/000121390025038485/xslSCHEDULE_13G_X01/primary_doc.xml
 
-## Reuters (9 URLs)
+## Reuters (12 URLs)
 
 - https://www.thomsonreuters.com/en/about-us/trust-principles
 - https://www.thomsonreuters.com/en/press-releases/2026/february/thomson-reuters-reports-fourth-quarter-and-full-year-2025-results
@@ -192,7 +192,10 @@ Dec 14, 2026: where a link cited a mirror, archive, or proxy of a document confi
 - https://www.thomsonreuters.com/en/press-releases/2026/march/thomson-reuters-files-2025-annual-report
 - https://www.thomsonreuters.com/en/press-releases/2026/november/thomson-reuters-announces-500-million-dollar-share-repurchase-program-and-new-normal-course-issuer-bid
 - https://www.sedarplus.ca/csa-party/records/document.html?id=98c1813c5136138392c0c0f4c1430a7a21725315be67c47bdfbe717c2d7e1c6b
-- https://www.filingexplorer.com/cusips/884903881
+- https://www.sec.gov/Archives/edgar/data/914208/000091420826000462/13fq32026.xml
+- https://www.sec.gov/Archives/edgar/data/315066/000031506626002964/20261116_FMRLLCFinal.xml
+- https://www.sec.gov/Archives/edgar/data/2100119/000210011926001711/0002100119-26-001711-index.htm
+- https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/form13fInfoTable.xml
 - https://www.thomsonreuters.com/en/about-us/board-of-directors
 - https://www.thomsonreuters.com/en/about-us/executive-team
 

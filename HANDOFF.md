@@ -31,12 +31,13 @@ structures."
 
 - `files/database/` — the documented database (source of truth):
   - `outlets.json/.csv` (25), `creators.json/.csv` (10),
-    `links.json/.csv` (305 links), `local-chains.json/.csv` (9 chains, Tier 1 + Tier 2), `sources.md` (343 grouped source URLs),
+    `links.json/.csv` (305 links), `local-chains.json/.csv` (9 chains, Tier 1 + Tier 2), `sources.md` (346 grouped source URLs),
     `allsides-adfontes-ratings.json/.md`, `README.md` (schema + counts).
   - Link types: CONTROLS 69, FUNDS 82, HOLDS_SHARES 70, GOVERNS 62,
     LICENSES 16, EMPLOYS 6.
-  - Confidence tiers: 157 primary-verified / 121 secondary /
-    16 reported-unconfirmed / 11 stale-flagged. Reported-unconfirmed and
+  - Confidence tiers: 162 primary-verified / 121 secondary /
+    11 reported-unconfirmed / 11 stale-flagged (Dec 16, 2026: five
+    aggregator-only shareholdings verified in primary SEC filings). Reported-unconfirmed and
     stale links stay badged, never published as verified.
   - These layout counts are current as of the Dec 15, 2026 Local chains
     Tier 2 completion (Cox + Graham + Allen added; 285 → 305 links,
@@ -219,8 +220,9 @@ fixes applied with owner approval — USA Today note corrected (Two Seas
 9.7% largest disclosed holder), The Hill Vanguard sentence unified,
 Sinclair tile date split shown, dense-map FCC figures drawer-only,
 Nexstar BlackRock 10.5% dated Mar 31, 2025 13G, three Hearst links
-downgraded to secondary. Current split: 305 links, 157 primary-verified /
-121 secondary / 16 reported-unconfirmed / 11 stale-flagged.
+downgraded to secondary. Split then: 305 links, 157 primary-verified /
+121 secondary / 16 reported-unconfirmed / 11 stale-flagged (superseded
+Dec 16, 2026 — see layout counts above).
 
 ## Design/UX review assignment (Dec 15, 2026)
 
